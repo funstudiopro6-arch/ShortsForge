@@ -1,0 +1,40 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+
+# Logs and local env
+*.log
+.env
+.env.*
+!.env.example
+
+# Dependencies (not needed: ShortsForge is dependency-free)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build output / caches
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.tmp/
+*.local
+
+# Local dev servers
+.serve/
+_site/
+
+# Exports created while testing the app
+*-shortsforge-plan.txt
+*-shortsforge.json
+shortsforge-backup-*.json

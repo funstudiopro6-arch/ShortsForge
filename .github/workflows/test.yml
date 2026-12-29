@@ -1,0 +1,45 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Syntax check
+        run: node --check generators.js && node --check script.js && node --check tools/serve.mjs && node --check tools/package.mjs
+
+      - name: Install dev tooling
+        run: npm install --no-audit --no-fund
+
+      - name: Run test suite
+        run: npm test
+
+      - name: Build release packages
+        run: node tools/package.mjs
+
+      - name: Upload packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: shortsforge-packages-node${{ matrix.node }}
+          path: dist/*.zip
+          if-no-files-found: error
+          retention-days: 14

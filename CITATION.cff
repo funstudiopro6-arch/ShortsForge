@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "ShortsForge"
+message: "If you use ShortsForge in teaching, content or research, please cite it as below."
+type: software
+authors:
+  - name: "ShortsForge contributors"
+url: "https://github.com/funstudiopro6-arch/ShortsForge"
+repository-code: "https://github.com/funstudiopro6-arch/ShortsForge"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-29
+keywords:
+  - youtube shorts
+  - content creation
+  - video script
+  - storyboard
+  - captions
+  - seo
+  - static site
+abstract: >-
+  ShortsForge is a free, offline-first studio for planning YouTube Shorts:
+  ideas, hooks, timed scripts, storyboards, captions, editing plans,
+  thumbnails, metadata and an upload quality checklist, generated with
+  transparent templates and no external services.

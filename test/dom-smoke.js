@@ -240,6 +240,7 @@ assert(draftBefore && JSON.parse(draftBefore).id === S.project.id, 'draft saved 
 console.log('\n--- console errors ---');
 console.log(errors.length ? errors.join('\n') : '(none)');
 if (errors.length) process.exitCode = 1;
+else console.log('DOM SMOKE TESTS PASS');
 }
 
 if (document.readyState === 'loading') {

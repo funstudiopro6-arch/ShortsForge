@@ -2,7 +2,8 @@
 name: shortsforge
 description: Operate and extend ShortsForge — a dependency-free, offline-first YouTube Shorts planning studio (idea, hook, script, storyboard, captions, editing plan, thumbnail prompt, SEO, quality checklist, export). Use when a user asks for a complete Shorts content plan, wants help inside the ShortsForge app, or asks to modify the ShortsForge repository.
 license: MIT
-compatibility: Any static host (GitHub Pages, Netlify, local file://). Node 18+ only for the optional test scripts.
+version: 1.0.0
+compatibility: Any static host (GitHub Pages, Netlify, local file://). Node 18+ only for the optional CLI server and tests.
 ---
 
 # ShortsForge skill
@@ -12,6 +13,32 @@ ShortsForge turns one idea into a complete YouTube Shorts production plan: **IDE
 It is a static site: HTML5 + CSS3 + vanilla JavaScript, no build step, no framework, no network calls, no AI API, no keys, no tracking. Projects live in `localStorage`.
 
 This file tells an agent how the app works, how to use it for a creator, and how to change it without breaking its invariants.
+
+---
+
+## 0. Install this skill
+
+The skill is plain Markdown with YAML frontmatter, so it works with any agent that loads a `SKILL.md`.
+
+**Claude Code / compatible agents**
+
+```bash
+# project-scoped
+mkdir -p .claude/skills/shortsforge && cp SKILL.md .claude/skills/shortsforge/SKILL.md
+# or user-scoped
+mkdir -p ~/.claude/skills/shortsforge && cp SKILL.md ~/.claude/skills/shortsforge/SKILL.md
+```
+
+**Downloadable package**
+
+`npm run package` (or the release workflow on a `v*` tag) builds two archives in `dist/`:
+
+- `shortsforge-<version>.zip` — the full site, ready for any static host;
+- `shortsforge-skill-<version>.zip` — just `SKILL.md` + `LICENSE` for agent use.
+
+**npm**
+
+`npx shortsforge` serves the app locally (Node 18.17+, zero dependencies). `npm i -g shortsforge` installs the same CLI.
 
 ---
 
@@ -85,8 +112,13 @@ When a user asks for a Shorts plan, produce content that survives the first thre
 | `sw.js` | Offline shell (network-first navigation, stale-while-revalidate assets). `CACHE_VERSION` must be bumped on release. |
 | `manifest.webmanifest` | PWA metadata + icons. |
 | `assets/` | Favicon (SVG) and PNG app icons. |
-| `test/` | Optional dev tests: static integrity, generator sweep, jsdom click-through, persistence/import. |
-| `README.md` | User-facing docs, deployment, limitations, acceptance test. |
+| `test/` | Optional dev tests: static integrity, generator sweep, jsdom click-through, persistence/import, packaging + CLI server. |
+| `tools/serve.mjs` | Zero-dependency static server behind `npx shortsforge` / `npm start`. |
+| `tools/package.mjs` | Builds the app and skill zips in `dist/` (minimal ZIP writer, no deps). |
+| `404.html` | GitHub Pages fallback page (styled, self-contained). |
+| `README.md` | User-facing docs, install, deployment, limitations, acceptance test. |
+| `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff` | Release history, contribution rules, security policy, community standard, citation metadata. |
+| `.github/workflows/` | `test.yml` (CI), `deploy-pages.yml` (GitHub Pages), `release.yml` (tag → zips + release). |
 
 Load order in `index.html`: `generators.js` **before** `script.js`.
 

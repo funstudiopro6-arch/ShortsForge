@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in ShortsForge is broken or behaves unexpectedly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do not paste personal data or entire project backups —
+        a description of the steps is enough.
+  - type: input
+    id: version
+    attributes:
+      label: ShortsForge version
+      description: Shown in the footer, or the release tag you downloaded.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where does it happen?
+      options:
+        - Android phone browser (Chrome / Firefox / Samsung Internet)
+        - iPhone or iPad browser
+        - Desktop browser
+        - GitHub Pages deployment
+        - "`npx shortsforge` / local static server"
+        - Opened directly from a file
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Idea Lab, pick "Space"
+        2. Choose the 60s duration
+        3. Click "Write script"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: Include any console errors (Chrome DevTools → Console).
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I refreshed the page and the problem persisted.
+        - label: I searched existing issues for the same problem.
+          required: true

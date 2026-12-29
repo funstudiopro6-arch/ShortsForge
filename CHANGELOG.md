@@ -1,0 +1,44 @@
+# Changelog
+
+All notable changes to ShortsForge are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] — 2026-12-29
+
+First public release: **Forge Better Shorts.**
+
+### Added
+
+- **Guided 10-stage workflow** — Idea Lab, Hook Studio, ScriptForge, Storyboard Studio, Caption Studio, Editing Studio, Thumbnail Studio, SEOForge, Upload Quality Checker and Export, with stage navigation, progress and per-stage completion state.
+- **Idea Lab** — 8 niches (science/tech, geography, history, AI/future, education/facts, gaming, space, mystery), curated topics plus custom-topic scaffold mode, audience and video-format selection, six generated angles per run.
+- **Hook Studio** — six hook styles (curiosity, shock, question, story, challenge, reveal), read-time estimates against the three-second window, rationale and first-frame suggestions.
+- **ScriptForge** — 15/30/45/55/60-second scripts with hook, scene-by-scene narration, visuals, voiceover notes, captions, SFX, music, transitions and CTA; English, Hindi, Hinglish and Spanish framing; word-budget feedback.
+- **Storyboard Studio** — scene number, duration, image prompt, camera move, VO, overlay, SFX, music, transition, copy-as-prompt.
+- **Caption Studio** — subtitle draft, short captions, highlighted keywords and emoji captions with clearly-labelled *estimated* timing (no audio analysis, no sync claims).
+- **Editing Studio** — plans for CapCut, Alight Motion, Premiere Pro, After Effects and DaVinci Resolve covering cuts, zooms, shakes, transitions, grading, sound and subtitle placement.
+- **Thumbnail Studio** — subject, background, composition, lighting, palette, angle, expression and text prompt.
+- **SEOForge** — title candidates, description, keywords, tags, hashtags, pinned comment and search phrases, without keyword stuffing.
+- **Upload Quality Checker** — 18 interactive checks across format, audio/subtitles, retention and metadata, with notes and completeness scoring.
+- **Project library** — save, rename, duplicate, delete, search, open; autosaved draft and preferences; max 40 projects in `localStorage`.
+- **Exports** — full TXT production plan and JSON project/backup export, JSON import, copy-to-clipboard, print stylesheet.
+- **Offline PWA** — service worker offline shell, web app manifest, SVG and PNG icons, installable on Android.
+- **Packaging** — publishable npm package (`npx shortsforge`, zero-dependency static server in `tools/serve.mjs`) and `npm run package` release zips for the app and the skill (`tools/package.mjs`, no dependencies).
+- **Agent skill** — `SKILL.md` with YAML frontmatter: short-form strategy playbook, content-engine API, project model, recipes, testing contract and guardrails.
+- **Docs and community files** — README, CHANGELOG, CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, CITATION.cff, MIT LICENSE, issue and pull-request templates, CI, GitHub Pages and release workflows.
+- **Tests** — static integrity check, niche × topic × duration × language × style generator sweep, jsdom click-through, persistence/import test and packaging/CLI-server test.
+
+### Fixed
+
+- Mixed-topic projects no longer lose their curated topic when ideas are generated; an explicitly chosen idea still drives the script, storyboard and exports.
+- Regenerating a script now invalidates downstream storyboard, captions, SEO, thumbnail and editing plans instead of leaving stale content behind.
+- Hook and title templates are agreement-neutral, so plural and singular topics both read correctly; hooks no longer end mid-clause.
+- Fact banks are consumed once per script, with topic-angle fallbacks instead of repeated lines.
+- Backup export always includes the newest draft; brand links no longer jump the page; the manifest no longer declares an `id` that breaks GitHub Pages scopes.
+
+### Notes
+
+- Generation is **template-driven**, not AI. Facts, rights and metadata must be verified by the creator; the UI says so on every relevant panel.
+- Caption timing is an estimate derived from duration and word count — the app does not read audio.
+- Non-English modes localise framing and calls to action; factual lines stay in English and are labelled as such.
+
+[1.0.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.0.0

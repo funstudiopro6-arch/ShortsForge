@@ -10,6 +10,7 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 
 - [What it does](#what-it-does)
 - [Quick start](#quick-start)
+- [Install as a package](#install-as-a-package)
 - [Deploy to GitHub Pages](#deploy-to-github-pages)
 - [Install on Android](#install-on-android)
 - [How the generation works (and what it cannot do)](#how-the-generation-works-and-what-it-cannot-do)
@@ -17,10 +18,13 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 - [Project structure](#project-structure)
 - [Workflow and shortcuts](#workflow-and-shortcuts)
 - [Accessibility and performance](#accessibility-and-performance)
+- [Development tests](#development-tests)
+- [Build release packages](#build-release-packages)
 - [Manual acceptance test](#manual-acceptance-test)
 - [Known limitations](#known-limitations)
 - [Roadmap ideas](#roadmap-ideas)
 - [Agent skill file](#agent-skill-file)
+- [Community files](#community-files)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -62,11 +66,35 @@ Then either:
 2. Or serve it locally (recommended for testing the PWA/offline shell):
 
 ```bash
+npm start                 # node tools/serve.mjs → http://127.0.0.1:8080 (no install needed)
+# or, with nothing but Python:
 python3 -m http.server 8080
-# open http://localhost:8080
 ```
 
 No `npm install`, no bundler, no build output.
+
+---
+
+## Install as a package
+
+ShortsForge is published as an npm package with **zero runtime dependencies**. The package ships the whole site plus a tiny static server so you can preview it from anywhere — including your phone.
+
+```bash
+npx shortsforge                        # http://127.0.0.1:8080
+npx shortsforge --port 3000            # different port
+npx shortsforge --host 0.0.0.0         # reachable from your phone on the same Wi-Fi
+npx shortsforge --root ./mysite        # serve an extracted release zip instead
+```
+
+Global install works the same way:
+
+```bash
+npm i -g shortsforge && shortsforge --port 8080
+```
+
+The server is deliberately boring: GET/HEAD only, ETag + `304` revalidation, directory traversal blocked, dotfiles hidden, correct MIME types, a styled `404.html`, and no dependency tree. Node **18.17+** is required for the CLI; the app itself needs no Node at all.
+
+**Prefer a plain archive?** Download `shortsforge-<version>.zip` from [Releases](https://github.com/funstudiopro6-arch/ShortsForge/releases) (or build it yourself — see [Build release packages](#build-release-packages)), unzip it, and open `index.html` or drop the folder on any static host.
 
 ---
 
@@ -77,6 +105,8 @@ No `npm install`, no bundler, no build output.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select branch **`main`** and folder **`/ (root)`**, then **Save**.
 5. Your site appears at `https://<username>.github.io/ShortsForge/` within a minute or two.
+
+Or skip the settings: the included workflow (`.github/workflows/deploy-pages.yml`) publishes the root on every push to `main`. Choose **Source → GitHub Actions** once and it takes over. The `Tests` workflow runs the full suite on Node 20 and 22 for every push and pull request.
 
 Notes:
 
@@ -137,17 +167,32 @@ ShortsForge/
 ├── generators.js         # Content banks + template engine (window.SFGen)
 ├── manifest.webmanifest  # PWA manifest
 ├── sw.js                 # Offline shell service worker (cache versioned)
+├── 404.html              # Styled GitHub Pages fallback
 ├── assets/
 │   ├── favicon.svg
 │   ├── apple-touch-icon.png
 │   ├── icon-192.png
 │   ├── icon-512.png      # maskable
 │   └── icon-maskable.svg
-├── test/                 # Optional dev tests (static, generator sweep, DOM smoke)
-├── package.json          # Dev tooling only — the site has no runtime dependency
-├── SKILL.md              # Agent skill: how to use/extend ShortsForge
-├── README.md
+├── tools/
+│   ├── serve.mjs         # Zero-dependency static server (`npx shortsforge`)
+│   └── package.mjs       # Builds dist/ app + skill zips (minimal ZIP writer)
+├── test/                 # Optional dev tests (static, sweep, DOM, persistence, packaging)
+├── .github/
+│   ├── workflows/        # test.yml, deploy-pages.yml, release.yml
+│   └── ISSUE_TEMPLATE/   # Bug and feature forms, PR template
+├── package.json          # Publishable package: bin + files + dev scripts
+├── SKILL.md              # Agent skill (YAML frontmatter): playbook, API, guardrails
+├── README.md             # This file
+├── CHANGELOG.md          # Release history (Keep a Changelog)
+├── CONTRIBUTING.md       # Setup, style, content rules, release process
+├── SECURITY.md           # Threat model and private reporting
+├── CODE_OF_CONDUCT.md    # Contributor Covenant 2.1
+├── CITATION.cff          # Citation metadata
 ├── LICENSE               # MIT
+├── .editorconfig
+├── .gitattributes
+├── .nvmrc                # Node 20 for tooling
 ├── .gitignore
 └── .nojekyll             # GitHub Pages
 ```
@@ -178,27 +223,44 @@ ShortsForge/
 
 ---
 
-## Development tests (optional)
+## Development tests
 
-The app itself needs no install. A jsdom-based smoke test is included for contributors:
+The app itself needs no install. The only dev dependency is jsdom, used to boot the real page in Node:
 
 ```bash
-npm install            # installs jsdom (dev-only)
-npm test               # static integrity + generator sweep + DOM click-through
+npm install            # jsdom, dev-only
+npm test               # all five suites
 ```
 
 - `test/static-check.js` — duplicate IDs, missing icon symbols, unhandled `data-act` buttons, broken local asset paths.
 - `test/sweep.js` — generates every niche × topic × duration × language × style combination and asserts scene durations, prompts, captions, tags and exports.
 - `test/dom-smoke.js` — boots the real page in jsdom and clicks through every stage, saves, refreshes, reopens, renames, duplicates, deletes, exports and imports.
 - `test/persistence-test.js` — reloads the app from saved `localStorage`, verifies stage/content restore, then tests JSON backup import (including malformed files) and localised narration.
+- `test/package-test.js` — validates the npm package metadata, boots `tools/serve.mjs` and checks status codes, headers, 304s, 404s, traversal blocking and method rejection, then builds the release zips and reads their central directory.
+
+Run one at a time with `npm run test:static`, `test:sweep`, `test:dom`, `test:persist` or `test:package`. CI (`.github/workflows/test.yml`) runs the whole suite on Node 20 and 22.
 
 `node_modules/` is gitignored; nothing from the test stack ships to the browser.
 
 ---
 
+## Build release packages
+
+`tools/package.mjs` writes two dependency-free archives into `dist/` (gitignored):
+
+```bash
+npm run package
+#   dist/shortsforge-1.0.0.zip         the full site (index.html … assets/, docs, license)
+#   dist/shortsforge-skill-1.0.0.zip   SKILL.md + LICENSE for AI agents
+```
+
+Both archives extract into their own top-level folder. On a `v*` tag, `.github/workflows/release.yml` runs the tests, builds both zips and attaches them to a GitHub release with generated notes.
+
+---
+
 ## Manual acceptance test
 
-The automated suites used while building are described in [SKILL.md](SKILL.md#testing). For a human pass:
+The automated suites used while building are described in [SKILL.md](SKILL.md#10-testing-contract). For a human pass:
 
 1. Generate ideas for each niche, pick one, then generate hooks.
 2. Generate a 60s script, check the scene times add up to 60 and each scene has narration/visual/caption/SFX/music/transition.
@@ -245,7 +307,33 @@ Honest list — these are not hidden behind "coming soon":
 
 ## Agent skill file
 
-`SKILL.md` at the repository root is a self-contained skill description for AI coding agents: repository map, generator API, content-bank rules, design constraints and test commands. Point an agent at it before asking for changes so it extends the app instead of rewriting it.
+`SKILL.md` at the repository root is a self-contained [agent skill](https://docs.claude.com/en/docs/claude-code/skills) with YAML frontmatter (`name`, `description`, `license`, `version`, `compatibility`). It covers two jobs: the short-form strategy playbook an agent needs to produce a real plan, and the engineering contract needed to extend the app (repository map, `window.SFGen` API, project model, recipes, tests, guardrails).
+
+Install it for Claude Code or a compatible agent:
+
+```bash
+# project-scoped
+mkdir -p .claude/skills/shortsforge && cp SKILL.md .claude/skills/shortsforge/SKILL.md
+# or user-scoped
+mkdir -p ~/.claude/skills/shortsforge && cp SKILL.md ~/.claude/skills/shortsforge/SKILL.md
+```
+
+Or take `shortsforge-skill-<version>.zip` from [Releases](https://github.com/funstudiopro6-arch/ShortsForge/releases) and unzip it straight into your skills folder.
+
+---
+
+## Community files
+
+| File | Purpose |
+|------|---------|
+| [CHANGELOG.md](CHANGELOG.md) | Every release, in Keep a Changelog format. |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Setup, what lives where, content rules, test gates, release steps. |
+| [SECURITY.md](SECURITY.md) | Threat model (static, local storage, untrusted imports) and private reporting. |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1. |
+| [CITATION.cff](CITATION.cff) | How to cite the project. |
+| [SKILL.md](SKILL.md) | Agent skill for using and extending ShortsForge. |
+
+GitHub issue forms (bug report, feature request) and a pull-request checklist live in `.github/`.
 
 ---
 

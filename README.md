@@ -106,7 +106,7 @@ The server is deliberately boring: GET/HEAD only, ETag + `304` revalidation, dir
 4. Select branch **`main`** and folder **`/ (root)`**, then **Save**.
 5. Your site appears at `https://<username>.github.io/ShortsForge/` within a minute or two.
 
-Or skip the settings: the included workflow (`.github/workflows/deploy-pages.yml`) publishes the root on every push to `main`. Choose **Source → GitHub Actions** once and it takes over. The `Tests` workflow runs the full suite on Node 20 and 22 for every push and pull request.
+Or skip the settings: the included workflow (`.github/workflows/deploy-pages.yml`) stages the app files and publishes them on every push to `main`. Choose **Source → GitHub Actions** once and it takes over. The `Tests` workflow runs the full suite on Node 20 and 22 for every push and pull request.
 
 Notes:
 

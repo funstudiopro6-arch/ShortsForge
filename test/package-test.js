@@ -95,6 +95,30 @@ function zipEntryNames(buffer) {
   });
   ok('every published file exists', filesMissing.length === 0, filesMissing.join(', '));
   ok('files list ships the skill', (pkg.files || []).includes('SKILL.md'));
+  ok('files list ships the creator suite', (pkg.files || []).includes('skills/'));
+
+  /* 1b. two skill layers and their agent entry points */
+  const suitePath = path.join(root, 'skills/creator-suite.md');
+  const suite = existsSync(suitePath) ? readFileSync(suitePath, 'utf8') : '';
+  const modules = (suite.match(/^## Skill \d{2} — /gm) || []).length;
+  ok('creator suite exists', suite.length > 10000, String(suite.length));
+  ok('creator suite contains 20 skill modules', modules === 20, String(modules));
+  ok('creator suite declares frontmatter', suite.startsWith('---\nname: shortsforge-creator-suite'));
+  ok('skills index exists', existsSync(path.join(root, 'skills/README.md')));
+
+  ['.claude/skills/shortsforge/SKILL.md', '.agents/skills/shortsforge/SKILL.md'].forEach(function (entry) {
+    const full = path.join(root, entry);
+    const text = existsSync(full) ? readFileSync(full, 'utf8') : '';
+    ok(entry + ' exists with frontmatter', text.startsWith('---\nname: shortsforge') && /description:\s*\S/.test(text), text.slice(0, 40));
+    ok(entry + ' points at the creator suite', text.includes('creator-suite.md'));
+  });
+
+  ['CLAUDE.md', 'AGENTS.md'].forEach(function (file) {
+    const full = path.join(root, file);
+    const text = existsSync(full) ? readFileSync(full, 'utf8') : '';
+    ok(file + ' is present and references the suite', text.includes('creator-suite.md'), String(text.length));
+    ok(file + ' requires the test gate', text.includes('npm test'));
+  });
 
   /* 2. the CLI server behaves */
   const port = 8791;
@@ -168,7 +192,7 @@ function zipEntryNames(buffer) {
       const names = zipEntryNames(buffer);
       ok('app zip central directory parses', Array.isArray(names) && names.length > 10, names ? String(names.length) : 'null');
       if (names) {
-        const required = ['index.html', 'style.css', 'script.js', 'generators.js', 'sw.js', 'manifest.webmanifest', 'README.md', 'LICENSE', 'SKILL.md', 'assets/favicon.svg'];
+        const required = ['index.html', 'style.css', 'script.js', 'generators.js', 'sw.js', 'manifest.webmanifest', 'README.md', 'LICENSE', 'SKILL.md', 'CLAUDE.md', 'AGENTS.md', 'skills/creator-suite.md', 'assets/favicon.svg'];
         const missingEntries = required.filter(function (file) {
           return !names.includes('shortsforge-' + pkg.version + '/' + file);
         });
@@ -180,9 +204,12 @@ function zipEntryNames(buffer) {
     if (built.includes(skillZip)) {
       const buffer = readFileSync(path.join(out, skillZip));
       const names = zipEntryNames(buffer) || [];
-      ok('skill zip contains SKILL.md and LICENSE',
-        names.includes('shortsforge-skill-' + pkg.version + '/SKILL.md') && names.includes('shortsforge-skill-' + pkg.version + '/LICENSE'),
-        names.join(', '));
+      const prefix = 'shortsforge-skill-' + pkg.version + '/';
+      const requiredSkillEntries = ['SKILL.md', 'LICENSE', 'skills/creator-suite.md', 'skills/README.md', '.claude/skills/shortsforge/SKILL.md', '.agents/skills/shortsforge/SKILL.md'];
+      const missingSkillEntries = requiredSkillEntries.filter(function (entry) {
+        return !names.includes(prefix + entry);
+      });
+      ok('skill zip bundles the whole skill package', missingSkillEntries.length === 0, missingSkillEntries.join(', '));
     }
   } catch (error) {
     ok('packaging ran', false, error.message);

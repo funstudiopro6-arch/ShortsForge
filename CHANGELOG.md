@@ -3,6 +3,29 @@
 All notable changes to ShortsForge are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] — 2026-12-29
+
+Creator skill suite and multi-agent entry points.
+
+### Added
+
+- **Creator skill suite** — `skills/creator-suite.md`: 20 combined specialist workflows (strategy, topic research, idea generation, audience positioning, hooks, scripting, retention editing, storyboards, visual prompts, thumbnails, captions, voiceover, sound design, editing, maps/geography, fact-checking, SEO, quality/rights audit, series planning, analytics) with an operating-principles section, full production pipeline and output contract.
+- **Skills index** — `skills/README.md` maps the creative suite, engineering contract, entry points and install steps.
+- **Claude Code entry point** — `.claude/skills/shortsforge/SKILL.md` (loads the suite plus the engineering contract).
+- **Codex / agent entry point** — `.agents/skills/shortsforge/SKILL.md`.
+- **Repository agent instructions** — `CLAUDE.md` and `AGENTS.md`: free/static-only rules, no secrets, functional controls, honest labelling, `npm test` gate.
+- **`npm run check`** — fast syntax, ID, icon and asset-path gate for agents and quick local runs.
+
+### Changed
+
+- Version bumped to **1.1.0**; `npx shortsforge --version` now reads the version from `package.json`.
+- Release packages include `skills/`, `CLAUDE.md` and `AGENTS.md`; the skill zip now bundles the full skill package (contract, suite, both entry points, license).
+- README documents the two skill layers and the agent entry points.
+
+### Not adopted
+
+- Standalone markdown issue templates and a second Pages workflow were not added: this repository already ships richer YAML issue forms and a Pages workflow that stages only the app files, so duplicates would split maintenance and double-deploy.
+
 ## [1.0.0] — 2026-12-29
 
 First public release: **Forge Better Shorts.**
@@ -41,4 +64,5 @@ First public release: **Forge Better Shorts.**
 - Caption timing is an estimate derived from duration and word count — the app does not read audio.
 - Non-English modes localise framing and calls to action; factual lines stay in English and are labelled as such.
 
+[1.1.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.1.0
 [1.0.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.0.0

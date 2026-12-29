@@ -18,6 +18,8 @@ This file tells an agent how the app works, how to use it for a creator, and how
 
 ## 0. Install this skill
 
+This file is the **engineering contract** and quick production playbook. The **20-module creative suite** lives in [`skills/creator-suite.md`](skills/creator-suite.md); the repository also ships ready-made agent entry points at `.claude/skills/shortsforge/SKILL.md` (Claude Code) and `.agents/skills/shortsforge/SKILL.md` (Codex-style agents), plus [`CLAUDE.md`](CLAUDE.md) and [`AGENTS.md`](AGENTS.md).
+
 The skill is plain Markdown with YAML frontmatter, so it works with any agent that loads a `SKILL.md`.
 
 **Claude Code / compatible agents**
@@ -34,7 +36,7 @@ mkdir -p ~/.claude/skills/shortsforge && cp SKILL.md ~/.claude/skills/shortsforg
 `npm run package` (or the release workflow on a `v*` tag) builds two archives in `dist/`:
 
 - `shortsforge-<version>.zip` — the full site, ready for any static host;
-- `shortsforge-skill-<version>.zip` — just `SKILL.md` + `LICENSE` for agent use.
+- `shortsforge-skill-<version>.zip` — `SKILL.md`, `skills/creator-suite.md`, both agent entry points and `LICENSE`.
 
 **npm**
 
@@ -116,6 +118,10 @@ When a user asks for a Shorts plan, produce content that survives the first thre
 | `tools/serve.mjs` | Zero-dependency static server behind `npx shortsforge` / `npm start`. |
 | `tools/package.mjs` | Builds the app and skill zips in `dist/` (minimal ZIP writer, no deps). |
 | `404.html` | GitHub Pages fallback page (styled, self-contained). |
+| `skills/creator-suite.md` | Canonical 20-skill creator suite (strategy → analytics), agent-facing. |
+| `skills/README.md` | Skills index, layer map and install instructions. |
+| `.claude/skills/shortsforge/SKILL.md`, `.agents/skills/shortsforge/SKILL.md` | Agent entry points that load the suite plus this contract. |
+| `CLAUDE.md`, `AGENTS.md` | Standalone repository instructions for Claude Code and Codex-style agents. |
 | `README.md` | User-facing docs, install, deployment, limitations, acceptance test. |
 | `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff` | Release history, contribution rules, security policy, community standard, citation metadata. |
 | `.github/workflows/` | `test.yml` (CI), `deploy-pages.yml` (GitHub Pages), `release.yml` (tag → zips + release). |
@@ -132,7 +138,8 @@ python3 -m http.server 8080        # http://localhost:8080
 
 # optional dev checks (jsdom is a devDependency only)
 npm install
-npm test                           # static + sweep + DOM smoke + persistence
+npm run check                      # fast: syntax, ids, icons, asset paths
+npm test                           # static + sweep + DOM smoke + persistence + packaging
 node --check generators.js && node --check script.js
 ```
 
@@ -309,5 +316,7 @@ Definition of done:
 - If you add a language, localise **frames and CTAs only** and keep the English-fact caveat visible in the UI and docs.
 - Keep README limitations in sync with reality; honesty is a feature of this project.
 - Commit on the current branch only, with descriptive messages.
+- Bump `version` in `package.json` and add a `CHANGELOG.md` entry for releases; bump `CACHE_VERSION` in `sw.js` whenever the app shell changes.
+- Keep both skill layers truthful: this file for engineering, `skills/creator-suite.md` for creative workflows — do not duplicate the 20 modules elsewhere.
 
 *ShortsForge — Forge Better Shorts.*

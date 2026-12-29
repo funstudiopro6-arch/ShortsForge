@@ -23,7 +23,9 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 - [Manual acceptance test](#manual-acceptance-test)
 - [Known limitations](#known-limitations)
 - [Roadmap ideas](#roadmap-ideas)
-- [Agent skill file](#agent-skill-file)
+- [Agent skills](#agent-skills)
+- [Creator skill suite (20 skills)](#creator-skill-suite-20-skills)
+- [AI agent entry points](#ai-agent-entry-points)
 - [Community files](#community-files)
 - [Contributing](#contributing)
 - [License](#license)
@@ -174,6 +176,13 @@ ShortsForge/
 │   ├── icon-192.png
 │   ├── icon-512.png      # maskable
 │   └── icon-maskable.svg
+├── skills/
+│   ├── creator-suite.md  # 20 combined specialist skills (creative + production)
+│   └── README.md         # Skills index and install notes
+├── .claude/skills/shortsforge/SKILL.md   # Claude Code skill entry point
+├── .agents/skills/shortsforge/SKILL.md   # Codex / agent skill entry point
+├── CLAUDE.md             # Claude Code repository instructions
+├── AGENTS.md             # Codex / agent repository instructions
 ├── tools/
 │   ├── serve.mjs         # Zero-dependency static server (`npx shortsforge`)
 │   └── package.mjs       # Builds dist/ app + skill zips (minimal ZIP writer)
@@ -305,20 +314,68 @@ Honest list — these are not hidden behind "coming soon":
 
 ---
 
-## Agent skill file
+## Agent skills
 
-`SKILL.md` at the repository root is a self-contained [agent skill](https://docs.claude.com/en/docs/claude-code/skills) with YAML frontmatter (`name`, `description`, `license`, `version`, `compatibility`). It covers two jobs: the short-form strategy playbook an agent needs to produce a real plan, and the engineering contract needed to extend the app (repository map, `window.SFGen` API, project model, recipes, tests, guardrails).
+ShortsForge ships **two complementary skill layers** plus ready-made entry points:
 
-Install it for Claude Code or a compatible agent:
+| Layer | File | Purpose |
+|-------|------|---------|
+| Engineering contract | [`SKILL.md`](SKILL.md) | Repo map, `window.SFGen` API, project model, recipes, test contract, guardrails. |
+| Creative suite | [`skills/creator-suite.md`](skills/creator-suite.md) | 20 specialist creator workflows — strategy, research, ideas, hooks, scripts, retention, storyboards, visual prompts, thumbnails, captions, voiceover, sound, editing, SEO, quality/rights audit, series planning, analytics. |
+| Claude Code entry | [`.claude/skills/shortsforge/SKILL.md`](.claude/skills/shortsforge/SKILL.md) | Loads both layers; already in this repository. |
+| Codex / agent entry | [`.agents/skills/shortsforge/SKILL.md`](.agents/skills/shortsforge/SKILL.md) | Same, for agents that read `.agents/skills/`. |
+
+`SKILL.md` is a self-contained [agent skill](https://docs.claude.com/en/docs/claude-code/skills) with YAML frontmatter (`name`, `description`, `license`, `version`, `compatibility`). The 20 modules live in one canonical file so the Claude and Codex entry points cannot drift apart.
+
+Or take `shortsforge-skill-<version>.zip` from [Releases](https://github.com/funstudiopro6-arch/ShortsForge/releases) — it bundles `SKILL.md`, the creator suite, both entry points and the license. `npm run package` builds the same archive locally.
+
+---
+
+## Creator skill suite (20 skills)
+
+[`skills/creator-suite.md`](skills/creator-suite.md) is a single operating manual, not 20 scattered prompts. Open the heading you need, or follow the production pipeline at the end of the file for a full pack.
+
+1. Shorts Strategy Architect
+2. Topic and Trend Researcher
+3. Idea Lab Generator
+4. Audience and Niche Positioning Specialist
+5. Hook Architect
+6. Shorts Scriptwriter
+7. Retention and Story-Structure Editor
+8. Storyboard and Shot-List Designer
+9. AI Visual Prompt Engineer
+10. Thumbnail and Cover Art Director
+11. Caption and Subtitle Formatter
+12. Voiceover and Narration Coach
+13. Music and Sound-Design Planner
+14. Editing Workflow Specialist
+15. Maps, Geography, and Countryball Shorts Specialist
+16. Science and Education Fact-Checker
+17. YouTube SEO and Metadata Specialist
+18. Upload Quality, Accessibility, and Rights Auditor
+19. Series, Repurposing, and Content Calendar Planner
+20. Analytics and Iteration Coach
+
+The suite enforces the same honesty rules as the app: templates are not research, claims need real sources when accuracy matters, and nothing may be described as generated, rendered or uploaded unless it actually was.
+
+---
+
+## AI agent entry points
+
+| Agent | Entry point | Repository instructions |
+|-------|-------------|-------------------------|
+| Claude Code | [`.claude/skills/shortsforge/SKILL.md`](.claude/skills/shortsforge/SKILL.md) | [`CLAUDE.md`](CLAUDE.md) |
+| OpenAI Codex / compatible agents | [`.agents/skills/shortsforge/SKILL.md`](.agents/skills/shortsforge/SKILL.md) | [`AGENTS.md`](AGENTS.md) |
+
+Both entry points reference `skills/creator-suite.md` rather than copying it. Install project-scoped by keeping these folders, or user-scoped:
 
 ```bash
-# project-scoped
-mkdir -p .claude/skills/shortsforge && cp SKILL.md .claude/skills/shortsforge/SKILL.md
-# or user-scoped
-mkdir -p ~/.claude/skills/shortsforge && cp SKILL.md ~/.claude/skills/shortsforge/SKILL.md
+mkdir -p ~/.claude/skills/shortsforge
+cp .claude/skills/shortsforge/SKILL.md ~/.claude/skills/shortsforge/SKILL.md
+mkdir -p ~/shortsforge-skills && cp skills/creator-suite.md ~/shortsforge-skills/
 ```
 
-Or take `shortsforge-skill-<version>.zip` from [Releases](https://github.com/funstudiopro6-arch/ShortsForge/releases) and unzip it straight into your skills folder.
+`CLAUDE.md` and `AGENTS.md` are standalone files: agents that do not support skills still get the repository rules (free/static-only, no secrets, every control functional, `npm test` before claiming done, honest labelling).
 
 ---
 
@@ -331,7 +388,9 @@ Or take `shortsforge-skill-<version>.zip` from [Releases](https://github.com/fun
 | [SECURITY.md](SECURITY.md) | Threat model (static, local storage, untrusted imports) and private reporting. |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1. |
 | [CITATION.cff](CITATION.cff) | How to cite the project. |
-| [SKILL.md](SKILL.md) | Agent skill for using and extending ShortsForge. |
+| [SKILL.md](SKILL.md) | Engineering skill: architecture, generator API, project model, tests. |
+| [skills/creator-suite.md](skills/creator-suite.md) | 20-skill creator suite for planning and producing Shorts. |
+| [CLAUDE.md](CLAUDE.md), [AGENTS.md](AGENTS.md) | Repository instructions for Claude Code and Codex-style agents. |
 
 GitHub issue forms (bug report, feature request) and a pull-request checklist live in `.github/`.
 

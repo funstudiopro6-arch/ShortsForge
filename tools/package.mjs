@@ -159,10 +159,20 @@ const APP_FILES = [
   'README.md',
   'LICENSE',
   'SKILL.md',
+  'CLAUDE.md',
+  'AGENTS.md',
+  'skills/',
   'assets/'
 ];
 
-const SKILL_FILES = ['SKILL.md', 'LICENSE'];
+const SKILL_FILES = [
+  'SKILL.md',
+  'LICENSE',
+  'skills/creator-suite.md',
+  'skills/README.md',
+  '.claude/skills/shortsforge/SKILL.md',
+  '.agents/skills/shortsforge/SKILL.md'
+];
 
 async function buildTarget({ name, prefix, files, out, version }) {
   const entries = await collect(files);

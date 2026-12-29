@@ -1,6 +1,6 @@
 {
   "name": "shortsforge",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Forge Better Shorts — a free, offline-first YouTube Shorts planning studio: ideas, hooks, timed scripts, storyboards, captions, editing plans, thumbnails, SEO and a quality checklist. Zero runtime dependencies.",
   "keywords": [
     "youtube-shorts",
@@ -44,7 +44,10 @@
     "README.md",
     "LICENSE",
     "tools/serve.mjs",
-    "tools/package.mjs"
+    "tools/package.mjs",
+    "skills/",
+    "CLAUDE.md",
+    "AGENTS.md"
   ],
   "engines": {
     "node": ">=18.17"
@@ -59,7 +62,8 @@
     "test:sweep": "node test/sweep.js",
     "test:dom": "node test/dom-smoke.js",
     "test:persist": "node test/persistence-test.js",
-    "test:package": "node test/package-test.js"
+    "test:package": "node test/package-test.js",
+    "check": "node test/static-check.js"
   },
   "devDependencies": {
     "jsdom": "^24.1.0"

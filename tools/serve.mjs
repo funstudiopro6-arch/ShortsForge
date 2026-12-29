@@ -12,13 +12,19 @@
  * because `npx shortsforge` is the fastest way to preview on a phone.
  */
 import { createServer } from 'node:http';
-import { createReadStream, promises as fs } from 'node:fs';
+import { createReadStream, promises as fs, readFileSync } from 'node:fs';
 import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const VERSION = '1.0.0';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const PACKAGE_ROOT = resolve(HERE, '..');
+const VERSION = (() => {
+  try {
+    return JSON.parse(readFileSync(join(PACKAGE_ROOT, 'package.json'), 'utf8')).version || '1.1.0';
+  } catch {
+    return '1.1.0';
+  }
+})();
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

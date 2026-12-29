@@ -162,6 +162,8 @@ const APP_FILES = [
   'CLAUDE.md',
   'AGENTS.md',
   'skills/',
+  'docs/',
+  'prompts/',
   'assets/'
 ];
 

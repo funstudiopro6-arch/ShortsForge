@@ -122,6 +122,8 @@ When a user asks for a Shorts plan, produce content that survives the first thre
 | `skills/README.md` | Skills index, layer map and install instructions. |
 | `.claude/skills/shortsforge/SKILL.md`, `.agents/skills/shortsforge/SKILL.md` | Agent entry points that load the suite plus this contract. |
 | `CLAUDE.md`, `AGENTS.md` | Standalone repository instructions for Claude Code and Codex-style agents. |
+| `docs/USAGE.md`, `docs/ARCHITECTURE.md`, `docs/DEPLOYMENT.md`, `docs/HONESTY.md` | User guide, architecture/data flow, deployment options, honesty and verification rules. |
+| `prompts/` | Six reusable prompt templates (script, storyboard, thumbnail, SEO, QC, series) that pair with the workflow. |
 | `README.md` | User-facing docs, install, deployment, limitations, acceptance test. |
 | `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff` | Release history, contribution rules, security policy, community standard, citation metadata. |
 | `.github/workflows/` | `test.yml` (CI), `deploy-pages.yml` (GitHub Pages), `release.yml` (tag → zips + release). |
@@ -139,9 +141,11 @@ python3 -m http.server 8080        # http://localhost:8080
 # optional dev checks (jsdom is a devDependency only)
 npm install
 npm run check                      # fast: syntax, ids, icons, asset paths
-npm test                           # static + sweep + DOM smoke + persistence + packaging
+npm test                           # static + sweep + DOM + persistence + docs + packaging
 node --check generators.js && node --check script.js
 ```
+
+Docs gate: `node test/docs-check.js` verifies the guides exist, every relative Markdown link and anchor resolves, prompt templates keep their rules, and the README links the docs.
 
 Manual pass: generate every stage, change niche/tone/style/language, save, refresh, reopen from the library, rename/duplicate/delete, export TXT + JSON, re-import, and click through on a narrow (360 px) viewport.
 
@@ -293,6 +297,7 @@ node test/static-check.js     # ids, icon symbols, data-act handlers, local asse
 node test/sweep.js            # all niches × topics × durations × languages × styles
 node test/dom-smoke.js        # full click-through, library, exports (needs jsdom)
 node test/persistence-test.js # reload from localStorage, backup import, malformed import
+node test/docs-check.js       # docs, prompt templates, relative links and anchors
 ```
 
 Definition of done:

@@ -30,6 +30,7 @@
     <symbol id="i-hook" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></symbol>
     <symbol id="i-script" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
     <symbol id="i-storyboard" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M3 15h18M9 4v16M15 4v16"/></symbol>
+    <symbol id="i-series" viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="m3 12.5 9 4.5 9-4.5M3 17l9 4.5 9-4.5"/></symbol>
     <symbol id="i-captions" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M7 11h4M7 15h6M14 11h3"/></symbol>
     <symbol id="i-editing" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
     <symbol id="i-thumbnail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
@@ -151,11 +152,15 @@
               <button type="button" class="btn btn-ghost" data-act="surprise-ideas">
                 <svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg> Surprise me
               </button>
+              <button type="button" class="btn btn-ghost" data-act="gen-series">
+                <svg class="ico" aria-hidden="true"><use href="#i-series"/></svg> Build a 5-Short series
+              </button>
               <p class="hint">Template-driven from a curated bank of 48 topics. No AI API, no keys, no uploads.</p>
             </div>
           </div>
 
           <div class="results" id="ideaResults" aria-live="polite"></div>
+          <div class="results" id="seriesResults" aria-live="polite"></div>
 
           <div class="panel-foot">
             <p class="foot-note">Choose one idea — it follows you through every later step.</p>
@@ -318,6 +323,20 @@
           </div>
 
           <div class="results" id="captionsResults" aria-live="polite"></div>
+
+          <div class="card">
+            <h3 class="card-title">Caption files</h3>
+            <p class="card-body">Download the estimated timings as a subtitle file and fix them on import. Both files carry a timing note, because no audio was analysed.</p>
+            <div class="export-grid">
+              <button type="button" class="btn btn-ghost" data-act="download-srt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .srt
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="download-vtt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .vtt
+              </button>
+            </div>
+            <p class="hint">Estimated, not synced: re-align in CapCut, Premiere or Resolve before publishing.</p>
+          </div>
 
           <div class="panel-foot">
             <button type="button" class="btn btn-ghost" data-act="stage" data-to="storyboard">← Storyboard</button>
@@ -485,6 +504,12 @@
               <button type="button" class="btn btn-ghost" data-act="export-json">
                 <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download JSON
               </button>
+              <button type="button" class="btn btn-ghost" data-act="download-srt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .srt
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="download-vtt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .vtt
+              </button>
               <button type="button" class="btn btn-ghost" data-act="copy-all">
                 <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg> Copy full plan
               </button>
@@ -492,7 +517,7 @@
                 <svg class="ico" aria-hidden="true"><use href="#i-save"/></svg> Save to library
               </button>
             </div>
-            <p class="hint">TXT is the shoot document. JSON restores the exact project, including checklist state.</p>
+            <p class="hint">TXT is the shoot document. JSON restores the exact project, including checklist state. SRT/VTT export the estimated caption timings.</p>
           </div>
 
           <div class="card">

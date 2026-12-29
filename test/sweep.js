@@ -61,5 +61,41 @@ if (!cs.scaffold || !cs.scenes.every((x) => x.narration)) fail('custom script sc
 const emptyTxt = G.exportTxt({ name: 'Empty', meta: {}, qc: { checks: {} } });
 if (!emptyTxt.includes('not generated yet')) fail('empty export broken');
 
+// series plans: five entries per niche, clean copy, honest facts
+Object.keys(G.NICHES).forEach((n) => {
+  const topic = G.NICHES[n].topics[1].name;
+  const plan = G.seriesPlan({ niche: n, topic, audience: 'everyone', format: 'auto', duration: 30, variant: 0 });
+  if (!plan || !Array.isArray(plan.entries) || plan.entries.length !== 5) fail(`series not 5 entries ${n}`);
+  const titles = plan.entries.map((e) => e.title);
+  if (new Set(titles).size !== 5) fail(`series titles duplicated ${n}: ${titles.join(' | ')}`);
+  plan.entries.forEach((e) => {
+    if (!e.title || !e.hook || !e.brief || !e.why) fail(`series entry incomplete ${n}/${e.role}`);
+    if (/undefined|null/.test(e.title + e.hook + e.brief)) fail(`series copy broken ${n}/${e.role}`);
+    if (/\bthe\s+The\b/.test(e.title) || /\bthe\s+the\b/i.test(e.title)) fail(`series double article ${n}: ${e.title}`);
+    if (e.title.length > 80) fail(`series title too long ${n}: ${e.title}`);
+    if (![15, 30, 45, 60].includes(e.duration)) fail(`series duration odd ${n}`);
+  });
+});
+const scaffoldSeries = G.seriesPlan({ niche: 'science', customTopic: 'The Fermi Paradox', audience: 'everyone', format: 'auto', duration: 30, variant: 0 });
+if (!scaffoldSeries.custom || !scaffoldSeries.entries.every((e) => e.scaffold)) fail('series scaffold flag missing');
+
+// caption files: valid SRT/VTT structure for every duration
+[15, 30, 45, 55, 60].forEach((duration) => {
+  const cfg = { niche: 'space', topic: 'Mars', audience: 'everyone', format: 'auto', tone: 'punchy', style: 'explainer', language: 'en', duration, variant: 0 };
+  const script = G.generateScript(cfg);
+  const caps = G.generateCaptions(cfg, script);
+  const srt = G.captionsSrt(caps);
+  const vtt = G.captionsVtt(caps);
+  if (!srt.startsWith('1\n') || !/\d{2}:\d{2}:\d{2},\d{3} --> \d{2}:\d{2}:\d{2},\d{3}/.test(srt)) fail(`srt malformed ${duration}s`);
+  if (!vtt.startsWith('WEBVTT\n') || !vtt.includes('NOTE') || !/\d{2}:\d{2}:\d{2}\.\d{3} --> /.test(vtt)) fail(`vtt malformed ${duration}s`);
+  const cues = srt.trim().split(/\n\n/);
+  if (cues.length !== caps.timing.length) fail(`srt cue count ${duration}s: ${cues.length} vs ${caps.timing.length}`);
+  if (!srt.includes('00:00:00,000 -->')) fail(`srt does not start at zero ${duration}s`);
+  if (/undefined|null/.test(srt + vtt)) fail(`caption file has placeholders ${duration}s`);
+  if (G.captionsSrt(null) !== '' || G.captionsVtt({}) !== '') fail('empty captions should produce empty files');
+});
+if (G.cueTimestamp(59.9996, ',') !== '00:01:00,000') fail('cueTimestamp rounding: ' + G.cueTimestamp(59.9996, ','));
+if (G.cueTimestamp(3661.5, '.') !== '01:01:01.500') fail('cueTimestamp hours: ' + G.cueTimestamp(3661.5, '.'));
+
 console.log(problems ? `${problems} problems found` : 'ALL GENERATOR SWEEP TESTS PASS');
 process.exitCode = problems ? 1 : 0;

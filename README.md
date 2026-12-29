@@ -20,6 +20,8 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 - [Accessibility and performance](#accessibility-and-performance)
 - [Development tests](#development-tests)
 - [Build release packages](#build-release-packages)
+- [Documentation](#documentation)
+- [Prompt templates](#prompt-templates)
 - [Manual acceptance test](#manual-acceptance-test)
 - [Known limitations](#known-limitations)
 - [Roadmap ideas](#roadmap-ideas)
@@ -176,6 +178,14 @@ ShortsForge/
 │   ├── icon-192.png
 │   ├── icon-512.png      # maskable
 │   └── icon-maskable.svg
+├── docs/
+│   ├── USAGE.md          # Stage-by-stage walkthrough and troubleshooting
+│   ├── ARCHITECTURE.md   # Data flow, state model, staleness, rendering, tests
+│   ├── DEPLOYMENT.md     # GitHub Pages, npm, archives, custom domains
+│   └── HONESTY.md        # What is template vs fact, verification checklist
+├── prompts/
+│   ├── README.md         # How to pair reusable prompts with the workflow
+│   ├── script.md, storyboard.md, thumbnail.md, seo.md, qc.md, series.md
 ├── skills/
 │   ├── creator-suite.md  # 20 combined specialist skills (creative + production)
 │   └── README.md         # Skills index and install notes
@@ -238,16 +248,17 @@ The app itself needs no install. The only dev dependency is jsdom, used to boot 
 
 ```bash
 npm install            # jsdom, dev-only
-npm test               # all five suites
+npm test               # all six suites
 ```
 
 - `test/static-check.js` — duplicate IDs, missing icon symbols, unhandled `data-act` buttons, broken local asset paths.
 - `test/sweep.js` — generates every niche × topic × duration × language × style combination and asserts scene durations, prompts, captions, tags and exports.
 - `test/dom-smoke.js` — boots the real page in jsdom and clicks through every stage, saves, refreshes, reopens, renames, duplicates, deletes, exports and imports.
 - `test/persistence-test.js` — reloads the app from saved `localStorage`, verifies stage/content restore, then tests JSON backup import (including malformed files) and localised narration.
+- `test/docs-check.js` — verifies the guides and prompt templates exist, every relative Markdown link and anchor resolves, the README links the docs, and the changelog records the current release.
 - `test/package-test.js` — validates the npm package metadata, boots `tools/serve.mjs` and checks status codes, headers, 304s, 404s, traversal blocking and method rejection, then builds the release zips and reads their central directory.
 
-Run one at a time with `npm run test:static`, `test:sweep`, `test:dom`, `test:persist` or `test:package`. CI (`.github/workflows/test.yml`) runs the whole suite on Node 20 and 22.
+Run one at a time with `npm run test:static`, `test:sweep`, `test:dom`, `test:persist`, `test:docs` or `test:package`. CI (`.github/workflows/test.yml`) runs the whole suite on Node 20 and 22.
 
 `node_modules/` is gitignored; nothing from the test stack ships to the browser.
 
@@ -264,6 +275,23 @@ npm run package
 ```
 
 Both archives extract into their own top-level folder. On a `v*` tag, `.github/workflows/release.yml` runs the tests, builds both zips and attaches them to a GitHub release with generated notes.
+
+---
+
+## Documentation
+
+| Guide | What it covers |
+|-------|----------------|
+| [docs/USAGE.md](docs/USAGE.md) | Ten-stage walkthrough, a 10-minute path, phone tips, library/backup rules, troubleshooting table. |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | File roles, data flow, project schema, staleness rules, hash routing, storage keys, engine API, test harness notes. |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Pages from a branch, Pages with Actions, npm CLI, release archives, custom domains, cache/version updates. |
+| [docs/HONESTY.md](docs/HONESTY.md) | What each generator actually does, the eight-point verification checklist, and wording rules for contributors. |
+
+---
+
+## Prompt templates
+
+[`prompts/`](prompts/README.md) holds six reusable, model-agnostic prompts matched to the workflow — script polish, storyboard and image prompts, thumbnail concept, honest metadata, pre-publish review and a five-Short series. Every template forbids invented facts and asks the model to flag what needs checking instead of pretending to verify it. They are optional enrichment; the app itself never calls a model.
 
 ---
 

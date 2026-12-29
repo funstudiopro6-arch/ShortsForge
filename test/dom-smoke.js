@@ -71,10 +71,18 @@ assert(S.project.idea.options.length === 6, 'generated six ideas');
 assert(S.project.idea.selected, 'first idea auto-selected');
 assert(document.querySelectorAll('#ideaResults .result-card').length >= 6, 'idea cards rendered');
 assert(document.querySelector('#projectName').value.length > 3, 'project auto-named from idea');
+assert(window.location.hash === '#idea', 'url hash tracks the stage');
+
+// series planner
+clickAct('gen-series');
+assert(S.project.series && S.project.series.entries.length === 5, 'series plan has five entries');
+assert(document.querySelectorAll('#seriesResults .result-card').length === 5, 'series cards rendered');
+assert(document.querySelector('#seriesResults').textContent.includes('series'), 'series heading rendered');
 
 // 3. hook studio
 click('[data-act="stage"][data-to="hook"]');
 assert(!document.querySelector('#panel-hook').hidden && document.querySelector('#panel-idea').hidden, 'stage switch to hooks');
+assert(window.location.hash === '#hook', 'url hash follows stage changes');
 clickAct('gen-hooks');
 assert(S.project.hook.options.length === 6, 'generated six hooks');
 assert(S.project.hook.selected, 'hook auto-selected');

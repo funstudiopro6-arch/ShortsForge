@@ -6,7 +6,7 @@
      • no external requests, no background sync, no tracking
    Bump CACHE_VERSION on release to invalidate old shells.
    ===================================================================== */
-const CACHE_VERSION = 'shortsforge-v1.0.0';
+const CACHE_VERSION = 'shortsforge-v1.2.0';
 const PRECACHE = [
   './',
   './index.html',

@@ -31,6 +31,8 @@ jobs:
           cp index.html style.css script.js generators.js sw.js manifest.webmanifest 404.html _site/
           cp -r assets _site/assets
           cp -r skills _site/skills
+          cp -r docs _site/docs
+          cp -r prompts _site/prompts
           cp LICENSE README.md SKILL.md CLAUDE.md AGENTS.md _site/
           touch _site/.nojekyll
 

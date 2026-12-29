@@ -1,6 +1,6 @@
 {
   "name": "shortsforge",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Forge Better Shorts — a free, offline-first YouTube Shorts planning studio: ideas, hooks, timed scripts, storyboards, captions, editing plans, thumbnails, SEO and a quality checklist. Zero runtime dependencies.",
   "keywords": [
     "youtube-shorts",
@@ -47,7 +47,9 @@
     "tools/package.mjs",
     "skills/",
     "CLAUDE.md",
-    "AGENTS.md"
+    "AGENTS.md",
+    "docs/",
+    "prompts/"
   ],
   "engines": {
     "node": ">=18.17"
@@ -57,13 +59,14 @@
     "serve": "node tools/serve.mjs",
     "serve:lan": "node tools/serve.mjs --host 0.0.0.0",
     "package": "node tools/package.mjs",
-    "test": "node test/static-check.js && node test/sweep.js && node test/dom-smoke.js && node test/persistence-test.js && node test/package-test.js",
+    "test": "node test/static-check.js && node test/sweep.js && node test/dom-smoke.js && node test/persistence-test.js && node test/docs-check.js && node test/package-test.js",
     "test:static": "node test/static-check.js",
     "test:sweep": "node test/sweep.js",
     "test:dom": "node test/dom-smoke.js",
     "test:persist": "node test/persistence-test.js",
     "test:package": "node test/package-test.js",
-    "check": "node test/static-check.js"
+    "check": "node test/static-check.js",
+    "test:docs": "node test/docs-check.js"
   },
   "devDependencies": {
     "jsdom": "^24.1.0"

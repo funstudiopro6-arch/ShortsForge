@@ -3,6 +3,30 @@
 All notable changes to ShortsForge are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] — 2026-12-29
+
+Full upgrade: series planning, subtitle files, deep links, docs and prompt library.
+
+### Added
+
+- **Five-Short series planner** — Idea Lab now builds a linked five-part arc (Anchor, Mechanism, Myth, Comparison, Takeaway) from the current topic, reusing curated facts. Series plans are copied per entry, included in the TXT export and stored in the project JSON.
+- **Subtitle file export** — `captionsSrt()` and `captionsVtt()` turn the estimated caption timings into valid `.srt` and `.vtt` files with an honesty note; download buttons live in Caption Studio and the Export stage.
+- **Shareable stage links** — the URL now mirrors the active stage (`#idea`, `#captions`, …), refreshes land on the same stage, and browser back/forward moves between stages.
+- **Documentation set** — `docs/USAGE.md`, `docs/ARCHITECTURE.md`, `docs/DEPLOYMENT.md`, `docs/HONESTY.md`, linked from the README and the engineering skill.
+- **Prompt library** — `prompts/` with six reusable, model-agnostic templates (script polish, storyboard, thumbnail, SEO, pre-publish QC, series) plus usage rules.
+- **Docs gate** — `test/docs-check.js` verifies guides, relative links and anchors, prompt templates and README coverage; wired into `npm test`.
+
+### Changed
+
+- Version bumped to **1.2.0**; service-worker cache version bumped so installed copies refresh their shell.
+- Release packages and the Pages workflow now include `docs/` and `prompts/`.
+- README structure, TOC and stage notes updated for the new outputs.
+
+### Fixed
+
+- Caption timestamp rounding now carries correctly at 59.9995 s and beyond an hour (no invalid `00:00:60,000` cues).
+- Series and caption-file output is covered by the generator sweep and the jsdom click-through, so grammar and structure regressions fail CI.
+
 ## [1.1.0] — 2026-12-29
 
 Creator skill suite and multi-agent entry points.
@@ -64,5 +88,6 @@ First public release: **Forge Better Shorts.**
 - Caption timing is an estimate derived from duration and word count — the app does not read audio.
 - Non-English modes localise framing and calls to action; factual lines stay in English and are labelled as such.
 
+[1.2.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.2.0
 [1.1.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.1.0
 [1.0.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.0.0

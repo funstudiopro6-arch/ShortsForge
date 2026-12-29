@@ -126,6 +126,7 @@
       stage: 'idea',
       meta: defaultMeta(),
       idea: { options: [], selected: null },
+      series: null,
       hook: { type: 'all', options: [], selected: null },
       script: null,
       storyboard: null,
@@ -151,6 +152,7 @@
     p.qc = Object.assign({ checks: {}, notes: '' }, input.qc || {});
     if (!Array.isArray(p.idea.options)) p.idea.options = [];
     if (!Array.isArray(p.hook.options)) p.hook.options = [];
+    if (p.series && !Array.isArray(p.series.entries)) p.series = null;
     if (!p.qc.checks || typeof p.qc.checks !== 'object') p.qc.checks = {};
     if (!STAGES.some((s) => s.id === p.stage)) p.stage = 'idea';
     if (typeof p.name !== 'string' || !p.name.trim()) p.name = 'Untitled Short';
@@ -523,7 +525,25 @@
       heading.setAttribute('tabindex', '-1');
       try { heading.focus({ preventScroll: true }); } catch (err) { /* older browsers */ }
     }
+    syncHash(stage);
     renderLibraryCount();
+  }
+
+  /** Keep the URL in step with the stage so links and refreshes land in the same place. */
+  function syncHash(stage) {
+    const target = '#' + stage;
+    if (location.hash === target) return;
+    try {
+      history.replaceState(null, '', target);
+    } catch (err) {
+      /* file:// and sandboxed frames can refuse history writes; the hash is cosmetic. */
+      try { location.hash = stage; } catch (e) { /* ignore */ }
+    }
+  }
+
+  function stageFromHash() {
+    const raw = String(location.hash || '').replace(/^#/, '');
+    return STAGES.some((s) => s.id === raw) ? raw : '';
   }
 
   function renderNav() {
@@ -561,7 +581,7 @@
   function renderStage(stage) {
     resetCopyStore();
     switch (stage) {
-      case 'idea': renderIdea(); break;
+      case 'idea': renderIdea(); renderSeries(); break;
       case 'hook': renderHook(); break;
       case 'script': renderScript(); break;
       case 'storyboard': renderStoryboard(); break;
@@ -636,6 +656,11 @@
       state.project = createProject();
     }
     state.stage = STAGES.some((s) => s.id === state.project.stage) ? state.project.stage : 'idea';
+    const linked = stageFromHash();
+    if (linked) {
+      state.stage = linked;
+      state.project.stage = linked;
+    }
 
     state.savedToLibrary = state.library.some(function (p) { return p.id === state.project.id; });
     buildControls();
@@ -645,7 +670,12 @@
     setStatus('draft');
     renderLibraryCount();
 
-    if (savedPrefs && savedPrefs.stage && !draft) setStage(savedPrefs.stage, { scroll: false });
+    if (savedPrefs && savedPrefs.stage && !draft && !linked) setStage(savedPrefs.stage, { scroll: false });
+
+    window.addEventListener('hashchange', function () {
+      const next = stageFromHash();
+      if (next && next !== state.stage) setStage(next);
+    });
 
     window.addEventListener('beforeunload', function () {
       if (state.dirty) persistDraft();
@@ -780,6 +810,9 @@
       case 'stage': setStage(trigger.dataset.to); break;
       case 'gen-ideas': generateIdeas(true); break;
       case 'surprise-ideas': surpriseIdeas(); break;
+      case 'gen-series': generateSeries(); break;
+      case 'download-srt': downloadCaptions('srt'); break;
+      case 'download-vtt': downloadCaptions('vtt'); break;
       case 'use-idea': selectIdea(index); break;
       case 'gen-hooks': generateHookOptions(); break;
       case 'use-hook': selectHook(index); break;
@@ -913,6 +946,79 @@
         ? '<div class="card warn-card"><h3 class="card-title">Scaffold mode</h3><p>You are on a custom topic. Fact lines are research prompts, not verified claims — swap in your own sourced facts before you record.</p></div>'
         : '') +
       '<div class="results results-grid">' + cards + '</div>';
+  }
+
+  /* ------------------------------ Series planner ------------------------------ */
+  function renderSeries() {
+    const el = $('#seriesResults');
+    if (!el) return;
+    const series = state.project.series;
+    if (!series || !series.entries || !series.entries.length) {
+      el.innerHTML = '';
+      return;
+    }
+    const stale = series.topic && series.topic !== currentTopicName();
+    const cards = series.entries
+      .map(function (entry) {
+        const copy =
+          'Short ' + entry.n + ' — ' + entry.title + '\n' +
+          entry.role + ' · ' + entry.format + ' · ' + entry.duration + 's\n\n' +
+          'Brief: ' + entry.brief + '\n' +
+          'Open with: ' + entry.hook + '\n' +
+          'Why it works: ' + entry.why;
+        return (
+          '<article class="result-card">' +
+          '<div class="result-top"><div>' +
+          '<h3 class="result-title">' + esc(entry.title) + '</h3>' +
+          '<p class="result-sub">Short ' + entry.n + ' · ' + esc(entry.role) + ' · ' + esc(entry.format) + ' · ' + entry.duration + 's</p>' +
+          '</div><span class="badge badge-muted">' + esc(entry.role) + '</span></div>' +
+          '<div class="result-body">' +
+          '<p><strong>Shoot this.</strong> ' + esc(entry.brief) + '</p>' +
+          '<p><strong>Open with.</strong> ' + esc(entry.hook) + '</p>' +
+          '<p class="muted">' + esc(entry.why) + '</p>' +
+          '</div>' +
+          '<div class="result-foot">' + copyButton(copy, 'Copy') + '</div>' +
+          '</article>'
+        );
+      })
+      .join('');
+
+    el.innerHTML =
+      '<div class="card series-head">' +
+      '<div class="series-head-row">' +
+      '<div><h3 class="card-title">Five-Short series · ' + esc(series.topic) + '</h3>' +
+      '<p class="card-body">' + esc(series.note) + '</p></div>' +
+      '<button type="button" class="btn btn-ghost btn-sm" data-act="gen-series">' +
+      '<svg class="ico" aria-hidden="true"><use href="#i-series"/></svg> Rebuild series</button>' +
+      '</div>' +
+      (stale
+        ? '<p class="series-stale">This series was built for “' + esc(series.topic) + '”. Your current topic is “' + esc(currentTopicName()) + '” — rebuild it to match.</p>'
+        : '') +
+      '</div>' +
+      '<div class="results results-grid">' + cards + '</div>';
+  }
+
+  function generateSeries() {
+    const p = state.project;
+    p.series = G.seriesPlan(currentCfg());
+    afterChange('idea', 'Five linked Shorts mapped — each one reuses a curated fact from this topic.');
+  }
+
+  function downloadCaptions(kind) {
+    const p = state.project;
+    if (!p.captions || artifactStale('captions')) {
+      toast('Generate captions first — the file is built from the estimated timings.', true);
+      return;
+    }
+    const text = kind === 'srt' ? G.captionsSrt(p.captions) : G.captionsVtt(p.captions);
+    if (!text) {
+      toast('No caption timings yet — generate captions first.', true);
+      return;
+    }
+    const base = G.slug(p.name || 'shortsforge');
+    const mime = kind === 'srt' ? 'application/x-subrip;charset=utf-8' : 'text/vtt;charset=utf-8';
+    download(base + '-captions.' + kind, text, mime);
+    toast('.' + kind + ' downloaded — timings are estimates, re-sync before publishing.');
   }
 
   /* ------------------------------ 2. Hook Studio ------------------------------ */

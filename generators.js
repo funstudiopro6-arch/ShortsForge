@@ -2380,6 +2380,166 @@
 
   const LINE = '────────────────────────────────────────────────────────';
 
+  /* ---------------------------------------------------------------
+     13. Series planner
+     One topic, five Shorts. Deterministic, honest, no invented facts.
+     --------------------------------------------------------------- */
+
+  const SERIES_LENSES = [
+    {
+      role: 'Anchor',
+      pattern: '{topic}: one claim worth the watch',
+      duration: 30,
+      format: 'Explainer',
+      brief: 'Frame the promise: what the viewer will be able to say after one watch.',
+      why: 'Establishes the claim the rest of the series pays off.'
+    },
+    {
+      role: 'Mechanism',
+      pattern: 'The part of {topic} that actually explains it',
+      duration: 45,
+      format: 'Explainer',
+      brief: 'Walk through the mechanism in three moves: setup, turn, result.',
+      why: 'Turns curiosity into understanding — the strongest save-and-share driver.'
+    },
+    {
+      role: 'Myth',
+      pattern: 'The popular myth about {topic}',
+      duration: 30,
+      format: 'Myth vs fact',
+      brief: 'State the popular belief, then the correction, then the proof.',
+      why: 'Correcting a belief invites comments without baiting anyone.'
+    },
+    {
+      role: 'Comparison',
+      pattern: '{topic}, compared honestly',
+      duration: 45,
+      format: 'Comparison',
+      brief: 'Put two cases side by side and let the difference carry the story.',
+      why: 'A verdict held back until the end keeps viewers to the last second.'
+    },
+    {
+      role: 'Payoff',
+      pattern: 'The takeaway from {topic}',
+      duration: 15,
+      format: 'Mini-story',
+      brief: 'Give the viewer one action or one sentence they can repeat to a friend.',
+      why: 'Closes the loop and gives a reason to follow for the next Short.'
+    }
+  ];
+
+  /**
+   * Build a five-Short series around the current topic.
+   * Facts come from the curated bank (or scaffold prompts for custom topics),
+   * so the output never invents a claim.
+   */
+  function seriesPlan(cfg) {
+    const c = cfg || {};
+    const resolved = resolveTopic(c);
+    const topic = resolved.topic;
+    const rng = rngFor(topic.name, c.duration, 'series' + (Number(c.variant) || 0));
+    const facts = shuffle(rng, topic.facts.slice());
+    const entries = SERIES_LENSES.map(function (lens, index) {
+      const slot = lens.pattern.indexOf('{topic}') === 0 ? cap(topic.name) : lowerTopicName(topic.name);
+      const fact = facts[index % Math.max(1, facts.length)];
+      const hook = hookFact(topic, rng, 14) || ('Open with the detail most people miss about ' + lowerTopicName(topic.name) + '.');
+      return {
+        n: index + 1,
+        role: lens.role,
+        title: lens.pattern.replace(/\{topic\}/g, slot),
+        format: lens.format,
+        duration: lens.duration,
+        brief: lens.brief,
+        hook: resolved.custom ? 'Research prompt: ' + fact : fact,
+        why: lens.why,
+        scaffold: !!resolved.custom
+      };
+    });
+    return {
+      topic: topic.name,
+      niche: c.niche || '',
+      custom: !!resolved.custom,
+      entries: entries,
+      note: resolved.custom
+        ? 'Scaffold mode: series lines are research prompts. Add a verified fact to each one before you record.'
+        : 'Series lines reuse curated facts from the selected topic — verify numbers, dates and names yourself.'
+    };
+  }
+
+  /* ---------------------------------------------------------------
+     14. Caption files (estimated)
+     SRT / VTT built from word-count timings, never from audio.
+     --------------------------------------------------------------- */
+
+  function pad2(value) {
+    return (value < 10 ? '0' : '') + value;
+  }
+
+  /** seconds → 00:00:00,000 (SRT) or 00:00:00.000 (VTT) */
+  function cueTimestamp(seconds, separator) {
+    const totalMs = Math.max(0, Math.round((Number(seconds) || 0) * 1000));
+    const hours = Math.floor(totalMs / 3600000);
+    const minutes = Math.floor((totalMs % 3600000) / 60000);
+    const secs = Math.floor((totalMs % 60000) / 1000);
+    const millis = totalMs % 1000;
+    return pad2(hours) + ':' + pad2(minutes) + ':' + pad2(secs) + separator + String(millis).padStart(3, '0');
+  }
+
+  function cueList(captions) {
+    const cues = captions && Array.isArray(captions.timing) ? captions.timing : [];
+    return cues
+      .map(function (cue) {
+        const start = Math.max(0, Number(cue.start) || 0);
+        const end = Math.max(start + 0.4, Number(cue.end) || start + 0.4);
+        return { start: start, end: end, text: String(cue.text || '').replace(/\s+/g, ' ').trim() };
+      })
+      .filter(function (cue) {
+        return cue.text;
+      });
+  }
+
+  /** Build a valid .srt file from estimated caption timings. */
+  function captionsSrt(captions) {
+    const cues = cueList(captions);
+    if (!cues.length) return '';
+    return (
+      cues
+        .map(function (cue, index) {
+          return [
+            String(index + 1),
+            cueTimestamp(cue.start, ',') + ' --> ' + cueTimestamp(cue.end, ','),
+            cue.text
+          ].join('\n');
+        })
+        .join('\n\n') + '\n'
+    );
+  }
+
+  /** Build a valid .vtt file (with an honesty note) from estimated timings. */
+  function captionsVtt(captions) {
+    const cues = cueList(captions);
+    if (!cues.length) return '';
+    const header = [
+      'WEBVTT',
+      '',
+      'NOTE Timing is estimated by ShortsForge from scene durations and word counts.',
+      'NOTE No audio was analysed. Re-sync in your editor before publishing.',
+      ''
+    ].join('\n');
+    return (
+      header +
+      cues
+        .map(function (cue, index) {
+          return [
+            'cue-' + (index + 1),
+            cueTimestamp(cue.start, '.') + ' --> ' + cueTimestamp(cue.end, '.'),
+            cue.text
+          ].join('\n');
+        })
+        .join('\n\n') + '\n'
+    );
+  }
+
   function exportTxt(project) {
     const p = project || {};
     const out = [];
@@ -2410,6 +2570,20 @@
       push('Angle:  ', i.angle, '\n');
       push('Why:    ', i.why, '\n');
       push('Fact:   ', i.fact, '\n');
+    } else {
+      push('(not generated yet)\n');
+    }
+    push('\n');
+
+    push('1b · SERIES PLAN\n');
+    if (p.series && p.series.entries && p.series.entries.length) {
+      push('Topic: ', p.series.topic, '\n');
+      p.series.entries.forEach(function (entry) {
+        push('  ', String(entry.n), '. [', entry.role, '] ', entry.title, '  (', entry.format, ', ', String(entry.duration), 's)\n');
+        push('     Brief: ', entry.brief, '\n');
+        push('     Line:  ', entry.hook, '\n');
+      });
+      push('Note: ', p.series.note, '\n');
     } else {
       push('(not generated yet)\n');
     }
@@ -2595,6 +2769,10 @@
     editingPlan,
     generateThumbnail,
     generateSEO,
+    seriesPlan,
+    captionsSrt,
+    captionsVtt,
+    cueTimestamp,
     exportTxt
   };
 })(window);

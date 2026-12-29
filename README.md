@@ -227,6 +227,7 @@ ShortsForge/
 - **New project** saves the current plan to the library first (if it has content), then starts a clean draft.
 - **Copy** buttons copy the exact text of a card, scene, prompt, description or the entire plan.
 - **Checklist** ticks and review notes are stored inside the project.
+- **Deep links:** the address bar mirrors the stage (`…/#idea`, `…/#captions`). Refresh, bookmark or share a link and the app opens on that stage; browser back/forward moves between stages.
 - Keyboard: everything is reachable with Tab, buttons show a visible focus ring, `Enter` commits an inline library rename, `Esc` closes dialogs and cancels a rename. Dialogs are native `<dialog>` elements with a backdrop and focus handling.
 - Theme: dark only, by design.
 

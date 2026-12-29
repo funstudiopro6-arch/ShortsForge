@@ -263,6 +263,10 @@ a:hover { text-decoration: underline; }
   color: var(--text-2);
   display: grid; gap: 4px;
 }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; margin-top: 4px; }
+.foot-links a { color: var(--text-2); text-decoration: none; border-bottom: 1px solid transparent; }
+.foot-links a:hover, .foot-links a:focus-visible { color: var(--text-1); border-bottom-color: currentColor; }
+.foot-links span { opacity: 0.5; }
 
 /* ------------------------------ 4. Panels ------------------------------ */
 .panel { animation: panel-in 0.26s ease both; }

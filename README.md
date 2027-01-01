@@ -1,5 +1,16 @@
 # ShortsForge
 
+![ShortsForge — Forge Better Shorts](assets/og-image.png)
+
+[![Tests](https://github.com/funstudiopro6-arch/ShortsForge/actions/workflows/test.yml/badge.svg)](https://github.com/funstudiopro6-arch/ShortsForge/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-7c5cff.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.3.0-ff4f78.svg)](CHANGELOG.md)
+[![Runtime dependencies](https://img.shields.io/badge/runtime%20dependencies-0-2fd4a7.svg)](#install-as-a-package)
+[![PWA](https://img.shields.io/badge/PWA-offline%20ready-9a4dff.svg)](sw.js)
+[![No API keys](https://img.shields.io/badge/API%20keys-not%20required-2fd4a7.svg)](#how-the-generation-works-and-what-it-cannot-do)
+
+**[▶ Open the studio](https://funstudiopro6-arch.github.io/ShortsForge/)** · **[Load the demo project](https://funstudiopro6-arch.github.io/ShortsForge/#idea)** (one click fills all ten stages)
+
 **Forge Better Shorts.** A free, open-source YouTube Shorts creation studio that turns one idea into a complete, production-ready plan — idea, hook, script, storyboard, captions, editing plan, thumbnail prompt, SEO metadata, quality checklist and export.
 
 No login. No subscription. No build step. No API keys. Everything runs in your browser and your projects stay on your device.
@@ -22,6 +33,8 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 - [Build release packages](#build-release-packages)
 - [Documentation](#documentation)
 - [Prompt templates](#prompt-templates)
+- [Demo, install and deep links](#demo-install-and-deep-links)
+- [FAQ and roadmap](#faq-and-roadmap)
 - [Manual acceptance test](#manual-acceptance-test)
 - [Known limitations](#known-limitations)
 - [Roadmap ideas](#roadmap-ideas)
@@ -33,6 +46,16 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 - [License](#license)
 
 ---
+
+## Why it stands out
+
+- **A complete workflow, not a prompt box.** Ten connected stages keep one project from idea to upload checklist — script timings, storyboard, captions, editing recipe and metadata all agree with each other.
+- **Honest by design.** Template-driven content is labelled as such, facts are marked for verification, captions are "estimated" (never "synced"), and the app never pretends to call an AI model, read audio or upload video.
+- **Genuinely private and offline.** No accounts, cookies, analytics, fonts or API keys. Install it as a PWA and it works with the network off.
+- **Phone-first, not phone-tolerable.** 360 px layouts, tap-sized controls, focus management, reduced-motion support and a dark creator-dashboard aesthetic.
+- **Fast to verify.** Six test suites (200+ assertions) run on Node 20 and 22: static integrity, a full generator sweep, a jsdom click-through, persistence/import, docs links and packaging.
+- **Agent-ready.** Two skill layers (`SKILL.md` + a 20-skill creator suite), Claude/Codex entry points, `CLAUDE.md`/`AGENTS.md`, a docs set and six reusable prompt templates.
+- **Ship anywhere.** Open `index.html`, use GitHub Pages, run `npx shortsforge`, or download a release zip — no build step in any path.
 
 ## What it does
 
@@ -177,12 +200,15 @@ ShortsForge/
 │   ├── apple-touch-icon.png
 │   ├── icon-192.png
 │   ├── icon-512.png      # maskable
-│   └── icon-maskable.svg
+│   ├── icon-maskable.svg
+│   └── og-image.png      # 1200×630 social card
 ├── docs/
 │   ├── USAGE.md          # Stage-by-stage walkthrough and troubleshooting
 │   ├── ARCHITECTURE.md   # Data flow, state model, staleness, rendering, tests
 │   ├── DEPLOYMENT.md     # GitHub Pages, npm, archives, custom domains
-│   └── HONESTY.md        # What is template vs fact, verification checklist
+│   ├── HONESTY.md        # What is template vs fact, verification checklist
+│   ├── FAQ.md            # Short answers for creators
+│   └── ROADMAP.md        # Shipped, next, later, not planned
 ├── prompts/
 │   ├── README.md         # How to pair reusable prompts with the workflow
 │   ├── script.md, storyboard.md, thumbnail.md, seo.md, qc.md, series.md
@@ -212,6 +238,7 @@ ShortsForge/
 ├── .editorconfig
 ├── .gitattributes
 ├── .nvmrc                # Node 20 for tooling
+├── sitemap.xml, robots.txt  # Search-friendly metadata
 ├── .gitignore
 └── .nojekyll             # GitHub Pages
 ```
@@ -287,12 +314,30 @@ Both archives extract into their own top-level folder. On a `v*` tag, `.github/w
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | File roles, data flow, project schema, staleness rules, hash routing, storage keys, engine API, test harness notes. |
 | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Pages from a branch, Pages with Actions, npm CLI, release archives, custom domains, cache/version updates. |
 | [docs/HONESTY.md](docs/HONESTY.md) | What each generator actually does, the eight-point verification checklist, and wording rules for contributors. |
+| [docs/FAQ.md](docs/FAQ.md) | Free? AI? uploads? languages? backups? offline? — short answers. |
+| [docs/ROADMAP.md](docs/ROADMAP.md) | Shipped, next, later and explicitly not planned. |
 
 ---
 
 ## Prompt templates
 
 [`prompts/`](prompts/README.md) holds six reusable, model-agnostic prompts matched to the workflow — script polish, storyboard and image prompts, thumbnail concept, honest metadata, pre-publish review and a five-Short series. Every template forbids invented facts and asks the model to flag what needs checking instead of pretending to verify it. They are optional enrichment; the app itself never calls a model.
+
+---
+
+## Demo, install and deep links
+
+- **Demo project.** On a fresh project the Idea Lab shows *Load demo*. One click builds a complete 55-second plan for “The Moon” — ideas, series, hook, script, storyboard, captions, editing plan, thumbnail, SEO and a partly ticked checklist — saved as a normal library project you can delete.
+- **Install prompt.** When the browser offers installation, an *Install app* button appears in **Export → Library & backups**; it uses the real `beforeinstallprompt` event, with a hint fallback.
+- **Storage readout.** The same card reports how much this browser is using (`Browser storage: 84 KB · 3 saved projects`), so the 40-project cap never surprises anyone.
+- **Deep links.** The URL mirrors the stage (`…/#idea`, `…/#captions`); refresh, bookmark or share and it opens there. Browser back/forward moves between stages.
+- **Social preview.** `assets/og-image.png` (1200×630) plus Open Graph, Twitter card and JSON-LD `SoftwareApplication` metadata make shared links look intentional.
+
+---
+
+## FAQ and roadmap
+
+Short answers live in [docs/FAQ.md](docs/FAQ.md): is it free, does it use AI, does it upload anything, commercial use, languages, backups, offline install, why timings are estimates. What is coming — and what is deliberately not — is in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ---
 

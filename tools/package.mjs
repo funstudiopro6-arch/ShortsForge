@@ -156,6 +156,8 @@ const APP_FILES = [
   'sw.js',
   'manifest.webmanifest',
   '404.html',
+  'sitemap.xml',
+  'robots.txt',
   'README.md',
   'LICENSE',
   'SKILL.md',

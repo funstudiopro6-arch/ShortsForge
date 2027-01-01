@@ -1,6 +1,6 @@
 {
   "name": "shortsforge",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Forge Better Shorts — a free, offline-first YouTube Shorts planning studio: ideas, hooks, timed scripts, storyboards, captions, editing plans, thumbnails, SEO and a quality checklist. Zero runtime dependencies.",
   "keywords": [
     "youtube-shorts",
@@ -49,7 +49,9 @@
     "CLAUDE.md",
     "AGENTS.md",
     "docs/",
-    "prompts/"
+    "prompts/",
+    "sitemap.xml",
+    "robots.txt"
   ],
   "engines": {
     "node": ">=18.17"

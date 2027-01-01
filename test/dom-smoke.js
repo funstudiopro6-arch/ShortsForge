@@ -30,6 +30,7 @@ if (!window.URL.revokeObjectURL) window.URL.revokeObjectURL = () => {};
 window.matchMedia = window.matchMedia || (() => ({ matches: false, addListener(){}, removeListener(){}, addEventListener(){}, removeEventListener(){} }));
 
 let clipboard = '';
+let installPromptShown = false;
 Object.defineProperty(window.navigator, 'clipboard', {
   value: { writeText: async (t) => { clipboard = t; } }, configurable: true
 });
@@ -53,7 +54,8 @@ const change = (sel, value) => {
   el.value = value;
   el.dispatchEvent(new window.Event('change', { bubbles: true }));
 };
-const assert = (cond, msg) => { if (!cond) { console.log('FAIL:', msg); process.exitCode = 1; } else console.log('ok  -', msg); };
+let failures = 0;
+const assert = (cond, msg) => { if (!cond) { failures += 1; console.log('FAIL:', msg); process.exitCode = 1; } else console.log('ok  -', msg); };
 
 /* The app boots on DOMContentLoaded (correct browser behaviour), which is
    asynchronous in jsdom 24 — so the click-through runs after it fires. */
@@ -229,6 +231,30 @@ assert(document.querySelector('#confirmDialog').open, 'delete asks for confirmat
 document.querySelector('#confirmOk').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 assert(!S.library.some(p => p.id === libraryId), 'project deleted after confirm');
 
+// storage meter + install prompt plumbing
+click('[data-act="stage"][data-to="export"]');
+const meter = document.querySelector('#storageMeter');
+assert(meter && /Browser storage: .*saved project/.test(meter.textContent), 'storage meter reports local usage');
+const installEvent = new window.Event('beforeinstallprompt', { cancelable: true });
+installEvent.prompt = () => { installPromptShown = true; };
+installEvent.userChoice = Promise.resolve({ outcome: 'accepted' });
+window.dispatchEvent(installEvent);
+assert(!document.querySelector('#installBtn').hidden, 'install button appears when the browser offers it');
+clickAct('install-app');
+assert(installPromptShown, 'install button triggers the browser prompt');
+
+// demo project fills every stage
+click('[data-act="stage"][data-to="idea"]');
+assert(document.querySelector('#demoCard').hidden, 'demo card hidden once a project has content');
+clickAct('load-demo');
+assert(S.project.script && S.project.storyboard && S.project.captions, 'demo generates script, storyboard and captions');
+assert(S.project.editing && S.project.thumbnail && S.project.seo, 'demo generates editing, thumbnail and SEO');
+assert(S.project.series && S.project.series.entries.length === 5, 'demo includes a five-Short series');
+assert(Object.keys(S.project.qc.checks).length === 12, 'demo pre-ticks twelve checks');
+assert(document.querySelectorAll('#stageList .stage-btn.is-done').length >= 8, 'demo completes most stages in the nav');
+assert(document.querySelector('#demoCard').hidden, 'demo card hides once the project has content');
+assert(S.library.some(p => p.name.indexOf('Demo') === 0), 'demo is saved into the library');
+
 // export TXT/JSON builders
 const txt = window.SFGen.exportTxt(S.project);
 assert(txt.includes('SHORTSFORGE') && txt.includes('QUALITY CHECK'), 'TXT export contains sections');
@@ -247,8 +273,12 @@ assert(draftBefore && JSON.parse(draftBefore).id === S.project.id, 'draft saved 
 
 console.log('\n--- console errors ---');
 console.log(errors.length ? errors.join('\n') : '(none)');
-if (errors.length) process.exitCode = 1;
-else console.log('DOM SMOKE TESTS PASS');
+if (errors.length || failures) {
+  process.exitCode = 1;
+  console.log('DOM SMOKE TESTS FAIL — ' + failures + ' failed assertion(s), ' + errors.length + ' console error(s)');
+} else {
+  console.log('DOM SMOKE TESTS PASS');
+}
 }
 
 if (document.readyState === 'loading') {

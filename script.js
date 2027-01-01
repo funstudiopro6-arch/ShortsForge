@@ -685,6 +685,7 @@
       if (document.hidden) flushDraft();
     });
 
+    watchInstallPrompt();
     registerServiceWorker();
   }
 
@@ -811,6 +812,8 @@
       case 'gen-ideas': generateIdeas(true); break;
       case 'surprise-ideas': surpriseIdeas(); break;
       case 'gen-series': generateSeries(); break;
+      case 'load-demo': loadDemoProject(); break;
+      case 'install-app': installApp(); break;
       case 'download-srt': downloadCaptions('srt'); break;
       case 'download-vtt': downloadCaptions('vtt'); break;
       case 'use-idea': selectIdea(index); break;
@@ -908,6 +911,11 @@
     const el = $('#ideaResults');
     if (!el) return;
     const p = state.project;
+    const demoCard = $('#demoCard');
+    if (demoCard) {
+      const touched = !!(p.script || p.storyboard || p.captions || p.thumbnail || p.seo || (p.idea.options || []).length || p.qc.notes);
+      demoCard.hidden = touched;
+    }
     const options = p.idea.options || [];
     if (!options.length) {
       el.innerHTML = emptyState(
@@ -946,6 +954,104 @@
         ? '<div class="card warn-card"><h3 class="card-title">Scaffold mode</h3><p>You are on a custom topic. Fact lines are research prompts, not verified claims — swap in your own sourced facts before you record.</p></div>'
         : '') +
       '<div class="results results-grid">' + cards + '</div>';
+  }
+
+  /* ------------------------------ Demo project ------------------------------ */
+  /** Load a fully generated project so first-time visitors can see every stage. */
+  function loadDemoProject() {
+    const previous = state.project;
+    if (previous && (previous.script || previous.storyboard || previous.captions || previous.thumbnail || previous.seo || (previous.idea.options || []).length)) {
+      persistToLibrary({ silent: true });
+    }
+
+    const demo = createProject('Demo · The Moon in 55 seconds');
+    demo.meta = Object.assign(defaultMeta(), {
+      niche: 'space',
+      topic: 'The Moon',
+      customTopic: '',
+      audience: 'beginners',
+      format: 'explainer',
+      tone: 'cinematic',
+      style: 'explainer',
+      language: 'en',
+      editingApp: 'capcut',
+      duration: 55,
+      variant: 1
+    });
+    state.project = demo;
+
+    function stamp(artifact, script) {
+      artifact.topic = currentTopicName();
+      artifact.builtFrom = {
+        duration: script.duration,
+        hook: script.hook,
+        scenes: script.scenes.length,
+        signature: script.signature
+      };
+      return artifact;
+    }
+
+    demo.idea.options = G.generateIdeas(currentCfg());
+    demo.idea.selected = demo.idea.options[0];
+    demo.series = G.seriesPlan(currentCfg());
+    demo.hook.options = G.generateHooks(currentCfg(), 'all', 6);
+    demo.hook.selected = demo.hook.options[0];
+
+    const script = G.generateScript(currentCfg());
+    script.topic = currentTopicName();
+    withSignature(script);
+    demo.script = script;
+
+    demo.storyboard = stamp(G.generateStoryboard(currentCfg(), script), script);
+    demo.captions = stamp(G.generateCaptions(currentCfg(), script), script);
+    demo.editing = stamp(G.editingPlan(currentCfg(), demo.meta.editingApp, script), script);
+    demo.thumbnail = stamp(G.generateThumbnail(currentCfg(), script, demo.idea.selected.title), script);
+    demo.seo = stamp(G.generateSEO(currentCfg(), script), script);
+
+    G.qcItems().forEach(function (item, index) {
+      if (index < 12) demo.qc.checks[item.id] = true;
+    });
+    demo.qc.notes = 'Demo project: the first twelve checks are pre-ticked to show how the summary reads. Untick them and run your own pass before uploading.';
+
+    state.project = demo;
+    state.stage = 'idea';
+    persistToLibrary({ silent: true });
+    renderAll();
+    setStage('idea');
+    $('#projectName').value = demo.name;
+    toast('Demo loaded — all ten stages are filled. Your previous draft was kept in the library.');
+  }
+
+  /* ------------------------------ Install prompt ------------------------------ */
+  let installPromptEvent = null;
+
+  function installApp() {
+    if (!installPromptEvent) {
+      toast('Use your browser menu → “Install app” or “Add to Home screen”.');
+      return;
+    }
+    installPromptEvent.prompt();
+    installPromptEvent.userChoice.then(function (choice) {
+      if (choice && choice.outcome === 'accepted') toast('Installing ShortsForge…');
+      installPromptEvent = null;
+      const button = $('#installBtn');
+      if (button) button.hidden = true;
+    });
+  }
+
+  function watchInstallPrompt() {
+    window.addEventListener('beforeinstallprompt', function (event) {
+      event.preventDefault();
+      installPromptEvent = event;
+      const button = $('#installBtn');
+      if (button) button.hidden = false;
+    });
+    window.addEventListener('appinstalled', function () {
+      installPromptEvent = null;
+      const button = $('#installBtn');
+      if (button) button.hidden = true;
+      toast('Installed — ShortsForge now opens full-screen and works offline.');
+    });
   }
 
   /* ------------------------------ Series planner ------------------------------ */
@@ -1535,6 +1641,24 @@
       '<p class="hint" style="margin-top:10px">Quality checklist: ' + stats.passed + ' / ' + stats.total + ' passed · ' +
       (p.script ? p.script.totalWords + ' script words · ' + p.script.scenes.length + ' scenes' : 'no script yet') + '</p>' +
       '</div>';
+    updateStorageMeter();
+  }
+
+  /** Honest, local-only storage readout for the export screen. */
+  function updateStorageMeter() {
+    const el = $('#storageMeter');
+    if (!el) return;
+    let bytes = 0;
+    Object.keys(STORAGE).forEach(function (key) {
+      try {
+        const raw = window.localStorage.getItem(STORAGE[key]);
+        if (raw) bytes += raw.length * 2;
+      } catch (err) { /* storage blocked */ }
+    });
+    const kb = Math.round(bytes / 1024);
+    const size = kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : Math.max(kb, 1) + ' KB';
+    const count = state.library.length;
+    el.textContent = 'Browser storage: ' + size + ' · ' + count + ' saved project' + (count === 1 ? '' : 's') + ' · this device only.';
   }
 
   /* =====================================================================

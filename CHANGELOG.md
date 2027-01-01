@@ -3,6 +3,25 @@
 All notable changes to ShortsForge are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] — 2026-12-29
+
+Discovery and first-run polish: demo project, install prompt, social card, FAQ.
+
+### Added
+
+- **Demo project** — one click in Idea Lab generates a complete 55-second plan (“The Moon”): ideas, five-Short series, hook, script, storyboard, captions, editing plan, thumbnail, SEO and a partly ticked checklist, saved as an ordinary library project.
+- **Install prompt** — real `beforeinstallprompt` support with an *Install app* button and an `appinstalled` confirmation.
+- **Storage readout** — the export screen reports local storage usage and saved-project count.
+- **Social card and metadata** — `assets/og-image.png` (1200×630), Open Graph and Twitter tags, canonical URL, JSON-LD `SoftwareApplication`, `sitemap.xml` and `robots.txt`.
+- **FAQ and roadmap** — `docs/FAQ.md` and `docs/ROADMAP.md`, linked from the README.
+- **README overhaul** — hero card, live-demo link, status/version/license/PWA badges, a “Why it stands out” section, and a dedicated demo/install/deep-link section.
+- **Stronger test reporting** — the jsdom suite now counts failed assertions and fails loudly; docs gate checks the social card, structured data, sitemap and robots file.
+
+### Changed
+
+- Version bumped to **1.3.0**; `CACHE_VERSION` bumped so installed copies refresh.
+- Release zips and the Pages workflow ship `sitemap.xml`, `robots.txt` and the social card.
+
 ## [1.2.0] — 2026-12-29
 
 Full upgrade: series planning, subtitle files, deep links, docs and prompt library.
@@ -88,6 +107,7 @@ First public release: **Forge Better Shorts.**
 - Caption timing is an estimate derived from duration and word count — the app does not read audio.
 - Non-English modes localise framing and calls to action; factual lines stay in English and are labelled as such.
 
+[1.3.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.3.0
 [1.2.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.2.0
 [1.1.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.1.0
 [1.0.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.0.0

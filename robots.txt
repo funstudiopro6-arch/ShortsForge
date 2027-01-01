@@ -1,0 +1,5 @@
+# ShortsForge is a free, open-source, offline-first Shorts studio.
+User-agent: *
+Allow: /
+
+Sitemap: https://funstudiopro6-arch.github.io/ShortsForge/sitemap.xml

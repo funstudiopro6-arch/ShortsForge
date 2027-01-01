@@ -3,6 +3,29 @@
 All notable changes to ShortsForge are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] — 2026-12-29
+
+The downloadable production kit: handbook, media kit, worked examples, prompt cards.
+
+### Added
+
+- **The ShortsForge Handbook** — printable A5 PDF (`docs/ShortsForge-Handbook.pdf`) combining usage, honesty rules, architecture, deployment, FAQ and roadmap with the brand cover.
+- **Media kit** — three 2160×3840 9:16 cover masters, a 1920×1080 banner, a 1080×1080 social square, a 2048 px transparent logo and a 1024 px icon, documented in `docs/MEDIA-KIT.md`.
+- **Five example projects** — complete JSON plans (space, science, geography, gaming, mystery) with an import guide in `examples/README.md`.
+- **Skill pack PDF and six prompt cards** — printable A5 suite plus 1350×1688 cards for script, storyboard, thumbnail, SEO, QC and series.
+- **`tools/build-assets.py`** — reproducible generator for every image and PDF, with size budgets.
+- **`tools/protect-main.sh`** — one-command branch protection (PR reviews, required `Tests` check, no force pushes/deletions); the same rules are documented in `docs/DEPLOYMENT.md`.
+
+### Changed
+
+- Release archives are now deliberately sized: **~10 MB** app kit (app + handbook + media kit + examples) and **~3 MB** skill pack (contract + suite + PDF + prompt cards). The web app itself is unchanged at ~0.6 MB and never downloads these extras.
+- README documents exactly what is inside both archives, the example projects and the media kit.
+- Version bumped to **2.0.0**; `CACHE_VERSION` bumped.
+
+### Fixed
+
+- **Packaging bug:** the ZIP writer's directory walk dropped files in nested folders (`assets/kit/`, `skills/prompt-cards/`) and crashed on recursion. Nested assets now package correctly and are covered by size/entry assertions.
+
 ## [1.3.0] — 2026-12-29
 
 Discovery and first-run polish: demo project, install prompt, social card, FAQ.
@@ -107,6 +130,7 @@ First public release: **Forge Better Shorts.**
 - Caption timing is an estimate derived from duration and word count — the app does not read audio.
 - Non-English modes localise framing and calls to action; factual lines stay in English and are labelled as such.
 
+[2.0.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v2.0.0
 [1.3.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.3.0
 [1.2.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.2.0
 [1.1.0]: https://github.com/funstudiopro6-arch/ShortsForge/releases/tag/v1.1.0

@@ -95,7 +95,8 @@ function zipEntryNames(buffer) {
   });
   ok('every published file exists', filesMissing.length === 0, filesMissing.join(', '));
   ok('files list ships the skill', (pkg.files || []).includes('SKILL.md'));
-  ok('files list ships the creator suite', (pkg.files || []).includes('skills/'));
+  ok('files list ships the creator suite', (pkg.files || []).includes('skills/creator-suite.md'));
+  ok('files list ships example projects', (pkg.files || []).includes('examples/'));
 
   /* 1b. two skill layers and their agent entry points */
   const suitePath = path.join(root, 'skills/creator-suite.md');
@@ -112,6 +113,23 @@ function zipEntryNames(buffer) {
     ok(entry + ' exists with frontmatter', text.startsWith('---\nname: shortsforge') && /description:\s*\S/.test(text), text.slice(0, 40));
     ok(entry + ' points at the creator suite', text.includes('creator-suite.md'));
   });
+
+  const exampleFiles = readdirSync(path.join(root, 'examples')).filter((f) => f.endsWith('.json'));
+  ok('five example projects ship', exampleFiles.length === 5, exampleFiles.join(', '));
+  const brokenExamples = exampleFiles.filter(function (file) {
+    try {
+      const project = JSON.parse(readFileSync(path.join(root, 'examples', file), 'utf8'));
+      return !(project.name && project.script && project.storyboard && project.captions && project.seo && project.editing && project.thumbnail && project.idea.selected);
+    } catch {
+      return true;
+    }
+  });
+  ok('every example project has a complete plan', brokenExamples.length === 0, brokenExamples.join(', '));
+
+  ok('media kit ships 9:16 covers', existsSync(path.join(root, 'assets/kit/cover-9x16-01.jpg')));
+  ok('handbook PDF is present', existsSync(path.join(root, 'docs/ShortsForge-Handbook.pdf')) && readFileSync(path.join(root, 'docs/ShortsForge-Handbook.pdf')).length > 80000);
+  ok('skill pack PDF is present', existsSync(path.join(root, 'skills/ShortsForge-Skill-Pack.pdf')) && readFileSync(path.join(root, 'skills/ShortsForge-Skill-Pack.pdf')).length > 80000);
+  ok('prompt cards ship', readdirSync(path.join(root, 'skills/prompt-cards')).filter((f) => f.endsWith('.jpg')).length === 6);
 
   ['CLAUDE.md', 'AGENTS.md'].forEach(function (file) {
     const full = path.join(root, file);
@@ -192,7 +210,7 @@ function zipEntryNames(buffer) {
       const names = zipEntryNames(buffer);
       ok('app zip central directory parses', Array.isArray(names) && names.length > 10, names ? String(names.length) : 'null');
       if (names) {
-        const required = ['index.html', 'style.css', 'script.js', 'generators.js', 'sw.js', 'manifest.webmanifest', 'README.md', 'LICENSE', 'SKILL.md', 'CLAUDE.md', 'AGENTS.md', 'skills/creator-suite.md', 'assets/favicon.svg'];
+        const required = ['index.html', 'style.css', 'script.js', 'generators.js', 'sw.js', 'manifest.webmanifest', 'README.md', 'LICENSE', 'SKILL.md', 'CLAUDE.md', 'AGENTS.md', 'skills/creator-suite.md', 'assets/favicon.svg', 'assets/kit/cover-9x16-01.jpg', 'docs/ShortsForge-Handbook.pdf', 'examples/moon-55s.json'];
         const missingEntries = required.filter(function (file) {
           return !names.includes('shortsforge-' + pkg.version + '/' + file);
         });
@@ -201,11 +219,19 @@ function zipEntryNames(buffer) {
       }
     }
 
+    [appZip, skillZip].forEach(function (name, index) {
+      if (!built.includes(name)) return;
+      const bytes = readFileSync(path.join(out, name)).length;
+      const mb = bytes / 1e6;
+      const target = index === 0 ? 10 : 3;
+      ok(name + ' is about ' + target + ' MB', Math.abs(mb - target) / target < 0.12, mb.toFixed(2) + ' MB');
+    });
+
     if (built.includes(skillZip)) {
       const buffer = readFileSync(path.join(out, skillZip));
       const names = zipEntryNames(buffer) || [];
       const prefix = 'shortsforge-skill-' + pkg.version + '/';
-      const requiredSkillEntries = ['SKILL.md', 'LICENSE', 'skills/creator-suite.md', 'skills/README.md', '.claude/skills/shortsforge/SKILL.md', '.agents/skills/shortsforge/SKILL.md'];
+      const requiredSkillEntries = ['SKILL.md', 'LICENSE', 'skills/creator-suite.md', 'skills/README.md', 'skills/ShortsForge-Skill-Pack.pdf', 'skills/prompt-cards/card-01-script.jpg', '.claude/skills/shortsforge/SKILL.md', '.agents/skills/shortsforge/SKILL.md'];
       const missingSkillEntries = requiredSkillEntries.filter(function (entry) {
         return !names.includes(prefix + entry);
       });

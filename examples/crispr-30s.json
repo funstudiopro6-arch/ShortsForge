@@ -1,0 +1,1114 @@
+{
+  "app": "ShortsForge",
+  "version": 2,
+  "id": "example-science-30",
+  "name": "CRISPR · 30s mythbust",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "stage": "idea",
+  "meta": {
+    "niche": "science",
+    "topic": "CRISPR gene editing",
+    "customTopic": "",
+    "audience": "students",
+    "format": "mythbust",
+    "tone": "educational",
+    "style": "mythbust",
+    "language": "en",
+    "editingApp": "premiere",
+    "duration": 30,
+    "variant": 1
+  },
+  "idea": {
+    "options": [
+      {
+        "id": "idea-0",
+        "index": 0,
+        "topic": "CRISPR gene editing",
+        "topicFacts": [
+          "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+          "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+          "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+          "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+        ],
+        "topicAngles": [
+          "bacteria invented the tool first",
+          "the price tag is the real story",
+          "what the guide RNA actually does"
+        ],
+        "topicVisuals": [
+          "a stylised DNA helix unwinding under a microscope light",
+          "a glowing Cas9 protein model docking onto DNA",
+          "a lab freezer full of edited cell samples"
+        ],
+        "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+        "niche": "science",
+        "nicheLabel": "Science & Technology",
+        "format": "mythbust",
+        "formatLabel": "Myth-buster",
+        "audience": "students",
+        "title": "What most people miss about CRISPR gene editing",
+        "angle": "bacteria invented the tool first",
+        "angleLine": "What the video is really about: bacteria invented the tool first.",
+        "fact": "That treatment costs millions of dollars per patient, which is now the practical bottleneck.",
+        "why": "It is specific enough to feel researched, and strange enough to stop a thumb. Give a definition, one example, one takeaway they can repeat.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-1",
+        "index": 1,
+        "topic": "CRISPR gene editing",
+        "topicFacts": [
+          "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+          "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+          "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+          "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+        ],
+        "topicAngles": [
+          "bacteria invented the tool first",
+          "the price tag is the real story",
+          "what the guide RNA actually does"
+        ],
+        "topicVisuals": [
+          "a stylised DNA helix unwinding under a microscope light",
+          "a glowing Cas9 protein model docking onto DNA",
+          "a lab freezer full of edited cell samples"
+        ],
+        "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+        "niche": "science",
+        "nicheLabel": "Science & Technology",
+        "format": "mythbust",
+        "formatLabel": "Myth-buster",
+        "audience": "students",
+        "title": "What most people miss about CRISPR gene editing",
+        "angle": "the price tag is the real story",
+        "angleLine": "The claim worth repeating: the price tag is the real story.",
+        "fact": "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "why": "It has a clear promise and a payoff the viewer cannot guess from the thumbnail. Give a definition, one example, one takeaway they can repeat.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-2",
+        "index": 2,
+        "topic": "CRISPR gene editing",
+        "topicFacts": [
+          "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+          "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+          "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+          "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+        ],
+        "topicAngles": [
+          "bacteria invented the tool first",
+          "the price tag is the real story",
+          "what the guide RNA actually does"
+        ],
+        "topicVisuals": [
+          "a stylised DNA helix unwinding under a microscope light",
+          "a glowing Cas9 protein model docking onto DNA",
+          "a lab freezer full of edited cell samples"
+        ],
+        "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+        "niche": "science",
+        "nicheLabel": "Science & Technology",
+        "format": "mythbust",
+        "formatLabel": "Myth-buster",
+        "audience": "students",
+        "title": "What nobody told you about CRISPR gene editing",
+        "angle": "what the guide RNA actually does",
+        "angleLine": "The payoff: what the guide RNA actually does.",
+        "fact": "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "why": "It fits the first three seconds: the claim lands before anyone can scroll. Give a definition, one example, one takeaway they can repeat.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-3",
+        "index": 3,
+        "topic": "CRISPR gene editing",
+        "topicFacts": [
+          "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+          "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+          "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+          "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+        ],
+        "topicAngles": [
+          "bacteria invented the tool first",
+          "the price tag is the real story",
+          "what the guide RNA actually does"
+        ],
+        "topicVisuals": [
+          "a stylised DNA helix unwinding under a microscope light",
+          "a glowing Cas9 protein model docking onto DNA",
+          "a lab freezer full of edited cell samples"
+        ],
+        "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+        "niche": "science",
+        "nicheLabel": "Science & Technology",
+        "format": "mythbust",
+        "formatLabel": "Myth-buster",
+        "audience": "students",
+        "title": "What most people miss about CRISPR gene editing",
+        "angle": "bacteria invented the tool first",
+        "angleLine": "The idea the ending should land on: bacteria invented the tool first.",
+        "fact": "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "why": "It sets up a follow-up Shorts series without repeating this one. Give a definition, one example, one takeaway they can repeat.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-4",
+        "index": 4,
+        "topic": "CRISPR gene editing",
+        "topicFacts": [
+          "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+          "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+          "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+          "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+        ],
+        "topicAngles": [
+          "bacteria invented the tool first",
+          "the price tag is the real story",
+          "what the guide RNA actually does"
+        ],
+        "topicVisuals": [
+          "a stylised DNA helix unwinding under a microscope light",
+          "a glowing Cas9 protein model docking onto DNA",
+          "a lab freezer full of edited cell samples"
+        ],
+        "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+        "niche": "science",
+        "nicheLabel": "Science & Technology",
+        "format": "mythbust",
+        "formatLabel": "Myth-buster",
+        "audience": "students",
+        "title": "The detail about CRISPR gene editing almost nobody mentions",
+        "angle": "the price tag is the real story",
+        "angleLine": "The turn in the middle: the price tag is the real story.",
+        "fact": "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Give a definition, one example, one takeaway they can repeat.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-5",
+        "index": 5,
+        "topic": "CRISPR gene editing",
+        "topicFacts": [
+          "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+          "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+          "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+          "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+        ],
+        "topicAngles": [
+          "bacteria invented the tool first",
+          "the price tag is the real story",
+          "what the guide RNA actually does"
+        ],
+        "topicVisuals": [
+          "a stylised DNA helix unwinding under a microscope light",
+          "a glowing Cas9 protein model docking onto DNA",
+          "a lab freezer full of edited cell samples"
+        ],
+        "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+        "niche": "science",
+        "nicheLabel": "Science & Technology",
+        "format": "mythbust",
+        "formatLabel": "Myth-buster",
+        "audience": "students",
+        "title": "CRISPR gene editing: the detail that changes everything",
+        "angle": "what the guide RNA actually does",
+        "angleLine": "The claim worth repeating: what the guide RNA actually does.",
+        "fact": "That treatment costs millions of dollars per patient, which is now the practical bottleneck.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Give a definition, one example, one takeaway they can repeat.",
+        "scaffold": false
+      }
+    ],
+    "selected": {
+      "id": "idea-0",
+      "index": 0,
+      "topic": "CRISPR gene editing",
+      "topicFacts": [
+        "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+        "That treatment costs millions of dollars per patient, which is now the practical bottleneck."
+      ],
+      "topicAngles": [
+        "bacteria invented the tool first",
+        "the price tag is the real story",
+        "what the guide RNA actually does"
+      ],
+      "topicVisuals": [
+        "a stylised DNA helix unwinding under a microscope light",
+        "a glowing Cas9 protein model docking onto DNA",
+        "a lab freezer full of edited cell samples"
+      ],
+      "keywords": "CRISPR, Cas9, gene editing, DNA, sickle cell",
+      "niche": "science",
+      "nicheLabel": "Science & Technology",
+      "format": "mythbust",
+      "formatLabel": "Myth-buster",
+      "audience": "students",
+      "title": "What most people miss about CRISPR gene editing",
+      "angle": "bacteria invented the tool first",
+      "angleLine": "What the video is really about: bacteria invented the tool first.",
+      "fact": "That treatment costs millions of dollars per patient, which is now the practical bottleneck.",
+      "why": "It is specific enough to feel researched, and strange enough to stop a thumb. Give a definition, one example, one takeaway they can repeat.",
+      "scaffold": false
+    }
+  },
+  "series": {
+    "topic": "CRISPR gene editing",
+    "niche": "science",
+    "custom": false,
+    "entries": [
+      {
+        "n": 1,
+        "role": "Anchor",
+        "title": "CRISPR gene editing: one claim worth the watch",
+        "format": "Explainer",
+        "duration": 30,
+        "brief": "Frame the promise: what the viewer will be able to say after one watch.",
+        "hook": "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "why": "Establishes the claim the rest of the series pays off.",
+        "scaffold": false
+      },
+      {
+        "n": 2,
+        "role": "Mechanism",
+        "title": "The part of CRISPR gene editing that actually explains it",
+        "format": "Explainer",
+        "duration": 45,
+        "brief": "Walk through the mechanism in three moves: setup, turn, result.",
+        "hook": "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+        "why": "Turns curiosity into understanding — the strongest save-and-share driver.",
+        "scaffold": false
+      },
+      {
+        "n": 3,
+        "role": "Myth",
+        "title": "The popular myth about CRISPR gene editing",
+        "format": "Myth vs fact",
+        "duration": 30,
+        "brief": "State the popular belief, then the correction, then the proof.",
+        "hook": "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "why": "Correcting a belief invites comments without baiting anyone.",
+        "scaffold": false
+      },
+      {
+        "n": 4,
+        "role": "Comparison",
+        "title": "CRISPR gene editing, compared honestly",
+        "format": "Comparison",
+        "duration": 45,
+        "brief": "Put two cases side by side and let the difference carry the story.",
+        "hook": "That treatment costs millions of dollars per patient, which is now the practical bottleneck.",
+        "why": "A verdict held back until the end keeps viewers to the last second.",
+        "scaffold": false
+      },
+      {
+        "n": 5,
+        "role": "Payoff",
+        "title": "The takeaway from CRISPR gene editing",
+        "format": "Mini-story",
+        "duration": 15,
+        "brief": "Give the viewer one action or one sentence they can repeat to a friend.",
+        "hook": "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "why": "Closes the loop and gives a reason to follow for the next Short.",
+        "scaffold": false
+      }
+    ],
+    "note": "Series lines reuse curated facts from the selected topic — verify numbers, dates and names yourself."
+  },
+  "hook": {
+    "type": "all",
+    "options": [
+      {
+        "id": "hook-curiosity-0",
+        "type": "curiosity",
+        "typeLabel": "Curiosity",
+        "typeDesc": "Opens a loop the viewer has to close.",
+        "text": "There is more to CRISPR gene editing than you were taught.",
+        "why": "Opens a loop. The viewer stays to close it.",
+        "delivery": "Put the key noun on screen as text before you say it.",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 4.1,
+        "words": 11,
+        "nicheLabel": "Science & Technology",
+        "topic": "CRISPR gene editing"
+      },
+      {
+        "id": "hook-shock-1",
+        "type": "shock",
+        "typeLabel": "Shocking fact",
+        "typeDesc": "Lead with the single strangest true detail.",
+        "text": "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+        "why": "A concrete, checkable detail hits before scepticism loads.",
+        "delivery": "Put the key noun on screen as text before you say it.",
+        "firstFrame": "you mid-reaction, not mid-greeting",
+        "seconds": 4.8,
+        "words": 13,
+        "nicheLabel": "Science & Technology",
+        "topic": "CRISPR gene editing"
+      },
+      {
+        "id": "hook-question-2",
+        "type": "question",
+        "typeLabel": "Question",
+        "typeDesc": "Ask something the viewer cannot answer instantly.",
+        "text": "Why does nobody mention this about CRISPR gene editing?",
+        "why": "A question the viewer cannot answer instantly forces a pause.",
+        "delivery": "Keep the first frame visually different from the second; movement stops the scroll.",
+        "firstFrame": "a number or date filling the frame",
+        "seconds": 3.3,
+        "words": 9,
+        "nicheLabel": "Science & Technology",
+        "topic": "CRISPR gene editing"
+      },
+      {
+        "id": "hook-story-3",
+        "type": "story",
+        "typeLabel": "Storytelling",
+        "typeDesc": "Drop the viewer into a moment.",
+        "text": "This started as a routine detail. Then it stopped making sense.",
+        "why": "Drops the viewer mid-scene, so they need the next line.",
+        "delivery": "Put the key noun on screen as text before you say it.",
+        "firstFrame": "a number or date filling the frame",
+        "seconds": 4.1,
+        "words": 11,
+        "nicheLabel": "Science & Technology",
+        "topic": "CRISPR gene editing"
+      },
+      {
+        "id": "hook-challenge-4",
+        "type": "challenge",
+        "typeLabel": "Challenge",
+        "typeDesc": "Dare the viewer to keep up.",
+        "text": "Watch this and then tell me you knew it already.",
+        "why": "A dare creates a tiny ego stake — they stay to prove you wrong.",
+        "delivery": "Say it flat and fast, then pause for 0.4s on the last word.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Science & Technology",
+        "topic": "CRISPR gene editing"
+      },
+      {
+        "id": "hook-reveal-5",
+        "type": "reveal",
+        "typeLabel": "Unexpected reveal",
+        "typeDesc": "Promise the thing they were never told.",
+        "text": "There is a version of CRISPR gene editing that never makes the videos. This is it.",
+        "why": "Promises information they were never given, without pure clickbait.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 5.9,
+        "words": 16,
+        "nicheLabel": "Science & Technology",
+        "topic": "CRISPR gene editing"
+      }
+    ],
+    "selected": {
+      "id": "hook-curiosity-0",
+      "type": "curiosity",
+      "typeLabel": "Curiosity",
+      "typeDesc": "Opens a loop the viewer has to close.",
+      "text": "There is more to CRISPR gene editing than you were taught.",
+      "why": "Opens a loop. The viewer stays to close it.",
+      "delivery": "Put the key noun on screen as text before you say it.",
+      "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+      "seconds": 4.1,
+      "words": 11,
+      "nicheLabel": "Science & Technology",
+      "topic": "CRISPR gene editing"
+    }
+  },
+  "script": {
+    "title": "What most people miss about CRISPR gene editing",
+    "topic": "CRISPR gene editing",
+    "niche": "science",
+    "nicheLabel": "Science & Technology",
+    "duration": 30,
+    "durationActual": 30,
+    "tone": "educational",
+    "toneLabel": "Educational",
+    "toneTip": "Show the term on screen once, then use it plain.",
+    "style": "mythbust",
+    "styleLabel": "Myth-buster",
+    "language": "en",
+    "languageLabel": "English",
+    "dir": "ltr",
+    "audience": "students",
+    "audienceNote": "Give a definition, one example, one takeaway they can repeat.",
+    "palette": "electric cyan, deep navy, white highlights",
+    "lighting": "cool rim light with a hard key",
+    "music": "tense cinematic drone with ticking percussion",
+    "hook": "There is more to CRISPR gene editing than you were taught.",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "note": "Land the promise before the first cut. No greeting, no logo.",
+        "start": 0,
+        "dur": 3,
+        "end": 3,
+        "timecode": "0:00–0:03",
+        "narration": "There is more to CRISPR gene editing than you were taught.",
+        "source": "There is more to CRISPR gene editing than you were taught.",
+        "caption": "There is more to CRISPR gene editing than…",
+        "visual": "A lab freezer full of edited cell samples. Slow-motion detail. Text on screen at frame one.",
+        "camera": "handheld push-in",
+        "sfx": "glitch hit + bass drop",
+        "music": "tense cinematic drone with ticking percussion — start awkwardly quiet, then hit on the first cut",
+        "transition": "hard cut",
+        "words": 11,
+        "wordTarget": 8,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "note": "One sentence of setup, then move. Do not explain the whole topic.",
+        "start": 3,
+        "dur": 5,
+        "end": 8,
+        "timecode": "0:03–0:08",
+        "narration": "Everyone says the opposite. CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "source": "CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "caption": "CRISPR started as a bacterial immune system…",
+        "visual": "A glowing Cas9 protein model docking onto DNA. Grainy archival still. Let the environment explain before the narration does.",
+        "camera": "wide establishing tilt",
+        "sfx": "paper slide",
+        "music": "tense cinematic drone with ticking percussion — bring in the pulse, keep it under the voice",
+        "transition": "speed ramp",
+        "words": 20,
+        "wordTarget": 13,
+        "wordStatus": "long"
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 8,
+        "dur": 7,
+        "end": 15,
+        "timecode": "0:08–0:15",
+        "narration": "Here is an example. Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "source": "Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "caption": "Cas9 works like molecular scissors guided to…",
+        "visual": "A stylised DNA helix unwinding under a microscope light. Overhead view. Cut on the keyword.",
+        "camera": "top-down orbit",
+        "sfx": "crisp whoosh",
+        "music": "tense cinematic drone with ticking percussion — add percussion every 2 bars to keep momentum",
+        "transition": "speed ramp",
+        "words": 15,
+        "wordTarget": 18,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 15,
+        "dur": 7,
+        "end": 22,
+        "timecode": "0:15–0:22",
+        "narration": "Now apply it. In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+        "source": "In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+        "caption": "In late 2023 the first CRISPR-based therapy…",
+        "visual": "A lab freezer full of edited cell samples. Grainy archival still. Add a graphic or arrow to point at the detail.",
+        "camera": "macro creep",
+        "sfx": "crisp whoosh",
+        "music": "tense cinematic drone with ticking percussion — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "words": 16,
+        "wordTarget": 18,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 5,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "note": "Change the direction or raise the stakes. This is the re-hook.",
+        "start": 22,
+        "dur": 5,
+        "end": 27,
+        "timecode": "0:22–0:27",
+        "narration": "But there is a limit. Reality: Bacteria invented the tool first.",
+        "source": "Bacteria invented the tool first.",
+        "caption": "Bacteria invented the tool first.",
+        "visual": "A glowing Cas9 protein model docking onto DNA. Slow-motion detail. Change the lighting or background here so the cut is felt.",
+        "camera": "low-angle tilt up",
+        "sfx": "record rewind",
+        "music": "tense cinematic drone with ticking percussion — drop drums out for one beat before the reveal",
+        "transition": "speed ramp",
+        "words": 11,
+        "wordTarget": 13,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 6,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "note": "Single, specific, low-effort ask. Keep it under 3 seconds.",
+        "start": 27,
+        "dur": 3,
+        "end": 30,
+        "timecode": "0:27–0:30",
+        "narration": "Follow for one useful idea a day.",
+        "source": "Follow for one useful idea a day.",
+        "caption": "Save this for later",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI.",
+        "camera": "slow pull-back",
+        "sfx": "soft pop",
+        "music": "tense cinematic drone with ticking percussion — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "words": 7,
+        "wordTarget": 8,
+        "wordStatus": "ok"
+      }
+    ],
+    "totalWords": 80,
+    "wordBudget": 78,
+    "scaffold": false,
+    "custom": false,
+    "notes": [
+      "Template narration — rewrite the lines in your own voice before recording.",
+      "Pacing estimates assume ~2.7 words per second.",
+      "Verify every fact against a primary source before publishing."
+    ],
+    "signature": "2688605245",
+    "builtFrom": {
+      "duration": 30,
+      "hook": "There is more to CRISPR gene editing than you were taught.",
+      "scenes": 6,
+      "signature": "2688605245"
+    }
+  },
+  "storyboard": {
+    "aspect": "9:16",
+    "resolution": "1080 × 1920",
+    "fps": "30 fps (60 fps if you have the light)",
+    "palette": "electric cyan, deep navy, white highlights",
+    "lighting": "cool rim light with a hard key",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "dur": 3,
+        "timecode": "0:00–0:03",
+        "prompt": "Vertical 9:16 cinematic still — A lab freezer full of edited cell samples. Slow-motion detail. Text on screen at frame one. Camera: handheld push-in. Lighting: cool rim light with a hard key. Colour: electric cyan, deep navy, white highlights grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "handheld push-in",
+        "vo": "There is more to CRISPR gene editing than you were taught.",
+        "overlay": "There is more to CRISPR gene editing than…",
+        "sfx": "glitch hit + bass drop",
+        "music": "tense cinematic drone with ticking percussion — start awkwardly quiet, then hit on the first cut",
+        "transition": "hard cut",
+        "visual": "A lab freezer full of edited cell samples. Slow-motion detail. Text on screen at frame one."
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "dur": 5,
+        "timecode": "0:03–0:08",
+        "prompt": "Vertical 9:16 cinematic still — A glowing Cas9 protein model docking onto DNA. Grainy archival still. Let the environment explain before the narration does. Camera: wide establishing tilt. Lighting: cool rim light with a hard key. Colour: electric cyan, deep navy, white highlights grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "wide establishing tilt",
+        "vo": "Everyone says the opposite. CRISPR started as a bacterial immune system — bacteria keep a memory of viruses they survived.",
+        "overlay": "CRISPR started as a bacterial immune system…",
+        "sfx": "paper slide",
+        "music": "tense cinematic drone with ticking percussion — bring in the pulse, keep it under the voice",
+        "transition": "speed ramp",
+        "visual": "A glowing Cas9 protein model docking onto DNA. Grainy archival still. Let the environment explain before the narration does."
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 7,
+        "timecode": "0:08–0:15",
+        "prompt": "Vertical 9:16 cinematic still — A stylised DNA helix unwinding under a microscope light. Overhead view. Cut on the keyword. Camera: top-down orbit. Lighting: cool rim light with a hard key. Colour: electric cyan, deep navy, white highlights grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "Here is an example. Cas9 works like molecular scissors guided to one exact DNA sequence.",
+        "overlay": "Cas9 works like molecular scissors guided to…",
+        "sfx": "crisp whoosh",
+        "music": "tense cinematic drone with ticking percussion — add percussion every 2 bars to keep momentum",
+        "transition": "speed ramp",
+        "visual": "A stylised DNA helix unwinding under a microscope light. Overhead view. Cut on the keyword."
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 7,
+        "timecode": "0:15–0:22",
+        "prompt": "Vertical 9:16 cinematic still — A lab freezer full of edited cell samples. Grainy archival still. Add a graphic or arrow to point at the detail. Camera: macro creep. Lighting: cool rim light with a hard key. Colour: electric cyan, deep navy, white highlights grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "macro creep",
+        "vo": "Now apply it. In late 2023 the first CRISPR-based therapy was approved for sickle cell disease.",
+        "overlay": "In late 2023 the first CRISPR-based therapy…",
+        "sfx": "crisp whoosh",
+        "music": "tense cinematic drone with ticking percussion — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "visual": "A lab freezer full of edited cell samples. Grainy archival still. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 5,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "dur": 5,
+        "timecode": "0:22–0:27",
+        "prompt": "Vertical 9:16 cinematic still — A glowing Cas9 protein model docking onto DNA. Slow-motion detail. Change the lighting or background here so the cut is felt. Camera: low-angle tilt up. Lighting: cool rim light with a hard key. Colour: electric cyan, deep navy, white highlights grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "low-angle tilt up",
+        "vo": "But there is a limit. Reality: Bacteria invented the tool first.",
+        "overlay": "Bacteria invented the tool first.",
+        "sfx": "record rewind",
+        "music": "tense cinematic drone with ticking percussion — drop drums out for one beat before the reveal",
+        "transition": "speed ramp",
+        "visual": "A glowing Cas9 protein model docking onto DNA. Slow-motion detail. Change the lighting or background here so the cut is felt."
+      },
+      {
+        "n": 6,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "dur": 3,
+        "timecode": "0:27–0:30",
+        "prompt": "Vertical 9:16 cinematic still — Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI. Camera: slow pull-back. Lighting: cool rim light with a hard key. Colour: electric cyan, deep navy, white highlights grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow pull-back",
+        "vo": "Follow for one useful idea a day.",
+        "overlay": "Save this for later",
+        "sfx": "soft pop",
+        "music": "tense cinematic drone with ticking percussion — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI."
+      }
+    ],
+    "notes": [
+      "Image prompts are written for text-to-image tools (Midjourney, DALL·E, Stable Diffusion, Firefly, Ideogram).",
+      "Generate each scene separately in 9:16; do not ask one prompt for a whole video.",
+      "Generated images can contain artefacts — check hands, text and faces before using them.",
+      "If a tool refuses a prompt, remove brand names and celebrity likenesses."
+    ],
+    "topic": "CRISPR gene editing",
+    "builtFrom": {
+      "duration": 30,
+      "hook": "There is more to CRISPR gene editing than you were taught.",
+      "scenes": 6,
+      "signature": "2688605245"
+    }
+  },
+  "captions": {
+    "draft": [
+      "There is more to CRISPR gene editing than",
+      "you were taught.",
+      "Everyone says the opposite. CRISPR started",
+      "as a bacterial immune system — bacteria",
+      "keep a memory of viruses they survived.",
+      "Here is an example. Cas9 works like",
+      "molecular scissors guided to one exact DNA",
+      "sequence.",
+      "Now apply it. In late 2023 the first",
+      "CRISPR-based therapy was approved for",
+      "sickle cell disease.",
+      "But there is a limit. Reality: Bacteria",
+      "invented the tool first.",
+      "Follow for one useful idea a day."
+    ],
+    "draftText": "There is more to CRISPR gene editing than\nyou were taught.\nEveryone says the opposite. CRISPR started\nas a bacterial immune system — bacteria\nkeep a memory of viruses they survived.\nHere is an example. Cas9 works like\nmolecular scissors guided to one exact DNA\nsequence.\nNow apply it. In late 2023 the first\nCRISPR-based therapy was approved for\nsickle cell disease.\nBut there is a limit. Reality: Bacteria\ninvented the tool first.\nFollow for one useful idea a day.",
+    "punchy": [
+      "STAY WITH ME",
+      "CRISPR started",
+      "Cas9 works like molecular",
+      "In late 2023 the first",
+      "Bacteria invented the tool",
+      "PART 2?"
+    ],
+    "punchyText": "STAY WITH ME\nCRISPR started\nCas9 works like molecular\nIn late 2023 the first\nBacteria invented the tool\nPART 2?",
+    "emoji": [
+      "🔬 STAY WITH ME",
+      "🤯 CRISPR started",
+      "🧠 Cas9 works like molecular",
+      "🔬 In late 2023 the first",
+      "🧠 Bacteria invented the tool",
+      "⚡ PART 2?"
+    ],
+    "emojiText": "🔬 STAY WITH ME\n🤯 CRISPR started\n🧠 Cas9 works like molecular\n🔬 In late 2023 the first\n🧠 Bacteria invented the tool\n⚡ PART 2?",
+    "keywords": [
+      "crispr",
+      "bacteria",
+      "editing",
+      "first",
+      "gene",
+      "crispr-based",
+      "bacterial",
+      "molecular"
+    ],
+    "highlighted": [
+      "Here is an example. Cas9 works like molecular scissors guided to one exact DNA sequence.",
+      "Now apply it. In late 2023 the **first** **CRISPR**-based therapy was approved for sickle cell disease.",
+      "But there is a limit. Reality: **Bacteria** invented the tool **first**."
+    ],
+    "highlightedText": "Here is an example. Cas9 works like molecular scissors guided to one exact DNA sequence.\n\nNow apply it. In late 2023 the **first** **CRISPR**-based therapy was approved for sickle cell disease.\n\nBut there is a limit. Reality: **Bacteria** invented the tool **first**.",
+    "timing": [
+      {
+        "start": 0,
+        "end": 2.2,
+        "tc": "0:00–0:02",
+        "text": "There is more to CRISPR gene editing than",
+        "scene": 1
+      },
+      {
+        "start": 2.2,
+        "end": 3,
+        "tc": "0:02–0:03",
+        "text": "you were taught.",
+        "scene": 1
+      },
+      {
+        "start": 3,
+        "end": 4.5,
+        "tc": "0:03–0:05",
+        "text": "Everyone says the opposite. CRISPR started",
+        "scene": 2
+      },
+      {
+        "start": 4.5,
+        "end": 6.3,
+        "tc": "0:05–0:06",
+        "text": "as a bacterial immune system — bacteria",
+        "scene": 2
+      },
+      {
+        "start": 6.3,
+        "end": 8,
+        "tc": "0:06–0:08",
+        "text": "keep a memory of viruses they survived.",
+        "scene": 2
+      },
+      {
+        "start": 8,
+        "end": 11.3,
+        "tc": "0:08–0:11",
+        "text": "Here is an example. Cas9 works like",
+        "scene": 3
+      },
+      {
+        "start": 11.3,
+        "end": 14.6,
+        "tc": "0:11–0:15",
+        "text": "molecular scissors guided to one exact DNA",
+        "scene": 3
+      },
+      {
+        "start": 14.6,
+        "end": 15,
+        "tc": "0:15–0:15",
+        "text": "sequence.",
+        "scene": 3
+      },
+      {
+        "start": 15,
+        "end": 18.5,
+        "tc": "0:15–0:19",
+        "text": "Now apply it. In late 2023 the first",
+        "scene": 4
+      },
+      {
+        "start": 18.5,
+        "end": 20.7,
+        "tc": "0:19–0:21",
+        "text": "CRISPR-based therapy was approved for",
+        "scene": 4
+      },
+      {
+        "start": 20.7,
+        "end": 22,
+        "tc": "0:21–0:22",
+        "text": "sickle cell disease.",
+        "scene": 4
+      },
+      {
+        "start": 22,
+        "end": 25.2,
+        "tc": "0:22–0:25",
+        "text": "But there is a limit. Reality: Bacteria",
+        "scene": 5
+      },
+      {
+        "start": 25.2,
+        "end": 27,
+        "tc": "0:25–0:27",
+        "text": "invented the tool first.",
+        "scene": 5
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "tc": "0:27–0:30",
+        "text": "Follow for one useful idea a day.",
+        "scene": 6
+      }
+    ],
+    "timingText": "0:00–0:02  There is more to CRISPR gene editing than\n0:02–0:03  you were taught.\n0:03–0:05  Everyone says the opposite. CRISPR started\n0:05–0:06  as a bacterial immune system — bacteria\n0:06–0:08  keep a memory of viruses they survived.\n0:08–0:11  Here is an example. Cas9 works like\n0:11–0:15  molecular scissors guided to one exact DNA\n0:15–0:15  sequence.\n0:15–0:19  Now apply it. In late 2023 the first\n0:19–0:21  CRISPR-based therapy was approved for\n0:21–0:22  sickle cell disease.\n0:22–0:25  But there is a limit. Reality: Bacteria\n0:25–0:27  invented the tool first.\n0:27–0:30  Follow for one useful idea a day.",
+    "estimated": true,
+    "disclaimer": "Timing is estimated from scene durations and word counts — no audio was processed or analysed. Re-sync captions in your editor (CapCut auto-captions, Premiere Auto Transcribe, Resolve Subtitle track) before publishing.",
+    "styleNotes": [
+      "Keep caption lines under 42 characters so they read at a glance on a phone.",
+      "Highlight 1–2 keywords per line, never the whole sentence.",
+      "Place captions above the bottom 220 px — platform UI covers that area.",
+      "Use sentence case, not ALL CAPS, for long lines; ALL CAPS only for 2–3 word punches."
+    ],
+    "topic": "CRISPR gene editing",
+    "builtFrom": {
+      "duration": 30,
+      "hook": "There is more to CRISPR gene editing than you were taught.",
+      "scenes": 6,
+      "signature": "2688605245"
+    }
+  },
+  "editing": {
+    "app": "premiere",
+    "appLabel": "Premiere Pro",
+    "platform": "Desktop",
+    "difficulty": "Pro",
+    "sections": [
+      {
+        "title": "1 · Project setup",
+        "steps": [
+          "New Sequence → Settings → Custom: 1080 × 1920, 30 fps, square pixels. Set preview resolution to 1/4 while editing, then back to Full.",
+          "Lay the voiceover first on the audio track, then cut picture to it — never the other way round.",
+          "Drop your hook frame at 0:00. No intro card, no logo animation.",
+          "Total timeline length: 30s across 6 scenes."
+        ]
+      },
+      {
+        "title": "2 · Cuts & pacing",
+        "steps": [
+          "Set In/Out in the Source monitor, then press comma / period to insert — or use the Razor tool (C) on the timeline.",
+          "Use Ripple Edit (B) to close gaps fast; aim for a cut every 1.5–2.2s.",
+          "Right-click → Speed/Duration for ramps (or Time Remapping → Speed with the Pen tool)."
+        ]
+      },
+      {
+        "title": "3 · Zooms, shakes & motion",
+        "steps": [
+          "Use Transform → Scale keyframes 100 → 108 with temporal easing (Ease Out).",
+          "For shake, keyframe Position ±6 px for 3–4 frames, then add a subtle Rotation wobble.",
+          "Enable Optical Flow under Time Interpolation if you slow any footage down."
+        ]
+      },
+      {
+        "title": "4 · Transitions",
+        "steps": [
+          "Default to hard cuts. Use a Dip to White (0.12s) only at the twist at 0:22–0:27.",
+          "Build a whip pan with Transform keyframes instead of a preset for cleaner frames.",
+          "Add Adjustment Layers for effects you reuse across scenes."
+        ]
+      },
+      {
+        "title": "5 · Colour grade",
+        "steps": [
+          "Target palette: electric cyan, deep navy, white highlights. Keep skin tones neutral and let the background carry the colour.",
+          "Lumetri → Basic Correction: contrast +10, saturation 105; Creative → Look at 30%; add a vignette at −0.3.",
+          "Grade one scene, copy the grade to the rest, then trim per scene. Consistency beats intensity."
+        ]
+      },
+      {
+        "title": "6 · Sound design & music",
+        "steps": [
+          "Music bed: tense cinematic drone with ticking percussion. Keep it at 15–22% under the voice.",
+          "SFX on every cut from scene 2 onward — crisp whoosh, record rewind.",
+          "Duck the music by 3–4 dB whenever the voice is speaking (auto-ducking in CapCut/Premiere; manual automation in Resolve).",
+          "Drop all music for 0.5s before the twist at 0:22–0:27 — silence is the cheapest attention spike.",
+          "Normalise the voice to about −14 LUFS integrated and check on phone speakers, not headphones."
+        ]
+      },
+      {
+        "title": "7 · Subtitles & text",
+        "steps": [
+          "Window → Text → Captions → Auto Transcribe Sequence, then fix errors and style the caption track.",
+          "Keep lines under 42 characters, two lines maximum, and highlight only 1–2 keywords.",
+          "Add a 2px shadow or a semi-opaque backdrop so captions survive a bright background.",
+          "Keep all text inside the middle 80% of the frame — the platform UI eats the edges."
+        ]
+      },
+      {
+        "title": "8 · Export settings",
+        "steps": [
+          "Export → H.264 → Match Source, target bitrate 12–16 Mbps, audio AAC 320 kbps, 48 kHz.",
+          "File name: what-most-people-miss-about-crispr-gene-editing-1080x1920.mp4",
+          "Play the exported file on your phone before uploading — not just in the editor preview."
+        ]
+      }
+    ],
+    "tips": [
+      "Cut the video to 30s exactly before adding captions.",
+      "Keep a copy of the clean voiceover — you will reuse it for the next Short.",
+      "Export once at 1080 × 1920. Do not upscale a 720p file to \"fix\" quality."
+    ],
+    "topic": "CRISPR gene editing",
+    "builtFrom": {
+      "duration": 30,
+      "hook": "There is more to CRISPR gene editing than you were taught.",
+      "scenes": 6,
+      "signature": "2688605245"
+    }
+  },
+  "thumbnail": {
+    "subject": "a person reacting to crispr gene editing",
+    "background": "dark studio background with a subtle electric cyan glow",
+    "composition": "split composition: reality on the left, the strange detail on the right",
+    "lighting": "cool rim light with a hard key, strong subject separation, one accent colour rim",
+    "palette": "electric cyan, deep navy, white highlights",
+    "camera": "85mm portrait lens, shallow depth of field",
+    "expression": "calm confidence with a raised eyebrow",
+    "texts": [
+      "THIS IS WEIRD",
+      "THIS CHANGES IT",
+      "99% MISS THIS"
+    ],
+    "prompt": "Vertical 9:16 YouTube Shorts thumbnail image: a person reacting to crispr gene editing. Background: dark studio background with a subtle electric cyan glow. Composition: split composition: reality on the left, the strange detail on the right. Lighting: cool rim light with a hard key, strong subject separation, one accent colour rim. Colour palette: electric cyan, deep navy, white highlights. Camera: 85mm portrait lens, shallow depth of field. Expression: calm confidence with a raised eyebrow. Ultra-detailed, high contrast, punchy colour, crisp focus, no text, no watermark, no logos. Leave clear negative space at the top for a short headline.",
+    "negative": "Avoid: blurry faces, extra fingers, distorted hands, garbled text, watermarks, brand logos, celebrity likenesses, cluttered composition, low contrast.",
+    "headline": "THIS IS WEIRD",
+    "notes": [
+      "Shorts covers are small — one subject, one idea, three or four words maximum.",
+      "Do not put important details in the bottom 20% (platform UI) or the very top edge.",
+      "If you use a generated image, disclose synthetic media in the description where required.",
+      "Keep the thumbnail readable at 120 px wide — squint test before uploading."
+    ],
+    "title": "What most people miss about CRISPR gene editing",
+    "topic": "CRISPR gene editing",
+    "builtFrom": {
+      "duration": 30,
+      "hook": "There is more to CRISPR gene editing than you were taught.",
+      "scenes": 6,
+      "signature": "2688605245"
+    }
+  },
+  "seo": {
+    "titles": [
+      {
+        "text": "CRISPR gene editing — the detail nobody mentions #shorts",
+        "length": 56,
+        "safe": true
+      },
+      {
+        "text": "The truth about CRISPR gene editing #shorts",
+        "length": 43,
+        "safe": true
+      },
+      {
+        "text": "CRISPR gene editing explained in 30 seconds",
+        "length": 43,
+        "safe": true
+      },
+      {
+        "text": "The strangest thing about CRISPR gene editing",
+        "length": 45,
+        "safe": true
+      },
+      {
+        "text": "CRISPR gene editing: what the textbook skips",
+        "length": 44,
+        "safe": true
+      },
+      {
+        "text": "You have been wrong about CRISPR gene editing",
+        "length": 45,
+        "safe": true
+      },
+      {
+        "text": "The fact about CRISPR gene editing that sounds fake",
+        "length": 51,
+        "safe": true
+      },
+      {
+        "text": "What textbooks get wrong about CRISPR gene editing",
+        "length": 50,
+        "safe": true
+      },
+      {
+        "text": "CRISPR gene editing in 30s",
+        "length": 26,
+        "safe": true
+      }
+    ],
+    "description": {
+      "short": "There is more to CRISPR gene editing than you were taught.\n\nFull breakdown in the video. Follow for more like this.",
+      "standard": "There is more to CRISPR gene editing than you were taught.\n\nIn this Short: Cas9 works like molecular scissors guided to… · In late 2023 the first CRISPR-based therapy…\n\nSources and further reading go here — add them before you publish.\n\n#shorts #youtubeshorts #crisprgeneediting #scienceshorts #facts",
+      "rich": "There is more to CRISPR gene editing than you were taught.\n\nWhat is covered:\n• Hook: There is more to CRISPR gene editing than…\n• Context: CRISPR started as a bacterial immune system…\n• Payload: Cas9 works like molecular scissors guided to…\n• Payload: In late 2023 the first CRISPR-based therapy…\n• Twist: Bacteria invented the tool first.\n• Call to action: Save this for later\n\nChapters are not used on Shorts — keep this description short and useful.\nSources: add your primary sources here.\n\n#shorts #youtubeshorts #crisprgeneediting #scienceshorts #facts"
+    },
+    "keywords": [
+      "CRISPR",
+      "gene",
+      "editing",
+      "crispr",
+      "bacteria",
+      "first",
+      "crispr-based",
+      "technology",
+      "smartphone",
+      "bacterial",
+      "molecular",
+      "computing"
+    ],
+    "tags": [
+      "crispr gene editing",
+      "crispr gene editing facts",
+      "crispr gene editing explained",
+      "science & technology",
+      "shorts",
+      "youtube shorts",
+      "did you know",
+      "bacteria",
+      "first",
+      "crispr-based"
+    ],
+    "tagString": "crispr gene editing, crispr gene editing facts, crispr gene editing explained, science & technology, shorts, youtube shorts, did you know, bacteria, first, crispr-based",
+    "tagCharCount": 168,
+    "hashtags": [
+      "#shorts",
+      "#youtubeshorts",
+      "#crisprgeneediting",
+      "#scienceshorts",
+      "#facts"
+    ],
+    "hashtagString": "#shorts #youtubeshorts #crisprgeneediting #scienceshorts #facts",
+    "pinned": [
+      "What did you already know? Be honest 👇",
+      "Want a part 2 on crispr gene editing? Say the word.",
+      "Which part surprised you more: the context or the twist?"
+    ],
+    "searchPhrases": [
+      "crispr gene editing explained",
+      "crispr gene editing facts shorts",
+      "why is crispr gene editing like that",
+      "crispr gene editing explained in 60 seconds",
+      "interesting facts about crispr gene editing",
+      "crispr gene editing for beginners"
+    ],
+    "notes": [
+      "These are drafts. Rewrite titles in your own voice — duplicated metadata is a ranking risk.",
+      "YouTube shows about 60–70 characters of a Shorts title on mobile. Keep the important words first.",
+      "Tags have a 500-character total limit. This set uses 168 characters and avoids repeats.",
+      "Use 3–5 hashtags; #shorts is the only one you actually need.",
+      "Never promise something the video does not deliver — misleading metadata gets distribution limited."
+    ],
+    "topic": "CRISPR gene editing",
+    "builtFrom": {
+      "duration": 30,
+      "hook": "There is more to CRISPR gene editing than you were taught.",
+      "scenes": 6,
+      "signature": "2688605245"
+    }
+  },
+  "qc": {
+    "checks": {
+      "ratio": true,
+      "resolution": true,
+      "framerate": true
+    },
+    "notes": "Example project — checklist left mostly unticked on purpose."
+  }
+}

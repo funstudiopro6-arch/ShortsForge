@@ -124,6 +124,9 @@ When a user asks for a Shorts plan, produce content that survives the first thre
 | `CLAUDE.md`, `AGENTS.md` | Standalone repository instructions for Claude Code and Codex-style agents. |
 | `docs/USAGE.md`, `docs/ARCHITECTURE.md`, `docs/DEPLOYMENT.md`, `docs/HONESTY.md` | User guide, architecture/data flow, deployment options, honesty and verification rules. |
 | `prompts/` | Six reusable prompt templates (script, storyboard, thumbnail, SEO, QC, series) that pair with the workflow. |
+| `examples/` | Five complete project JSONs for import and study. |
+| `assets/kit/`, `docs/ShortsForge-Handbook.pdf`, `skills/ShortsForge-Skill-Pack.pdf`, `skills/prompt-cards/` | Downloadable media kit, printable handbook and prompt cards (produced by `tools/build-assets.py`). |
+| `tools/protect-main.sh` | Applies branch protection once an admin token is available. |
 | `README.md` | User-facing docs, install, deployment, limitations, acceptance test. |
 | `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff` | Release history, contribution rules, security policy, community standard, citation metadata. |
 | `.github/workflows/` | `test.yml` (CI), `deploy-pages.yml` (GitHub Pages), `release.yml` (tag → zips + release). |

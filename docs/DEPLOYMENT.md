@@ -46,6 +46,23 @@ The CLI is a zero-dependency Node static server (GET/HEAD, ETag/304, traversal b
 
 Returning visitors may need one extra reload if their browser served the old HTML from cache; the ETag-based server and the SW update flow keep that to a single refresh.
 
+## Protect the main branch
+
+The repository ships the exact rules in [`tools/protect-main.sh`](../tools/protect-main.sh). Protection settings need **admin** rights, so the GitHub App used by CI cannot apply them — run it once with your own token:
+
+```bash
+GH_TOKEN=<your admin token> ./tools/protect-main.sh
+```
+
+Or do it in the UI: **Settings → Branches → Add branch protection rule**, pattern `main`, then enable:
+
+- *Require a pull request before merging* (1 approval, dismiss stale approvals);
+- *Require status checks to pass* → add **Tests** and tick *Require branches to be up to date*;
+- *Require conversation resolution*;
+- block *force pushes* and *deletions*.
+
+Leave *Do not allow bypassing the above settings* unchecked only if you want maintainers to be able to hotfix; tick it for a strict setup. The CI workflow already publishes the `Tests` check on every pull request, so the rule has something to require.
+
 ## Custom domain
 
 Add a `CNAME` file at the repository root containing the domain, then configure DNS (`A`/`AAAA` to GitHub Pages, or `CNAME` for a subdomain) and enable HTTPS in **Settings → Pages**. The app's relative paths adapt automatically; no code change is needed.

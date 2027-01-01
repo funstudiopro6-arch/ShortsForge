@@ -65,6 +65,10 @@ const required = [
   'docs/HONESTY.md',
   'docs/FAQ.md',
   'docs/ROADMAP.md',
+  'docs/MEDIA-KIT.md',
+  'examples/README.md',
+  'docs/ShortsForge-Handbook.pdf',
+  'skills/ShortsForge-Skill-Pack.pdf',
   'prompts/README.md',
   'prompts/script.md',
   'prompts/storyboard.md',
@@ -131,14 +135,15 @@ const weakPrompts = promptFiles.filter(function (file) {
 ok('prompt templates have a fenced prompt, placeholders and rules', promptFiles.length === 6 && weakPrompts.length === 0, weakPrompts.join(', '));
 
 const readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
-const unlinked = ['docs/USAGE.md', 'docs/ARCHITECTURE.md', 'docs/DEPLOYMENT.md', 'docs/HONESTY.md', 'docs/FAQ.md', 'docs/ROADMAP.md', 'prompts/README.md'].filter(
+const unlinked = ['docs/USAGE.md', 'docs/ARCHITECTURE.md', 'docs/DEPLOYMENT.md', 'docs/HONESTY.md', 'docs/FAQ.md', 'docs/ROADMAP.md', 'docs/MEDIA-KIT.md', 'examples/README.md', 'prompts/README.md'].filter(
   (file) => !readme.includes(file)
 );
 ok('README links the docs and prompts', unlinked.length === 0, unlinked.join(', '));
 
 const skill = fs.readFileSync(path.join(root, 'SKILL.md'), 'utf8');
 ok('engineering skill references the docs', ['docs/ARCHITECTURE.md', 'docs/HONESTY.md'].every((file) => skill.includes(file)));
-ok('changelog records this release', /## \[1\.2\.0\]/.test(fs.readFileSync(path.join(root, 'CHANGELOG.md'), 'utf8')));
+const version = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version;
+ok('changelog records the current version', fs.readFileSync(path.join(root, 'CHANGELOG.md'), 'utf8').includes('## [' + version + ']'), version);
 
 const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 ok('page has a social preview image', /property="og:image" content="[^"]*assets\/og-image\.png"/.test(index) && fs.existsSync(path.join(root, 'assets/og-image.png')), 'og-image missing');

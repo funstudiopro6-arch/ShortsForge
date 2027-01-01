@@ -106,16 +106,16 @@ function buildZip(entries) {
 
 /* ------------------------------- Packaging ------------------------------- */
 
-async function walk(dir, base = dir) {
-  const out = [];
+async function walk(dir) {
+  const paths = [];
   const items = await fs.readdir(dir, { withFileTypes: true });
   for (const item of items.sort((a, b) => a.name.localeCompare(b.name))) {
     if (item.name.startsWith('.')) continue;
     const full = join(dir, item.name);
-    if (item.isDirectory()) out.push(...(await walk(full, base)));
-    else if (item.isFile()) out.push(full);
+    if (item.isDirectory()) paths.push(...(await walk(full)));
+    else if (item.isFile()) paths.push(full);
   }
-  return out.map((file) => ({ abs: file, rel: relative(base, file).split(sep).join('/') }));
+  return paths;
 }
 
 async function collect(files) {
@@ -123,8 +123,11 @@ async function collect(files) {
   for (const item of files) {
     if (item.endsWith('/')) {
       const dir = join(ROOT, item);
-      const found = await walk(dir, dir);
-      for (const file of found) entries.push({ name: item + file.rel, data: await fs.readFile(file.abs) });
+      const found = await walk(dir);
+      for (const file of found) {
+        const rel = relative(dir, file).split(sep).join('/');
+        entries.push({ name: item + rel, data: await fs.readFile(file) });
+      }
     } else {
       entries.push({ name: item, data: await fs.readFile(join(ROOT, item)) });
     }
@@ -163,9 +166,11 @@ const APP_FILES = [
   'SKILL.md',
   'CLAUDE.md',
   'AGENTS.md',
-  'skills/',
+  'skills/creator-suite.md',
+  'skills/README.md',
   'docs/',
   'prompts/',
+  'examples/',
   'assets/'
 ];
 
@@ -174,6 +179,8 @@ const SKILL_FILES = [
   'LICENSE',
   'skills/creator-suite.md',
   'skills/README.md',
+  'skills/ShortsForge-Skill-Pack.pdf',
+  'skills/prompt-cards/',
   '.claude/skills/shortsforge/SKILL.md',
   '.agents/skills/shortsforge/SKILL.md'
 ];

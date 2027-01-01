@@ -1,0 +1,998 @@
+{
+  "app": "ShortsForge",
+  "version": 2,
+  "id": "example-gaming-15",
+  "name": "Speedrunning · 15s punch",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "stage": "idea",
+  "meta": {
+    "niche": "gaming",
+    "topic": "Speedrunning",
+    "customTopic": "",
+    "audience": "genz",
+    "format": "listicle",
+    "tone": "punchy",
+    "style": "listicle",
+    "language": "en",
+    "editingApp": "alight",
+    "duration": 15,
+    "variant": 1
+  },
+  "idea": {
+    "options": [
+      {
+        "id": "idea-0",
+        "index": 0,
+        "topic": "Speedrunning",
+        "topicFacts": [
+          "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+          "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+          "A single missed frame can cost a world record.",
+          "Most categories are defined by the community, not the developer."
+        ],
+        "topicAngles": [
+          "a frame is worth more than an hour",
+          "runners rewrite the game with its own physics",
+          "why categories keep splintering"
+        ],
+        "topicVisuals": [
+          "a runner’s hands on a controller lit by RGB",
+          "a game frame with an input display overlay",
+          "a leaderboard glowing on a dark screen"
+        ],
+        "keywords": "speedrun, world record, glitch, TAS, RTA",
+        "niche": "gaming",
+        "nicheLabel": "Gaming & Entertainment",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "genz",
+        "title": "The truth about speedrunning is stranger than it looks",
+        "angle": "a frame is worth more than an hour",
+        "angleLine": "The payoff: a frame is worth more than an hour.",
+        "fact": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "why": "The topic is searchable, but the framing is not the obvious one. Skip the lecture voice. One idea per cut, native rhythm.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-1",
+        "index": 1,
+        "topic": "Speedrunning",
+        "topicFacts": [
+          "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+          "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+          "A single missed frame can cost a world record.",
+          "Most categories are defined by the community, not the developer."
+        ],
+        "topicAngles": [
+          "a frame is worth more than an hour",
+          "runners rewrite the game with its own physics",
+          "why categories keep splintering"
+        ],
+        "topicVisuals": [
+          "a runner’s hands on a controller lit by RGB",
+          "a game frame with an input display overlay",
+          "a leaderboard glowing on a dark screen"
+        ],
+        "keywords": "speedrun, world record, glitch, TAS, RTA",
+        "niche": "gaming",
+        "nicheLabel": "Gaming & Entertainment",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "genz",
+        "title": "The detail about speedrunning almost nobody mentions",
+        "angle": "runners rewrite the game with its own physics",
+        "angleLine": "What the video is really about: runners rewrite the game with its own physics.",
+        "fact": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "why": "It fits the first three seconds: the claim lands before anyone can scroll. Skip the lecture voice. One idea per cut, native rhythm.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-2",
+        "index": 2,
+        "topic": "Speedrunning",
+        "topicFacts": [
+          "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+          "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+          "A single missed frame can cost a world record.",
+          "Most categories are defined by the community, not the developer."
+        ],
+        "topicAngles": [
+          "a frame is worth more than an hour",
+          "runners rewrite the game with its own physics",
+          "why categories keep splintering"
+        ],
+        "topicVisuals": [
+          "a runner’s hands on a controller lit by RGB",
+          "a game frame with an input display overlay",
+          "a leaderboard glowing on a dark screen"
+        ],
+        "keywords": "speedrun, world record, glitch, TAS, RTA",
+        "niche": "gaming",
+        "nicheLabel": "Gaming & Entertainment",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "genz",
+        "title": "Speedrunning, explained in 15 seconds",
+        "angle": "why categories keep splintering",
+        "angleLine": "What the video is really about: why categories keep splintering.",
+        "fact": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "why": "The topic is searchable, but the framing is not the obvious one. Skip the lecture voice. One idea per cut, native rhythm.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-3",
+        "index": 3,
+        "topic": "Speedrunning",
+        "topicFacts": [
+          "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+          "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+          "A single missed frame can cost a world record.",
+          "Most categories are defined by the community, not the developer."
+        ],
+        "topicAngles": [
+          "a frame is worth more than an hour",
+          "runners rewrite the game with its own physics",
+          "why categories keep splintering"
+        ],
+        "topicVisuals": [
+          "a runner’s hands on a controller lit by RGB",
+          "a game frame with an input display overlay",
+          "a leaderboard glowing on a dark screen"
+        ],
+        "keywords": "speedrun, world record, glitch, TAS, RTA",
+        "niche": "gaming",
+        "nicheLabel": "Gaming & Entertainment",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "genz",
+        "title": "Speedrunning: the detail that changes everything",
+        "angle": "a frame is worth more than an hour",
+        "angleLine": "The payoff: a frame is worth more than an hour.",
+        "fact": "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+        "why": "It has a clear promise and a payoff the viewer cannot guess from the thumbnail. Skip the lecture voice. One idea per cut, native rhythm.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-4",
+        "index": 4,
+        "topic": "Speedrunning",
+        "topicFacts": [
+          "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+          "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+          "A single missed frame can cost a world record.",
+          "Most categories are defined by the community, not the developer."
+        ],
+        "topicAngles": [
+          "a frame is worth more than an hour",
+          "runners rewrite the game with its own physics",
+          "why categories keep splintering"
+        ],
+        "topicVisuals": [
+          "a runner’s hands on a controller lit by RGB",
+          "a game frame with an input display overlay",
+          "a leaderboard glowing on a dark screen"
+        ],
+        "keywords": "speedrun, world record, glitch, TAS, RTA",
+        "niche": "gaming",
+        "nicheLabel": "Gaming & Entertainment",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "genz",
+        "title": "Everyone gets speedrunning wrong — here is why",
+        "angle": "runners rewrite the game with its own physics",
+        "angleLine": "The claim worth repeating: runners rewrite the game with its own physics.",
+        "fact": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "why": "It sets up a follow-up Shorts series without repeating this one. Skip the lecture voice. One idea per cut, native rhythm.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-5",
+        "index": 5,
+        "topic": "Speedrunning",
+        "topicFacts": [
+          "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+          "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+          "A single missed frame can cost a world record.",
+          "Most categories are defined by the community, not the developer."
+        ],
+        "topicAngles": [
+          "a frame is worth more than an hour",
+          "runners rewrite the game with its own physics",
+          "why categories keep splintering"
+        ],
+        "topicVisuals": [
+          "a runner’s hands on a controller lit by RGB",
+          "a game frame with an input display overlay",
+          "a leaderboard glowing on a dark screen"
+        ],
+        "keywords": "speedrun, world record, glitch, TAS, RTA",
+        "niche": "gaming",
+        "nicheLabel": "Gaming & Entertainment",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "genz",
+        "title": "What the textbooks skip about speedrunning",
+        "angle": "why categories keep splintering",
+        "angleLine": "The turn in the middle: why categories keep splintering.",
+        "fact": "Most categories are defined by the community, not the developer.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Skip the lecture voice. One idea per cut, native rhythm.",
+        "scaffold": false
+      }
+    ],
+    "selected": {
+      "id": "idea-0",
+      "index": 0,
+      "topic": "Speedrunning",
+      "topicFacts": [
+        "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+        "A single missed frame can cost a world record.",
+        "Most categories are defined by the community, not the developer."
+      ],
+      "topicAngles": [
+        "a frame is worth more than an hour",
+        "runners rewrite the game with its own physics",
+        "why categories keep splintering"
+      ],
+      "topicVisuals": [
+        "a runner’s hands on a controller lit by RGB",
+        "a game frame with an input display overlay",
+        "a leaderboard glowing on a dark screen"
+      ],
+      "keywords": "speedrun, world record, glitch, TAS, RTA",
+      "niche": "gaming",
+      "nicheLabel": "Gaming & Entertainment",
+      "format": "listicle",
+      "formatLabel": "Listicle",
+      "audience": "genz",
+      "title": "The truth about speedrunning is stranger than it looks",
+      "angle": "a frame is worth more than an hour",
+      "angleLine": "The payoff: a frame is worth more than an hour.",
+      "fact": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+      "why": "The topic is searchable, but the framing is not the obvious one. Skip the lecture voice. One idea per cut, native rhythm.",
+      "scaffold": false
+    }
+  },
+  "series": {
+    "topic": "Speedrunning",
+    "niche": "gaming",
+    "custom": false,
+    "entries": [
+      {
+        "n": 1,
+        "role": "Anchor",
+        "title": "Speedrunning: one claim worth the watch",
+        "format": "Explainer",
+        "duration": 30,
+        "brief": "Frame the promise: what the viewer will be able to say after one watch.",
+        "hook": "A single missed frame can cost a world record.",
+        "why": "Establishes the claim the rest of the series pays off.",
+        "scaffold": false
+      },
+      {
+        "n": 2,
+        "role": "Mechanism",
+        "title": "The part of speedrunning that actually explains it",
+        "format": "Explainer",
+        "duration": 45,
+        "brief": "Walk through the mechanism in three moves: setup, turn, result.",
+        "hook": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "why": "Turns curiosity into understanding — the strongest save-and-share driver.",
+        "scaffold": false
+      },
+      {
+        "n": 3,
+        "role": "Myth",
+        "title": "The popular myth about speedrunning",
+        "format": "Myth vs fact",
+        "duration": 30,
+        "brief": "State the popular belief, then the correction, then the proof.",
+        "hook": "Most categories are defined by the community, not the developer.",
+        "why": "Correcting a belief invites comments without baiting anyone.",
+        "scaffold": false
+      },
+      {
+        "n": 4,
+        "role": "Comparison",
+        "title": "Speedrunning, compared honestly",
+        "format": "Comparison",
+        "duration": 45,
+        "brief": "Put two cases side by side and let the difference carry the story.",
+        "hook": "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+        "why": "A verdict held back until the end keeps viewers to the last second.",
+        "scaffold": false
+      },
+      {
+        "n": 5,
+        "role": "Payoff",
+        "title": "The takeaway from speedrunning",
+        "format": "Mini-story",
+        "duration": 15,
+        "brief": "Give the viewer one action or one sentence they can repeat to a friend.",
+        "hook": "A single missed frame can cost a world record.",
+        "why": "Closes the loop and gives a reason to follow for the next Short.",
+        "scaffold": false
+      }
+    ],
+    "note": "Series lines reuse curated facts from the selected topic — verify numbers, dates and names yourself."
+  },
+  "hook": {
+    "type": "all",
+    "options": [
+      {
+        "id": "hook-curiosity-0",
+        "type": "curiosity",
+        "typeLabel": "Curiosity",
+        "typeDesc": "Opens a loop the viewer has to close.",
+        "text": "One detail about speedrunning breaks the usual explanation.",
+        "why": "Opens a loop. The viewer stays to close it.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 3,
+        "words": 8,
+        "nicheLabel": "Gaming & Entertainment",
+        "topic": "Speedrunning"
+      },
+      {
+        "id": "hook-shock-1",
+        "type": "shock",
+        "typeLabel": "Shocking fact",
+        "typeDesc": "Lead with the single strangest true detail.",
+        "text": "Most categories are defined by the community, not the developer.",
+        "why": "A concrete, checkable detail hits before scepticism loads.",
+        "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Gaming & Entertainment",
+        "topic": "Speedrunning"
+      },
+      {
+        "id": "hook-question-2",
+        "type": "question",
+        "typeLabel": "Question",
+        "typeDesc": "Ask something the viewer cannot answer instantly.",
+        "text": "What if everything you know about speedrunning is backwards?",
+        "why": "A question the viewer cannot answer instantly forces a pause.",
+        "delivery": "Start on a hard cut — no intro, no logo, no \"hey guys\".",
+        "firstFrame": "a number or date filling the frame",
+        "seconds": 3.3,
+        "words": 9,
+        "nicheLabel": "Gaming & Entertainment",
+        "topic": "Speedrunning"
+      },
+      {
+        "id": "hook-story-3",
+        "type": "story",
+        "typeLabel": "Storytelling",
+        "typeDesc": "Drop the viewer into a moment.",
+        "text": "The story of speedrunning has one turn nobody sees coming.",
+        "why": "Drops the viewer mid-scene, so they need the next line.",
+        "delivery": "Keep the first frame visually different from the second; movement stops the scroll.",
+        "firstFrame": "a tight close-up of the object with the caption over it",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Gaming & Entertainment",
+        "topic": "Speedrunning"
+      },
+      {
+        "id": "hook-challenge-4",
+        "type": "challenge",
+        "typeLabel": "Challenge",
+        "typeDesc": "Dare the viewer to keep up.",
+        "text": "Watch this and then tell me you knew it already.",
+        "why": "A dare creates a tiny ego stake — they stay to prove you wrong.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "a tight close-up of the object with the caption over it",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Gaming & Entertainment",
+        "topic": "Speedrunning"
+      },
+      {
+        "id": "hook-reveal-5",
+        "type": "reveal",
+        "typeLabel": "Unexpected reveal",
+        "typeDesc": "Promise the thing they were never told.",
+        "text": "The real story of speedrunning is not what the headline says. It is this.",
+        "why": "Promises information they were never given, without pure clickbait.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "a number or date filling the frame",
+        "seconds": 5.2,
+        "words": 14,
+        "nicheLabel": "Gaming & Entertainment",
+        "topic": "Speedrunning"
+      }
+    ],
+    "selected": {
+      "id": "hook-curiosity-0",
+      "type": "curiosity",
+      "typeLabel": "Curiosity",
+      "typeDesc": "Opens a loop the viewer has to close.",
+      "text": "One detail about speedrunning breaks the usual explanation.",
+      "why": "Opens a loop. The viewer stays to close it.",
+      "delivery": "Look straight into the lens for the first line.",
+      "firstFrame": "a before/after split already showing the change",
+      "seconds": 3,
+      "words": 8,
+      "nicheLabel": "Gaming & Entertainment",
+      "topic": "Speedrunning"
+    }
+  },
+  "script": {
+    "title": "The truth about speedrunning is stranger than it looks",
+    "topic": "Speedrunning",
+    "niche": "gaming",
+    "nicheLabel": "Gaming & Entertainment",
+    "duration": 15,
+    "durationActual": 15,
+    "tone": "punchy",
+    "toneLabel": "Punchy",
+    "toneTip": "Cut every 1.5–2s, land a new fact before the viewer can scroll.",
+    "style": "listicle",
+    "styleLabel": "Listicle",
+    "language": "en",
+    "languageLabel": "English",
+    "dir": "ltr",
+    "audience": "genz",
+    "audienceNote": "Skip the lecture voice. One idea per cut, native rhythm.",
+    "palette": "neon lime, hot pink, midnight blue",
+    "lighting": "RGB glow with high contrast",
+    "music": "dark techno pulse, sidechained bass",
+    "hook": "One detail about speedrunning breaks the usual explanation.",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "note": "Land the promise before the first cut. No greeting, no logo.",
+        "start": 0,
+        "dur": 3,
+        "end": 3,
+        "timecode": "0:00–0:03",
+        "narration": "One detail about speedrunning breaks the usual explanation.",
+        "source": "One detail about speedrunning breaks the usual explanation.",
+        "caption": "One detail about speedrunning breaks the…",
+        "visual": "A leaderboard glowing on a dark screen. Backlit silhouette. Text on screen at frame one.",
+        "camera": "fast zoom punch",
+        "sfx": "camera shutter slam",
+        "music": "dark techno pulse, sidechained bass — start awkwardly quiet, then hit on the first cut",
+        "transition": "light leak",
+        "words": 8,
+        "wordTarget": 9,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "note": "One sentence of setup, then move. Do not explain the whole topic.",
+        "start": 3,
+        "dur": 4,
+        "end": 7,
+        "timecode": "0:03–0:07",
+        "narration": "Here is the setup. Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "source": "Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "caption": "Speedrunners cut full games down to minutes…",
+        "visual": "A game frame with an input display overlay. Texture macro. Let the environment explain before the narration does.",
+        "camera": "wide establishing tilt",
+        "sfx": "paper slide",
+        "music": "dark techno pulse, sidechained bass — bring in the pulse, keep it under the voice",
+        "transition": "speed ramp",
+        "words": 18,
+        "wordTarget": 11,
+        "wordStatus": "long"
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 7,
+        "dur": 6,
+        "end": 13,
+        "timecode": "0:07–0:13",
+        "narration": "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+        "source": "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+        "caption": "Tool-assisted runs allow frame-by-frame…",
+        "visual": "A game frame with an input display overlay. Extreme close-up. Cut on the keyword.",
+        "camera": "top-down orbit",
+        "sfx": "bass pluck",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "hard cut",
+        "words": 12,
+        "wordTarget": 17,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 4,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "note": "Single, specific, low-effort ask. Keep it under 3 seconds.",
+        "start": 13,
+        "dur": 2,
+        "end": 15,
+        "timecode": "0:13–0:15",
+        "narration": "Follow for more in under a minute.",
+        "source": "Follow for more in under a minute.",
+        "caption": "Save this for later",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI.",
+        "camera": "slow pull-back",
+        "sfx": "short riser",
+        "music": "dark techno pulse, sidechained bass — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "words": 7,
+        "wordTarget": 6,
+        "wordStatus": "ok"
+      }
+    ],
+    "totalWords": 45,
+    "wordBudget": 43,
+    "scaffold": false,
+    "custom": false,
+    "notes": [
+      "Template narration — rewrite the lines in your own voice before recording.",
+      "Pacing estimates assume ~2.7 words per second.",
+      "Verify every fact against a primary source before publishing."
+    ],
+    "signature": "853752733",
+    "builtFrom": {
+      "duration": 15,
+      "hook": "One detail about speedrunning breaks the usual explanation.",
+      "scenes": 4,
+      "signature": "853752733"
+    }
+  },
+  "storyboard": {
+    "aspect": "9:16",
+    "resolution": "1080 × 1920",
+    "fps": "30 fps (60 fps if you have the light)",
+    "palette": "neon lime, hot pink, midnight blue",
+    "lighting": "RGB glow with high contrast",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "dur": 3,
+        "timecode": "0:00–0:03",
+        "prompt": "Vertical 9:16 cinematic still — A leaderboard glowing on a dark screen. Backlit silhouette. Text on screen at frame one. Camera: fast zoom punch. Lighting: RGB glow with high contrast. Colour: neon lime, hot pink, midnight blue grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "fast zoom punch",
+        "vo": "One detail about speedrunning breaks the usual explanation.",
+        "overlay": "One detail about speedrunning breaks the…",
+        "sfx": "camera shutter slam",
+        "music": "dark techno pulse, sidechained bass — start awkwardly quiet, then hit on the first cut",
+        "transition": "light leak",
+        "visual": "A leaderboard glowing on a dark screen. Backlit silhouette. Text on screen at frame one."
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "dur": 4,
+        "timecode": "0:03–0:07",
+        "prompt": "Vertical 9:16 cinematic still — A game frame with an input display overlay. Texture macro. Let the environment explain before the narration does. Camera: wide establishing tilt. Lighting: RGB glow with high contrast. Colour: neon lime, hot pink, midnight blue grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "wide establishing tilt",
+        "vo": "Here is the setup. Speedrunners cut full games down to minutes using better routes, glitches and frame-perfect inputs.",
+        "overlay": "Speedrunners cut full games down to minutes…",
+        "sfx": "paper slide",
+        "music": "dark techno pulse, sidechained bass — bring in the pulse, keep it under the voice",
+        "transition": "speed ramp",
+        "visual": "A game frame with an input display overlay. Texture macro. Let the environment explain before the narration does."
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 6,
+        "timecode": "0:07–0:13",
+        "prompt": "Vertical 9:16 cinematic still — A game frame with an input display overlay. Extreme close-up. Cut on the keyword. Camera: top-down orbit. Lighting: RGB glow with high contrast. Colour: neon lime, hot pink, midnight blue grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "Tool-assisted runs allow frame-by-frame precision and are tracked separately from human runs.",
+        "overlay": "Tool-assisted runs allow frame-by-frame…",
+        "sfx": "bass pluck",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "hard cut",
+        "visual": "A game frame with an input display overlay. Extreme close-up. Cut on the keyword."
+      },
+      {
+        "n": 4,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "dur": 2,
+        "timecode": "0:13–0:15",
+        "prompt": "Vertical 9:16 cinematic still — Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI. Camera: slow pull-back. Lighting: RGB glow with high contrast. Colour: neon lime, hot pink, midnight blue grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow pull-back",
+        "vo": "Follow for more in under a minute.",
+        "overlay": "Save this for later",
+        "sfx": "short riser",
+        "music": "dark techno pulse, sidechained bass — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI."
+      }
+    ],
+    "notes": [
+      "Image prompts are written for text-to-image tools (Midjourney, DALL·E, Stable Diffusion, Firefly, Ideogram).",
+      "Generate each scene separately in 9:16; do not ask one prompt for a whole video.",
+      "Generated images can contain artefacts — check hands, text and faces before using them.",
+      "If a tool refuses a prompt, remove brand names and celebrity likenesses."
+    ],
+    "topic": "Speedrunning",
+    "builtFrom": {
+      "duration": 15,
+      "hook": "One detail about speedrunning breaks the usual explanation.",
+      "scenes": 4,
+      "signature": "853752733"
+    }
+  },
+  "captions": {
+    "draft": [
+      "One detail about speedrunning breaks the",
+      "usual explanation.",
+      "Here is the setup. Speedrunners cut full",
+      "games down to minutes using better routes,",
+      "glitches and frame-perfect inputs.",
+      "Tool-assisted runs allow frame-by-frame",
+      "precision and are tracked separately from",
+      "human runs.",
+      "Follow for more in under a minute."
+    ],
+    "draftText": "One detail about speedrunning breaks the\nusual explanation.\nHere is the setup. Speedrunners cut full\ngames down to minutes using better routes,\nglitches and frame-perfect inputs.\nTool-assisted runs allow frame-by-frame\nprecision and are tracked separately from\nhuman runs.\nFollow for more in under a minute.",
+    "punchy": [
+      "THIS CHANGES IT",
+      "Speedrunners cut full games",
+      "Tool-assisted runs allow",
+      "PART 2?"
+    ],
+    "punchyText": "THIS CHANGES IT\nSpeedrunners cut full games\nTool-assisted runs allow\nPART 2?",
+    "emoji": [
+      "🔥 THIS CHANGES IT",
+      "⚡ Speedrunners cut full games",
+      "🏆 Tool-assisted runs allow",
+      "🏆 PART 2?"
+    ],
+    "emojiText": "🔥 THIS CHANGES IT\n⚡ Speedrunners cut full games\n🏆 Tool-assisted runs allow\n🏆 PART 2?",
+    "keywords": [
+      "speedrunning",
+      "runs",
+      "frame-by-frame",
+      "frame-perfect",
+      "tool-assisted",
+      "speedrunners",
+      "explanation",
+      "separately"
+    ],
+    "highlighted": [
+      "Tool-assisted **runs** allow **frame-by-frame** precision and are tracked separately from human **runs**."
+    ],
+    "highlightedText": "Tool-assisted **runs** allow **frame-by-frame** precision and are tracked separately from human **runs**.",
+    "timing": [
+      {
+        "start": 0,
+        "end": 2.3,
+        "tc": "0:00–0:02",
+        "text": "One detail about speedrunning breaks the",
+        "scene": 1
+      },
+      {
+        "start": 2.3,
+        "end": 3,
+        "tc": "0:02–0:03",
+        "text": "usual explanation.",
+        "scene": 1
+      },
+      {
+        "start": 3,
+        "end": 4.6,
+        "tc": "0:03–0:05",
+        "text": "Here is the setup. Speedrunners cut full",
+        "scene": 2
+      },
+      {
+        "start": 4.6,
+        "end": 6.2,
+        "tc": "0:05–0:06",
+        "text": "games down to minutes using better routes,",
+        "scene": 2
+      },
+      {
+        "start": 6.2,
+        "end": 7,
+        "tc": "0:06–0:07",
+        "text": "glitches and frame-perfect inputs.",
+        "scene": 2
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "tc": "0:07–0:09",
+        "text": "Tool-assisted runs allow frame-by-frame",
+        "scene": 3
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "tc": "0:09–0:12",
+        "text": "precision and are tracked separately from",
+        "scene": 3
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "tc": "0:12–0:13",
+        "text": "human runs.",
+        "scene": 3
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "tc": "0:13–0:15",
+        "text": "Follow for more in under a minute.",
+        "scene": 4
+      }
+    ],
+    "timingText": "0:00–0:02  One detail about speedrunning breaks the\n0:02–0:03  usual explanation.\n0:03–0:05  Here is the setup. Speedrunners cut full\n0:05–0:06  games down to minutes using better routes,\n0:06–0:07  glitches and frame-perfect inputs.\n0:07–0:09  Tool-assisted runs allow frame-by-frame\n0:09–0:12  precision and are tracked separately from\n0:12–0:13  human runs.\n0:13–0:15  Follow for more in under a minute.",
+    "estimated": true,
+    "disclaimer": "Timing is estimated from scene durations and word counts — no audio was processed or analysed. Re-sync captions in your editor (CapCut auto-captions, Premiere Auto Transcribe, Resolve Subtitle track) before publishing.",
+    "styleNotes": [
+      "Keep caption lines under 42 characters so they read at a glance on a phone.",
+      "Highlight 1–2 keywords per line, never the whole sentence.",
+      "Place captions above the bottom 220 px — platform UI covers that area.",
+      "Use sentence case, not ALL CAPS, for long lines; ALL CAPS only for 2–3 word punches."
+    ],
+    "topic": "Speedrunning",
+    "builtFrom": {
+      "duration": 15,
+      "hook": "One detail about speedrunning breaks the usual explanation.",
+      "scenes": 4,
+      "signature": "853752733"
+    }
+  },
+  "editing": {
+    "app": "alight",
+    "appLabel": "Alight Motion",
+    "platform": "Android · iOS",
+    "difficulty": "Intermediate",
+    "sections": [
+      {
+        "title": "1 · Project setup",
+        "steps": [
+          "Create composition 1080 × 1920 at 30 fps. Set background to your darkest hex colour, then import clips as elements on separate layers.",
+          "Lay the voiceover first on the audio track, then cut picture to it — never the other way round.",
+          "Drop your hook frame at 0:00. No intro card, no logo animation.",
+          "Total timeline length: 15s across 4 scenes."
+        ]
+      },
+      {
+        "title": "2 · Cuts & pacing",
+        "steps": [
+          "Use the playhead + \"Split layer\" on every beat change; keep cuts around 1.2–1.8s.",
+          "Trim audio by dragging layer edges; set the layer end to the exact beat so nothing drifts.",
+          "Use Time remapping → Speed graph for ramps at 0:07–0:13."
+        ]
+      },
+      {
+        "title": "3 · Zooms, shakes & motion",
+        "steps": [
+          "Keyframe Scale 100 → 112 with the Graph editor on \"Ease Out\".",
+          "Add Motion Blur (5–10) and a slight rotation wobble (±1°) for the shake.",
+          "Parent your text layer to the footage layer so captions ride the zoom."
+        ]
+      },
+      {
+        "title": "4 · Transitions",
+        "steps": [
+          "Use Scale/Fade keyframes rather than transition presets — they render faster.",
+          "For a whip pan, offset the next clip horizontally and ease it in over 4 frames.",
+          "Add motion blur to the transition so the movement reads as speed, not a glitch."
+        ]
+      },
+      {
+        "title": "5 · Colour grade",
+        "steps": [
+          "Target palette: neon lime, hot pink, midnight blue. Keep skin tones neutral and let the background carry the colour.",
+          "Add \"Colour Balance\" + \"Curves\" effects: lift shadows slightly blue, brighten highlights, keep mids neutral.",
+          "Grade one scene, copy the grade to the rest, then trim per scene. Consistency beats intensity."
+        ]
+      },
+      {
+        "title": "6 · Sound design & music",
+        "steps": [
+          "Music bed: dark techno pulse, sidechained bass. Keep it at 15–22% under the voice.",
+          "SFX on every cut from scene 2 onward — bass pluck, crisp whoosh.",
+          "Duck the music by 3–4 dB whenever the voice is speaking (auto-ducking in CapCut/Premiere; manual automation in Resolve).",
+          "Drop all music for 0.5s before the twist at 0:07–0:13 — silence is the cheapest attention spike.",
+          "Normalise the voice to about −14 LUFS integrated and check on phone speakers, not headphones."
+        ]
+      },
+      {
+        "title": "7 · Subtitles & text",
+        "steps": [
+          "Add text layers manually per caption line (or import an SRT). Keep them inside the safe area.",
+          "Keep lines under 42 characters, two lines maximum, and highlight only 1–2 keywords.",
+          "Add a 2px shadow or a semi-opaque backdrop so captions survive a bright background.",
+          "Keep all text inside the middle 80% of the frame — the platform UI eats the edges."
+        ]
+      },
+      {
+        "title": "8 · Export settings",
+        "steps": [
+          "Export → MP4, 1080 × 1920, 30 fps, high bitrate. Longer comps render slowly — keep effects minimal.",
+          "File name: the-truth-about-speedrunning-is-stranger-than-it-1080x1920.mp4",
+          "Play the exported file on your phone before uploading — not just in the editor preview."
+        ]
+      }
+    ],
+    "tips": [
+      "Cut the video to 15s exactly before adding captions.",
+      "Keep a copy of the clean voiceover — you will reuse it for the next Short.",
+      "Export once at 1080 × 1920. Do not upscale a 720p file to \"fix\" quality."
+    ],
+    "topic": "Speedrunning",
+    "builtFrom": {
+      "duration": 15,
+      "hook": "One detail about speedrunning breaks the usual explanation.",
+      "scenes": 4,
+      "signature": "853752733"
+    }
+  },
+  "thumbnail": {
+    "subject": "Speedrunning rendered as a dramatic hero object",
+    "background": "blurred real-world environment related to the topic, heavily defocused",
+    "composition": "centred subject with a circular highlight behind the head to separate it from the background",
+    "lighting": "RGB glow with high contrast, strong subject separation, one accent colour rim",
+    "palette": "neon lime, hot pink, midnight blue",
+    "camera": "wide 24mm angle for drama and depth",
+    "expression": "half-smile that says \"you are not ready\"",
+    "texts": [
+      "THIS CHANGES IT",
+      "THIS IS WEIRD",
+      "LOOK CLOSER"
+    ],
+    "prompt": "Vertical 9:16 YouTube Shorts thumbnail image: Speedrunning rendered as a dramatic hero object. Background: blurred real-world environment related to the topic, heavily defocused. Composition: centred subject with a circular highlight behind the head to separate it from the background. Lighting: RGB glow with high contrast, strong subject separation, one accent colour rim. Colour palette: neon lime, hot pink, midnight blue. Camera: wide 24mm angle for drama and depth. Expression: half-smile that says \"you are not ready\". Ultra-detailed, high contrast, punchy colour, crisp focus, no text, no watermark, no logos. Leave clear negative space at the top for a short headline.",
+    "negative": "Avoid: blurry faces, extra fingers, distorted hands, garbled text, watermarks, brand logos, celebrity likenesses, cluttered composition, low contrast.",
+    "headline": "THIS CHANGES IT",
+    "notes": [
+      "Shorts covers are small — one subject, one idea, three or four words maximum.",
+      "Do not put important details in the bottom 20% (platform UI) or the very top edge.",
+      "If you use a generated image, disclose synthetic media in the description where required.",
+      "Keep the thumbnail readable at 120 px wide — squint test before uploading."
+    ],
+    "title": "The truth about speedrunning is stranger than it looks",
+    "topic": "Speedrunning",
+    "builtFrom": {
+      "duration": 15,
+      "hook": "One detail about speedrunning breaks the usual explanation.",
+      "scenes": 4,
+      "signature": "853752733"
+    }
+  },
+  "seo": {
+    "titles": [
+      {
+        "text": "Speedrunning — the detail nobody mentions #shorts",
+        "length": 49,
+        "safe": true
+      },
+      {
+        "text": "The truth about speedrunning #shorts",
+        "length": 36,
+        "safe": true
+      },
+      {
+        "text": "Speedrunning explained in 15 seconds",
+        "length": 36,
+        "safe": true
+      },
+      {
+        "text": "The strangest thing about speedrunning",
+        "length": 38,
+        "safe": true
+      },
+      {
+        "text": "Speedrunning: what the textbook skips",
+        "length": 37,
+        "safe": true
+      },
+      {
+        "text": "You have been wrong about speedrunning",
+        "length": 38,
+        "safe": true
+      },
+      {
+        "text": "The fact about speedrunning that sounds fake",
+        "length": 44,
+        "safe": true
+      },
+      {
+        "text": "What textbooks get wrong about speedrunning",
+        "length": 43,
+        "safe": true
+      },
+      {
+        "text": "Speedrunning in 15s",
+        "length": 19,
+        "safe": true
+      }
+    ],
+    "description": {
+      "short": "One detail about speedrunning breaks the usual explanation.\n\nFull breakdown in the video. Follow for more like this.",
+      "standard": "One detail about speedrunning breaks the usual explanation.\n\nIn this Short: Tool-assisted runs allow frame-by-frame…\n\nSources and further reading go here — add them before you publish.\n\n#shorts #youtubeshorts #speedrunning #gamingshorts #facts",
+      "rich": "One detail about speedrunning breaks the usual explanation.\n\nWhat is covered:\n• Hook: One detail about speedrunning breaks the…\n• Context: Speedrunners cut full games down to minutes…\n• Payload: Tool-assisted runs allow frame-by-frame…\n• Call to action: Save this for later\n\nChapters are not used on Shorts — keep this description short and useful.\nSources: add your primary sources here.\n\n#shorts #youtubeshorts #speedrunning #gamingshorts #facts"
+    },
+    "keywords": [
+      "Speedrunning",
+      "speedrunning",
+      "runs",
+      "frame-by-frame",
+      "frame-perfect",
+      "tool-assisted",
+      "entertainment",
+      "speedrunners",
+      "explanation",
+      "separately",
+      "precision",
+      "glitches"
+    ],
+    "tags": [
+      "speedrunning",
+      "speedrunning facts",
+      "speedrunning explained",
+      "gaming & entertainment",
+      "shorts",
+      "youtube shorts",
+      "did you know",
+      "runs",
+      "frame-by-frame",
+      "frame-perfect",
+      "tool-assisted",
+      "speedrunners"
+    ],
+    "tagString": "speedrunning, speedrunning facts, speedrunning explained, gaming & entertainment, shorts, youtube shorts, did you know, runs, frame-by-frame, frame-perfect, tool-assisted, speedrunners",
+    "tagCharCount": 184,
+    "hashtags": [
+      "#shorts",
+      "#youtubeshorts",
+      "#speedrunning",
+      "#gamingshorts",
+      "#facts"
+    ],
+    "hashtagString": "#shorts #youtubeshorts #speedrunning #gamingshorts #facts",
+    "pinned": [
+      "What did you already know? Be honest 👇",
+      "Want a part 2 on speedrunning? Say the word.",
+      "Which part surprised you more: the context or the twist?"
+    ],
+    "searchPhrases": [
+      "speedrunning explained",
+      "speedrunning facts shorts",
+      "why is speedrunning like that",
+      "speedrunning explained in 60 seconds",
+      "interesting facts about speedrunning",
+      "speedrunning for beginners"
+    ],
+    "notes": [
+      "These are drafts. Rewrite titles in your own voice — duplicated metadata is a ranking risk.",
+      "YouTube shows about 60–70 characters of a Shorts title on mobile. Keep the important words first.",
+      "Tags have a 500-character total limit. This set uses 184 characters and avoids repeats.",
+      "Use 3–5 hashtags; #shorts is the only one you actually need.",
+      "Never promise something the video does not deliver — misleading metadata gets distribution limited."
+    ],
+    "topic": "Speedrunning",
+    "builtFrom": {
+      "duration": 15,
+      "hook": "One detail about speedrunning breaks the usual explanation.",
+      "scenes": 4,
+      "signature": "853752733"
+    }
+  },
+  "qc": {
+    "checks": {
+      "ratio": true,
+      "resolution": true,
+      "framerate": true
+    },
+    "notes": "Example project — checklist left mostly unticked on purpose."
+  }
+}

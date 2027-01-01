@@ -1,0 +1,1278 @@
+{
+  "app": "ShortsForge",
+  "version": 2,
+  "id": "example-mystery-60",
+  "name": "The Voynich Manuscript · 60s mystery",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "stage": "idea",
+  "meta": {
+    "niche": "mystery",
+    "topic": "The Voynich Manuscript",
+    "customTopic": "",
+    "audience": "everyone",
+    "format": "story",
+    "tone": "dramatic",
+    "style": "story",
+    "language": "en",
+    "editingApp": "aftereffects",
+    "duration": 60,
+    "variant": 1
+  },
+  "idea": {
+    "options": [
+      {
+        "id": "idea-0",
+        "index": 0,
+        "topic": "The Voynich Manuscript",
+        "topicFacts": [
+          "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+          "Its pages include plants that do not match any known species.",
+          "Professional codebreakers have failed to read it for over a century.",
+          "Some researchers argue it is a hoax; others believe it encodes a real language."
+        ],
+        "topicAngles": [
+          "a book that refuses to be read",
+          "plants that do not exist",
+          "the hoax theory is still alive"
+        ],
+        "topicVisuals": [
+          "an old manuscript page with strange botanical drawings",
+          "faded ink under UV light",
+          "a library vault with a single book on a stand"
+        ],
+        "keywords": "Voynich, undeciphered script, medieval, manuscript",
+        "niche": "mystery",
+        "nicheLabel": "Mystery & Storytelling",
+        "format": "story",
+        "formatLabel": "Story",
+        "audience": "everyone",
+        "title": "The Voynich Manuscript, explained in 60 seconds",
+        "angle": "a book that refuses to be read",
+        "angleLine": "The payoff: a book that refuses to be read.",
+        "fact": "Professional codebreakers have failed to read it for over a century.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Assume the viewer knows nothing; define the topic in one line.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-1",
+        "index": 1,
+        "topic": "The Voynich Manuscript",
+        "topicFacts": [
+          "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+          "Its pages include plants that do not match any known species.",
+          "Professional codebreakers have failed to read it for over a century.",
+          "Some researchers argue it is a hoax; others believe it encodes a real language."
+        ],
+        "topicAngles": [
+          "a book that refuses to be read",
+          "plants that do not exist",
+          "the hoax theory is still alive"
+        ],
+        "topicVisuals": [
+          "an old manuscript page with strange botanical drawings",
+          "faded ink under UV light",
+          "a library vault with a single book on a stand"
+        ],
+        "keywords": "Voynich, undeciphered script, medieval, manuscript",
+        "niche": "mystery",
+        "nicheLabel": "Mystery & Storytelling",
+        "format": "story",
+        "formatLabel": "Story",
+        "audience": "everyone",
+        "title": "What the textbooks skip about the Voynich Manuscript",
+        "angle": "plants that do not exist",
+        "angleLine": "The turn in the middle: plants that do not exist.",
+        "fact": "Professional codebreakers have failed to read it for over a century.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Assume the viewer knows nothing; define the topic in one line.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-2",
+        "index": 2,
+        "topic": "The Voynich Manuscript",
+        "topicFacts": [
+          "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+          "Its pages include plants that do not match any known species.",
+          "Professional codebreakers have failed to read it for over a century.",
+          "Some researchers argue it is a hoax; others believe it encodes a real language."
+        ],
+        "topicAngles": [
+          "a book that refuses to be read",
+          "plants that do not exist",
+          "the hoax theory is still alive"
+        ],
+        "topicVisuals": [
+          "an old manuscript page with strange botanical drawings",
+          "faded ink under UV light",
+          "a library vault with a single book on a stand"
+        ],
+        "keywords": "Voynich, undeciphered script, medieval, manuscript",
+        "niche": "mystery",
+        "nicheLabel": "Mystery & Storytelling",
+        "format": "story",
+        "formatLabel": "Story",
+        "audience": "everyone",
+        "title": "What actually happens with the Voynich Manuscript",
+        "angle": "the hoax theory is still alive",
+        "angleLine": "What the video is really about: the hoax theory is still alive.",
+        "fact": "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "why": "It fits the first three seconds: the claim lands before anyone can scroll. Assume the viewer knows nothing; define the topic in one line.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-3",
+        "index": 3,
+        "topic": "The Voynich Manuscript",
+        "topicFacts": [
+          "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+          "Its pages include plants that do not match any known species.",
+          "Professional codebreakers have failed to read it for over a century.",
+          "Some researchers argue it is a hoax; others believe it encodes a real language."
+        ],
+        "topicAngles": [
+          "a book that refuses to be read",
+          "plants that do not exist",
+          "the hoax theory is still alive"
+        ],
+        "topicVisuals": [
+          "an old manuscript page with strange botanical drawings",
+          "faded ink under UV light",
+          "a library vault with a single book on a stand"
+        ],
+        "keywords": "Voynich, undeciphered script, medieval, manuscript",
+        "niche": "mystery",
+        "nicheLabel": "Mystery & Storytelling",
+        "format": "story",
+        "formatLabel": "Story",
+        "audience": "everyone",
+        "title": "Everything you know about the Voynich Manuscript is half true",
+        "angle": "a book that refuses to be read",
+        "angleLine": "What the video is really about: a book that refuses to be read.",
+        "fact": "Its pages include plants that do not match any known species.",
+        "why": "It fits the first three seconds: the claim lands before anyone can scroll. Assume the viewer knows nothing; define the topic in one line.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-4",
+        "index": 4,
+        "topic": "The Voynich Manuscript",
+        "topicFacts": [
+          "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+          "Its pages include plants that do not match any known species.",
+          "Professional codebreakers have failed to read it for over a century.",
+          "Some researchers argue it is a hoax; others believe it encodes a real language."
+        ],
+        "topicAngles": [
+          "a book that refuses to be read",
+          "plants that do not exist",
+          "the hoax theory is still alive"
+        ],
+        "topicVisuals": [
+          "an old manuscript page with strange botanical drawings",
+          "faded ink under UV light",
+          "a library vault with a single book on a stand"
+        ],
+        "keywords": "Voynich, undeciphered script, medieval, manuscript",
+        "niche": "mystery",
+        "nicheLabel": "Mystery & Storytelling",
+        "format": "story",
+        "formatLabel": "Story",
+        "audience": "everyone",
+        "title": "What most people miss about the Voynich Manuscript",
+        "angle": "plants that do not exist",
+        "angleLine": "The claim worth repeating: plants that do not exist.",
+        "fact": "Some researchers argue it is a hoax; others believe it encodes a real language.",
+        "why": "It fits the first three seconds: the claim lands before anyone can scroll. Assume the viewer knows nothing; define the topic in one line.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-5",
+        "index": 5,
+        "topic": "The Voynich Manuscript",
+        "topicFacts": [
+          "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+          "Its pages include plants that do not match any known species.",
+          "Professional codebreakers have failed to read it for over a century.",
+          "Some researchers argue it is a hoax; others believe it encodes a real language."
+        ],
+        "topicAngles": [
+          "a book that refuses to be read",
+          "plants that do not exist",
+          "the hoax theory is still alive"
+        ],
+        "topicVisuals": [
+          "an old manuscript page with strange botanical drawings",
+          "faded ink under UV light",
+          "a library vault with a single book on a stand"
+        ],
+        "keywords": "Voynich, undeciphered script, medieval, manuscript",
+        "niche": "mystery",
+        "nicheLabel": "Mystery & Storytelling",
+        "format": "story",
+        "formatLabel": "Story",
+        "audience": "everyone",
+        "title": "Everything you know about the Voynich Manuscript is half true",
+        "angle": "the hoax theory is still alive",
+        "angleLine": "The payoff: the hoax theory is still alive.",
+        "fact": "Professional codebreakers have failed to read it for over a century.",
+        "why": "The topic is searchable, but the framing is not the obvious one. Assume the viewer knows nothing; define the topic in one line.",
+        "scaffold": false
+      }
+    ],
+    "selected": {
+      "id": "idea-0",
+      "index": 0,
+      "topic": "The Voynich Manuscript",
+      "topicFacts": [
+        "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "Its pages include plants that do not match any known species.",
+        "Professional codebreakers have failed to read it for over a century.",
+        "Some researchers argue it is a hoax; others believe it encodes a real language."
+      ],
+      "topicAngles": [
+        "a book that refuses to be read",
+        "plants that do not exist",
+        "the hoax theory is still alive"
+      ],
+      "topicVisuals": [
+        "an old manuscript page with strange botanical drawings",
+        "faded ink under UV light",
+        "a library vault with a single book on a stand"
+      ],
+      "keywords": "Voynich, undeciphered script, medieval, manuscript",
+      "niche": "mystery",
+      "nicheLabel": "Mystery & Storytelling",
+      "format": "story",
+      "formatLabel": "Story",
+      "audience": "everyone",
+      "title": "The Voynich Manuscript, explained in 60 seconds",
+      "angle": "a book that refuses to be read",
+      "angleLine": "The payoff: a book that refuses to be read.",
+      "fact": "Professional codebreakers have failed to read it for over a century.",
+      "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Assume the viewer knows nothing; define the topic in one line.",
+      "scaffold": false
+    }
+  },
+  "series": {
+    "topic": "The Voynich Manuscript",
+    "niche": "mystery",
+    "custom": false,
+    "entries": [
+      {
+        "n": 1,
+        "role": "Anchor",
+        "title": "The Voynich Manuscript: one claim worth the watch",
+        "format": "Explainer",
+        "duration": 30,
+        "brief": "Frame the promise: what the viewer will be able to say after one watch.",
+        "hook": "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "why": "Establishes the claim the rest of the series pays off.",
+        "scaffold": false
+      },
+      {
+        "n": 2,
+        "role": "Mechanism",
+        "title": "The part of the Voynich Manuscript that actually explains it",
+        "format": "Explainer",
+        "duration": 45,
+        "brief": "Walk through the mechanism in three moves: setup, turn, result.",
+        "hook": "Professional codebreakers have failed to read it for over a century.",
+        "why": "Turns curiosity into understanding — the strongest save-and-share driver.",
+        "scaffold": false
+      },
+      {
+        "n": 3,
+        "role": "Myth",
+        "title": "The popular myth about the Voynich Manuscript",
+        "format": "Myth vs fact",
+        "duration": 30,
+        "brief": "State the popular belief, then the correction, then the proof.",
+        "hook": "Its pages include plants that do not match any known species.",
+        "why": "Correcting a belief invites comments without baiting anyone.",
+        "scaffold": false
+      },
+      {
+        "n": 4,
+        "role": "Comparison",
+        "title": "The Voynich Manuscript, compared honestly",
+        "format": "Comparison",
+        "duration": 45,
+        "brief": "Put two cases side by side and let the difference carry the story.",
+        "hook": "Some researchers argue it is a hoax; others believe it encodes a real language.",
+        "why": "A verdict held back until the end keeps viewers to the last second.",
+        "scaffold": false
+      },
+      {
+        "n": 5,
+        "role": "Payoff",
+        "title": "The takeaway from the Voynich Manuscript",
+        "format": "Mini-story",
+        "duration": 15,
+        "brief": "Give the viewer one action or one sentence they can repeat to a friend.",
+        "hook": "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "why": "Closes the loop and gives a reason to follow for the next Short.",
+        "scaffold": false
+      }
+    ],
+    "note": "Series lines reuse curated facts from the selected topic — verify numbers, dates and names yourself."
+  },
+  "hook": {
+    "type": "all",
+    "options": [
+      {
+        "id": "hook-curiosity-0",
+        "type": "curiosity",
+        "typeLabel": "Curiosity",
+        "typeDesc": "Opens a loop the viewer has to close.",
+        "text": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+        "why": "Opens a loop. The viewer stays to close it.",
+        "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+        "firstFrame": "a number or date filling the frame",
+        "seconds": 4.8,
+        "words": 13,
+        "nicheLabel": "Mystery & Storytelling",
+        "topic": "The Voynich Manuscript"
+      },
+      {
+        "id": "hook-shock-1",
+        "type": "shock",
+        "typeLabel": "Shocking fact",
+        "typeDesc": "Lead with the single strangest true detail.",
+        "text": "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "why": "A concrete, checkable detail hits before scepticism loads.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 4.4,
+        "words": 12,
+        "nicheLabel": "Mystery & Storytelling",
+        "topic": "The Voynich Manuscript"
+      },
+      {
+        "id": "hook-question-2",
+        "type": "question",
+        "typeLabel": "Question",
+        "typeDesc": "Ask something the viewer cannot answer instantly.",
+        "text": "Which detail about the Voynich Manuscript do experts still argue about?",
+        "why": "A question the viewer cannot answer instantly forces a pause.",
+        "delivery": "Keep the first frame visually different from the second; movement stops the scroll.",
+        "firstFrame": "you mid-reaction, not mid-greeting",
+        "seconds": 4.1,
+        "words": 11,
+        "nicheLabel": "Mystery & Storytelling",
+        "topic": "The Voynich Manuscript"
+      },
+      {
+        "id": "hook-story-3",
+        "type": "story",
+        "typeLabel": "Storytelling",
+        "typeDesc": "Drop the viewer into a moment.",
+        "text": "The story of the Voynich Manuscript has one turn nobody sees coming.",
+        "why": "Drops the viewer mid-scene, so they need the next line.",
+        "delivery": "Put the key noun on screen as text before you say it.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 4.4,
+        "words": 12,
+        "nicheLabel": "Mystery & Storytelling",
+        "topic": "The Voynich Manuscript"
+      },
+      {
+        "id": "hook-challenge-4",
+        "type": "challenge",
+        "typeLabel": "Challenge",
+        "typeDesc": "Dare the viewer to keep up.",
+        "text": "Watch this and then tell me you knew it already.",
+        "why": "A dare creates a tiny ego stake — they stay to prove you wrong.",
+        "delivery": "Keep the first frame visually different from the second; movement stops the scroll.",
+        "firstFrame": "a number or date filling the frame",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Mystery & Storytelling",
+        "topic": "The Voynich Manuscript"
+      },
+      {
+        "id": "hook-reveal-5",
+        "type": "reveal",
+        "typeLabel": "Unexpected reveal",
+        "typeDesc": "Promise the thing they were never told.",
+        "text": "The real story of the Voynich Manuscript is not what the headline says. It is this.",
+        "why": "Promises information they were never given, without pure clickbait.",
+        "delivery": "Start on a hard cut — no intro, no logo, no \"hey guys\".",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 5.9,
+        "words": 16,
+        "nicheLabel": "Mystery & Storytelling",
+        "topic": "The Voynich Manuscript"
+      }
+    ],
+    "selected": {
+      "id": "hook-curiosity-0",
+      "type": "curiosity",
+      "typeLabel": "Curiosity",
+      "typeDesc": "Opens a loop the viewer has to close.",
+      "text": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "why": "Opens a loop. The viewer stays to close it.",
+      "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+      "firstFrame": "a number or date filling the frame",
+      "seconds": 4.8,
+      "words": 13,
+      "nicheLabel": "Mystery & Storytelling",
+      "topic": "The Voynich Manuscript"
+    }
+  },
+  "script": {
+    "title": "The Voynich Manuscript, explained in 60 seconds",
+    "topic": "The Voynich Manuscript",
+    "niche": "mystery",
+    "nicheLabel": "Mystery & Storytelling",
+    "duration": 60,
+    "durationActual": 60,
+    "tone": "dramatic",
+    "toneLabel": "Dramatic",
+    "toneTip": "Pause 0.4s before the reveal and drop the music out completely.",
+    "style": "story",
+    "styleLabel": "Story",
+    "language": "en",
+    "languageLabel": "English",
+    "dir": "ltr",
+    "audience": "everyone",
+    "audienceNote": "Assume the viewer knows nothing; define the topic in one line.",
+    "palette": "emerald, smoke grey, ember orange",
+    "lighting": "low-key fog with a single hard light",
+    "music": "dark techno pulse, sidechained bass",
+    "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "note": "Land the promise before the first cut. No greeting, no logo.",
+        "start": 0,
+        "dur": 3,
+        "end": 3,
+        "timecode": "0:00–0:03",
+        "narration": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+        "source": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+        "caption": "There is a detail inside the Voynich…",
+        "visual": "Faded ink under UV light. Backlit silhouette. Text on screen at frame one.",
+        "camera": "locked-off extreme close-up",
+        "sfx": "vinyl riser into silence",
+        "music": "dark techno pulse, sidechained bass — start awkwardly quiet, then hit on the first cut",
+        "transition": "light leak",
+        "words": 13,
+        "wordTarget": 7,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "note": "One sentence of setup, then move. Do not explain the whole topic.",
+        "start": 3,
+        "dur": 6,
+        "end": 9,
+        "timecode": "0:03–0:09",
+        "narration": "It started with a warning. The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "source": "The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "caption": "The Voynich Manuscript is a 15th-century…",
+        "visual": "A library vault with a single book on a stand. Wide establishing shot. Let the environment explain before the narration does.",
+        "camera": "slow push-in",
+        "sfx": "low pulse",
+        "music": "dark techno pulse, sidechained bass — bring in the pulse, keep it under the voice",
+        "transition": "smooth zoom transition",
+        "words": 17,
+        "wordTarget": 15,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 9,
+        "dur": 9,
+        "end": 18,
+        "timecode": "0:09–0:18",
+        "narration": "Picture this. Its pages include plants that do not match any known species.",
+        "source": "Its pages include plants that do not match any known species.",
+        "caption": "Its pages include plants that do not match…",
+        "visual": "Faded ink under UV light. Backlit silhouette. Cut on the keyword.",
+        "camera": "top-down orbit",
+        "sfx": "notification tick",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "words": 13,
+        "wordTarget": 22,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 18,
+        "dur": 9,
+        "end": 27,
+        "timecode": "0:18–0:27",
+        "narration": "Now hold that image. Professional codebreakers have failed to read it for over a century.",
+        "source": "Professional codebreakers have failed to read it for over a century.",
+        "caption": "Professional codebreakers have failed to read…",
+        "visual": "An old manuscript page with strange botanical drawings. Wide establishing shot. Add a graphic or arrow to point at the detail.",
+        "camera": "handheld drift",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "words": 15,
+        "wordTarget": 22,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 5,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 27,
+        "dur": 9,
+        "end": 36,
+        "timecode": "0:27–0:36",
+        "narration": "Here is the scene. Some researchers argue it is a hoax; others believe it encodes a real language.",
+        "source": "Some researchers argue it is a hoax; others believe it encodes a real language.",
+        "caption": "Some researchers argue it is a hoax; others…",
+        "visual": "A library vault with a single book on a stand. Overhead view. Cut on the keyword.",
+        "camera": "top-down orbit",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "words": 18,
+        "wordTarget": 22,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 6,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 36,
+        "dur": 8,
+        "end": 44,
+        "timecode": "0:36–0:44",
+        "narration": "That was only the beginning. The part that matters: A book that refuses to be read.",
+        "source": "A book that refuses to be read.",
+        "caption": "A book that refuses to be read.",
+        "visual": "Faded ink under UV light. Overhead view. Add a graphic or arrow to point at the detail.",
+        "camera": "handheld drift",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "whip pan",
+        "words": 16,
+        "wordTarget": 20,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 7,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "note": "Change the direction or raise the stakes. This is the re-hook.",
+        "start": 44,
+        "dur": 9,
+        "end": 53,
+        "timecode": "0:44–0:53",
+        "narration": "No one saw the turn coming. Plants that do not exist.",
+        "source": "Plants that do not exist.",
+        "caption": "Plants that do not exist.",
+        "visual": "An old manuscript page with strange botanical drawings. Split-screen comparison. Change the lighting or background here so the cut is felt.",
+        "camera": "low-angle tilt up",
+        "sfx": "record rewind",
+        "music": "dark techno pulse, sidechained bass — drop drums out for one beat before the reveal",
+        "transition": "speed ramp",
+        "words": 11,
+        "wordTarget": 22,
+        "wordStatus": "short"
+      },
+      {
+        "n": 8,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 53,
+        "dur": 4,
+        "end": 57,
+        "timecode": "0:53–0:57",
+        "narration": "That was only the beginning. The part that matters: The hoax theory is still alive.",
+        "source": "The hoax theory is still alive.",
+        "caption": "The hoax theory is still alive.",
+        "visual": "Faded ink under UV light. Slow-motion detail. Cut on the keyword.",
+        "camera": "top-down orbit",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "words": 15,
+        "wordTarget": 10,
+        "wordStatus": "long"
+      },
+      {
+        "n": 9,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "note": "Single, specific, low-effort ask. Keep it under 3 seconds.",
+        "start": 57,
+        "dur": 3,
+        "end": 60,
+        "timecode": "0:57–1:00",
+        "narration": "Follow before part two drops.",
+        "source": "Follow before part two drops.",
+        "caption": "Save this for later",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI.",
+        "camera": "slow pull-back",
+        "sfx": "sparkle chime",
+        "music": "dark techno pulse, sidechained bass — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "words": 5,
+        "wordTarget": 7,
+        "wordStatus": "ok"
+      }
+    ],
+    "totalWords": 123,
+    "wordBudget": 149,
+    "scaffold": false,
+    "custom": false,
+    "notes": [
+      "Template narration — rewrite the lines in your own voice before recording.",
+      "Pacing estimates assume ~2.7 words per second.",
+      "Verify every fact against a primary source before publishing."
+    ],
+    "signature": "973339489",
+    "builtFrom": {
+      "duration": 60,
+      "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "scenes": 9,
+      "signature": "973339489"
+    }
+  },
+  "storyboard": {
+    "aspect": "9:16",
+    "resolution": "1080 × 1920",
+    "fps": "30 fps (60 fps if you have the light)",
+    "palette": "emerald, smoke grey, ember orange",
+    "lighting": "low-key fog with a single hard light",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "dur": 3,
+        "timecode": "0:00–0:03",
+        "prompt": "Vertical 9:16 cinematic still — Faded ink under UV light. Backlit silhouette. Text on screen at frame one. Camera: locked-off extreme close-up. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "locked-off extreme close-up",
+        "vo": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+        "overlay": "There is a detail inside the Voynich…",
+        "sfx": "vinyl riser into silence",
+        "music": "dark techno pulse, sidechained bass — start awkwardly quiet, then hit on the first cut",
+        "transition": "light leak",
+        "visual": "Faded ink under UV light. Backlit silhouette. Text on screen at frame one."
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "dur": 6,
+        "timecode": "0:03–0:09",
+        "prompt": "Vertical 9:16 cinematic still — A library vault with a single book on a stand. Wide establishing shot. Let the environment explain before the narration does. Camera: slow push-in. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow push-in",
+        "vo": "It started with a warning. The Voynich Manuscript is a 15th-century book written in an unknown script.",
+        "overlay": "The Voynich Manuscript is a 15th-century…",
+        "sfx": "low pulse",
+        "music": "dark techno pulse, sidechained bass — bring in the pulse, keep it under the voice",
+        "transition": "smooth zoom transition",
+        "visual": "A library vault with a single book on a stand. Wide establishing shot. Let the environment explain before the narration does."
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 9,
+        "timecode": "0:09–0:18",
+        "prompt": "Vertical 9:16 cinematic still — Faded ink under UV light. Backlit silhouette. Cut on the keyword. Camera: top-down orbit. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "Picture this. Its pages include plants that do not match any known species.",
+        "overlay": "Its pages include plants that do not match…",
+        "sfx": "notification tick",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "visual": "Faded ink under UV light. Backlit silhouette. Cut on the keyword."
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 9,
+        "timecode": "0:18–0:27",
+        "prompt": "Vertical 9:16 cinematic still — An old manuscript page with strange botanical drawings. Wide establishing shot. Add a graphic or arrow to point at the detail. Camera: handheld drift. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "handheld drift",
+        "vo": "Now hold that image. Professional codebreakers have failed to read it for over a century.",
+        "overlay": "Professional codebreakers have failed to read…",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "visual": "An old manuscript page with strange botanical drawings. Wide establishing shot. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 5,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 9,
+        "timecode": "0:27–0:36",
+        "prompt": "Vertical 9:16 cinematic still — A library vault with a single book on a stand. Overhead view. Cut on the keyword. Camera: top-down orbit. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "Here is the scene. Some researchers argue it is a hoax; others believe it encodes a real language.",
+        "overlay": "Some researchers argue it is a hoax; others…",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "visual": "A library vault with a single book on a stand. Overhead view. Cut on the keyword."
+      },
+      {
+        "n": 6,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 8,
+        "timecode": "0:36–0:44",
+        "prompt": "Vertical 9:16 cinematic still — Faded ink under UV light. Overhead view. Add a graphic or arrow to point at the detail. Camera: handheld drift. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "handheld drift",
+        "vo": "That was only the beginning. The part that matters: A book that refuses to be read.",
+        "overlay": "A book that refuses to be read.",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "whip pan",
+        "visual": "Faded ink under UV light. Overhead view. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 7,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "dur": 9,
+        "timecode": "0:44–0:53",
+        "prompt": "Vertical 9:16 cinematic still — An old manuscript page with strange botanical drawings. Split-screen comparison. Change the lighting or background here so the cut is felt. Camera: low-angle tilt up. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "low-angle tilt up",
+        "vo": "No one saw the turn coming. Plants that do not exist.",
+        "overlay": "Plants that do not exist.",
+        "sfx": "record rewind",
+        "music": "dark techno pulse, sidechained bass — drop drums out for one beat before the reveal",
+        "transition": "speed ramp",
+        "visual": "An old manuscript page with strange botanical drawings. Split-screen comparison. Change the lighting or background here so the cut is felt."
+      },
+      {
+        "n": 8,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 4,
+        "timecode": "0:53–0:57",
+        "prompt": "Vertical 9:16 cinematic still — Faded ink under UV light. Slow-motion detail. Cut on the keyword. Camera: top-down orbit. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "That was only the beginning. The part that matters: The hoax theory is still alive.",
+        "overlay": "The hoax theory is still alive.",
+        "sfx": "crisp whoosh",
+        "music": "dark techno pulse, sidechained bass — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "visual": "Faded ink under UV light. Slow-motion detail. Cut on the keyword."
+      },
+      {
+        "n": 9,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "dur": 3,
+        "timecode": "0:57–1:00",
+        "prompt": "Vertical 9:16 cinematic still — Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI. Camera: slow pull-back. Lighting: low-key fog with a single hard light. Colour: emerald, smoke grey, ember orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow pull-back",
+        "vo": "Follow before part two drops.",
+        "overlay": "Save this for later",
+        "sfx": "sparkle chime",
+        "music": "dark techno pulse, sidechained bass — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI."
+      }
+    ],
+    "notes": [
+      "Image prompts are written for text-to-image tools (Midjourney, DALL·E, Stable Diffusion, Firefly, Ideogram).",
+      "Generate each scene separately in 9:16; do not ask one prompt for a whole video.",
+      "Generated images can contain artefacts — check hands, text and faces before using them.",
+      "If a tool refuses a prompt, remove brand names and celebrity likenesses."
+    ],
+    "topic": "The Voynich Manuscript",
+    "builtFrom": {
+      "duration": 60,
+      "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "scenes": 9,
+      "signature": "973339489"
+    }
+  },
+  "captions": {
+    "draft": [
+      "There is a detail inside the Voynich",
+      "Manuscript that changes the whole picture.",
+      "It started with a warning. The Voynich",
+      "Manuscript is a 15th-century book written",
+      "in an unknown script.",
+      "Picture this. Its pages include plants",
+      "that do not match any known species.",
+      "Now hold that image. Professional",
+      "codebreakers have failed to read it for",
+      "over a century.",
+      "Here is the scene. Some researchers argue",
+      "it is a hoax; others believe it encodes a",
+      "real language.",
+      "That was only the beginning. The part that",
+      "matters: A book that refuses to be read.",
+      "No one saw the turn coming. Plants that do",
+      "not exist.",
+      "That was only the beginning. The part that",
+      "matters: The hoax theory is still alive.",
+      "Follow before part two drops."
+    ],
+    "draftText": "There is a detail inside the Voynich\nManuscript that changes the whole picture.\nIt started with a warning. The Voynich\nManuscript is a 15th-century book written\nin an unknown script.\nPicture this. Its pages include plants\nthat do not match any known species.\nNow hold that image. Professional\ncodebreakers have failed to read it for\nover a century.\nHere is the scene. Some researchers argue\nit is a hoax; others believe it encodes a\nreal language.\nThat was only the beginning. The part that\nmatters: A book that refuses to be read.\nNo one saw the turn coming. Plants that do\nnot exist.\nThat was only the beginning. The part that\nmatters: The hoax theory is still alive.\nFollow before part two drops.",
+    "punchy": [
+      "WAIT FOR IT",
+      "The Voynich Manuscript",
+      "Its pages include plants",
+      "Professional codebreakers",
+      "Some researchers argue",
+      "A book that refuses to be read",
+      "Plants that do not exist",
+      "The hoax theory is still alive",
+      "PART 2?"
+    ],
+    "punchyText": "WAIT FOR IT\nThe Voynich Manuscript\nIts pages include plants\nProfessional codebreakers\nSome researchers argue\nA book that refuses to be read\nPlants that do not exist\nThe hoax theory is still alive\nPART 2?",
+    "emoji": [
+      "🌫️ WAIT FOR IT",
+      "🔍 The Voynich Manuscript",
+      "🕵️ Its pages include plants",
+      "❓ Professional codebreakers",
+      "🌫️ Some researchers argue",
+      "❓ A book that refuses to be read",
+      "❓ Plants that do not exist",
+      "🕵️ The hoax theory is still alive",
+      "🔍 PART 2?"
+    ],
+    "emojiText": "🌫️ WAIT FOR IT\n🔍 The Voynich Manuscript\n🕵️ Its pages include plants\n❓ Professional codebreakers\n🌫️ Some researchers argue\n❓ A book that refuses to be read\n❓ Plants that do not exist\n🕵️ The hoax theory is still alive\n🔍 PART 2?",
+    "keywords": [
+      "manuscript",
+      "voynich",
+      "beginning",
+      "picture",
+      "matters",
+      "plants",
+      "book",
+      "read"
+    ],
+    "highlighted": [
+      "**Picture** this. Its pages include plants that do not match any known species.",
+      "Now hold that image. Professional codebreakers have failed to read it for over a century.",
+      "Here is the scene. Some researchers argue it is a hoax; others believe it encodes a real language.",
+      "That was only the **beginning**. The part that matters: A book that refuses to be read.",
+      "No one saw the turn coming. Plants that do not exist.",
+      "That was only the **beginning**. The part that matters: The hoax theory is still alive."
+    ],
+    "highlightedText": "**Picture** this. Its pages include plants that do not match any known species.\n\nNow hold that image. Professional codebreakers have failed to read it for over a century.\n\nHere is the scene. Some researchers argue it is a hoax; others believe it encodes a real language.\n\nThat was only the **beginning**. The part that matters: A book that refuses to be read.\n\nNo one saw the turn coming. Plants that do not exist.\n\nThat was only the **beginning**. The part that matters: The hoax theory is still alive.",
+    "timing": [
+      {
+        "start": 0,
+        "end": 1.6,
+        "tc": "0:00–0:02",
+        "text": "There is a detail inside the Voynich",
+        "scene": 1
+      },
+      {
+        "start": 1.6,
+        "end": 3,
+        "tc": "0:02–0:03",
+        "text": "Manuscript that changes the whole picture.",
+        "scene": 1
+      },
+      {
+        "start": 3,
+        "end": 5.5,
+        "tc": "0:03–0:06",
+        "text": "It started with a warning. The Voynich",
+        "scene": 2
+      },
+      {
+        "start": 5.5,
+        "end": 7.6,
+        "tc": "0:06–0:08",
+        "text": "Manuscript is a 15th-century book written",
+        "scene": 2
+      },
+      {
+        "start": 7.6,
+        "end": 9,
+        "tc": "0:08–0:09",
+        "text": "in an unknown script.",
+        "scene": 2
+      },
+      {
+        "start": 9,
+        "end": 13.2,
+        "tc": "0:09–0:13",
+        "text": "Picture this. Its pages include plants",
+        "scene": 3
+      },
+      {
+        "start": 13.2,
+        "end": 18,
+        "tc": "0:13–0:18",
+        "text": "that do not match any known species.",
+        "scene": 3
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "tc": "0:18–0:21",
+        "text": "Now hold that image. Professional",
+        "scene": 4
+      },
+      {
+        "start": 21,
+        "end": 25.2,
+        "tc": "0:21–0:25",
+        "text": "codebreakers have failed to read it for",
+        "scene": 4
+      },
+      {
+        "start": 25.2,
+        "end": 27,
+        "tc": "0:25–0:27",
+        "text": "over a century.",
+        "scene": 4
+      },
+      {
+        "start": 27,
+        "end": 30.5,
+        "tc": "0:27–0:31",
+        "text": "Here is the scene. Some researchers argue",
+        "scene": 5
+      },
+      {
+        "start": 30.5,
+        "end": 35,
+        "tc": "0:31–0:35",
+        "text": "it is a hoax; others believe it encodes a",
+        "scene": 5
+      },
+      {
+        "start": 35,
+        "end": 36,
+        "tc": "0:35–0:36",
+        "text": "real language.",
+        "scene": 5
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "tc": "0:36–0:40",
+        "text": "That was only the beginning. The part that",
+        "scene": 6
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "tc": "0:40–0:44",
+        "text": "matters: A book that refuses to be read.",
+        "scene": 6
+      },
+      {
+        "start": 44,
+        "end": 51.4,
+        "tc": "0:44–0:51",
+        "text": "No one saw the turn coming. Plants that do",
+        "scene": 7
+      },
+      {
+        "start": 51.4,
+        "end": 53,
+        "tc": "0:51–0:53",
+        "text": "not exist.",
+        "scene": 7
+      },
+      {
+        "start": 53,
+        "end": 55.1,
+        "tc": "0:53–0:55",
+        "text": "That was only the beginning. The part that",
+        "scene": 8
+      },
+      {
+        "start": 55.1,
+        "end": 57,
+        "tc": "0:55–0:57",
+        "text": "matters: The hoax theory is still alive.",
+        "scene": 8
+      },
+      {
+        "start": 57,
+        "end": 60,
+        "tc": "0:57–1:00",
+        "text": "Follow before part two drops.",
+        "scene": 9
+      }
+    ],
+    "timingText": "0:00–0:02  There is a detail inside the Voynich\n0:02–0:03  Manuscript that changes the whole picture.\n0:03–0:06  It started with a warning. The Voynich\n0:06–0:08  Manuscript is a 15th-century book written\n0:08–0:09  in an unknown script.\n0:09–0:13  Picture this. Its pages include plants\n0:13–0:18  that do not match any known species.\n0:18–0:21  Now hold that image. Professional\n0:21–0:25  codebreakers have failed to read it for\n0:25–0:27  over a century.\n0:27–0:31  Here is the scene. Some researchers argue\n0:31–0:35  it is a hoax; others believe it encodes a\n0:35–0:36  real language.\n0:36–0:40  That was only the beginning. The part that\n0:40–0:44  matters: A book that refuses to be read.\n0:44–0:51  No one saw the turn coming. Plants that do\n0:51–0:53  not exist.\n0:53–0:55  That was only the beginning. The part that\n0:55–0:57  matters: The hoax theory is still alive.\n0:57–1:00  Follow before part two drops.",
+    "estimated": true,
+    "disclaimer": "Timing is estimated from scene durations and word counts — no audio was processed or analysed. Re-sync captions in your editor (CapCut auto-captions, Premiere Auto Transcribe, Resolve Subtitle track) before publishing.",
+    "styleNotes": [
+      "Keep caption lines under 42 characters so they read at a glance on a phone.",
+      "Highlight 1–2 keywords per line, never the whole sentence.",
+      "Place captions above the bottom 220 px — platform UI covers that area.",
+      "Use sentence case, not ALL CAPS, for long lines; ALL CAPS only for 2–3 word punches."
+    ],
+    "topic": "The Voynich Manuscript",
+    "builtFrom": {
+      "duration": 60,
+      "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "scenes": 9,
+      "signature": "973339489"
+    }
+  },
+  "editing": {
+    "app": "aftereffects",
+    "appLabel": "After Effects",
+    "platform": "Desktop",
+    "difficulty": "Advanced",
+    "sections": [
+      {
+        "title": "1 · Project setup",
+        "steps": [
+          "New Composition: 1080 × 1920, 30 fps, duration 60s. Import assets, then build a master pre-comp for the edit.",
+          "Lay the voiceover first on the audio track, then cut picture to it — never the other way round.",
+          "Drop your hook frame at 0:00. No intro card, no logo animation.",
+          "Total timeline length: 60s across 9 scenes."
+        ]
+      },
+      {
+        "title": "2 · Cuts & pacing",
+        "steps": [
+          "Pre-cut each beat in a separate layer, then stagger their in-points on the timeline.",
+          "Trim layers with Alt + [ and Alt + ] to hold the cut rhythm (2–3s).",
+          "Use Time Remapping (Ctrl+Alt+T) with the Pen tool for speed ramps at 0:44–0:53."
+        ]
+      },
+      {
+        "title": "3 · Zooms, shakes & motion",
+        "steps": [
+          "Animate Scale 100 → 108 with Easy Ease (F9) on each payload scene.",
+          "Add wiggle(6, 8) to Position on the twist layer, then mute it after 6 frames with keyframes.",
+          "Use Motion Tile + Transform for a seamless push-in without quality loss."
+        ]
+      },
+      {
+        "title": "4 · Transitions",
+        "steps": [
+          "Cut with opacity pops (2-frame fade) instead of transitions — cleaner and faster.",
+          "For a whip transition, animate Position with a 3-frame ease and add Directional Blur.",
+          "Use Adjustment Layers for the grade so you can mute it instantly."
+        ]
+      },
+      {
+        "title": "5 · Colour grade",
+        "steps": [
+          "Target palette: emerald, smoke grey, ember orange. Keep skin tones neutral and let the background carry the colour.",
+          "Lumetri Color on an adjustment layer: contrast +10, saturation 105, vignette −0.3, subtle sharpen.",
+          "Grade one scene, copy the grade to the rest, then trim per scene. Consistency beats intensity."
+        ]
+      },
+      {
+        "title": "6 · Sound design & music",
+        "steps": [
+          "Music bed: dark techno pulse, sidechained bass. Keep it at 15–22% under the voice.",
+          "SFX on every cut from scene 2 onward — notification tick, crisp whoosh.",
+          "Duck the music by 3–4 dB whenever the voice is speaking (auto-ducking in CapCut/Premiere; manual automation in Resolve).",
+          "Drop all music for 0.5s before the twist at 0:44–0:53 — silence is the cheapest attention spike.",
+          "Normalise the voice to about −14 LUFS integrated and check on phone speakers, not headphones."
+        ]
+      },
+      {
+        "title": "7 · Subtitles & text",
+        "steps": [
+          "Use Essential Graphics text layers, or import an SRT as a caption track. Parent text to your zoom layers.",
+          "Keep lines under 42 characters, two lines maximum, and highlight only 1–2 keywords.",
+          "Add a 2px shadow or a semi-opaque backdrop so captions survive a bright background.",
+          "Keep all text inside the middle 80% of the frame — the platform UI eats the edges."
+        ]
+      },
+      {
+        "title": "8 · Export settings",
+        "steps": [
+          "Add to Media Encoder → H.264 → 1080 × 1920, VBR 2-pass, 12–16 Mbps, AAC 320 kbps.",
+          "File name: the-voynich-manuscript-explained-in-60-seconds-1080x1920.mp4",
+          "Play the exported file on your phone before uploading — not just in the editor preview."
+        ]
+      }
+    ],
+    "tips": [
+      "Cut the video to 60s exactly before adding captions.",
+      "Keep a copy of the clean voiceover — you will reuse it for the next Short.",
+      "Export once at 1080 × 1920. Do not upscale a 720p file to \"fix\" quality."
+    ],
+    "topic": "The Voynich Manuscript",
+    "builtFrom": {
+      "duration": 60,
+      "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "scenes": 9,
+      "signature": "973339489"
+    }
+  },
+  "thumbnail": {
+    "subject": "the defining detail of the voynich manuscript in extreme close-up",
+    "background": "dark studio background with a subtle emerald glow",
+    "composition": "extreme close-up centre frame, high-contrast bokeh background, negative space at the top for text",
+    "lighting": "low-key fog with a single hard light, strong subject separation, one accent colour rim",
+    "palette": "emerald, smoke grey, ember orange",
+    "camera": "85mm portrait lens, shallow depth of field",
+    "expression": "genuine shock, hand near the face",
+    "texts": [
+      "LOOK CLOSER",
+      "THIS CHANGES IT",
+      "WAIT FOR IT"
+    ],
+    "prompt": "Vertical 9:16 YouTube Shorts thumbnail image: the defining detail of the voynich manuscript in extreme close-up. Background: dark studio background with a subtle emerald glow. Composition: extreme close-up centre frame, high-contrast bokeh background, negative space at the top for text. Lighting: low-key fog with a single hard light, strong subject separation, one accent colour rim. Colour palette: emerald, smoke grey, ember orange. Camera: 85mm portrait lens, shallow depth of field. Expression: genuine shock, hand near the face. Ultra-detailed, high contrast, punchy colour, crisp focus, no text, no watermark, no logos. Leave clear negative space at the top for a short headline.",
+    "negative": "Avoid: blurry faces, extra fingers, distorted hands, garbled text, watermarks, brand logos, celebrity likenesses, cluttered composition, low contrast.",
+    "headline": "LOOK CLOSER",
+    "notes": [
+      "Shorts covers are small — one subject, one idea, three or four words maximum.",
+      "Do not put important details in the bottom 20% (platform UI) or the very top edge.",
+      "If you use a generated image, disclose synthetic media in the description where required.",
+      "Keep the thumbnail readable at 120 px wide — squint test before uploading."
+    ],
+    "title": "The Voynich Manuscript, explained in 60 seconds",
+    "topic": "The Voynich Manuscript",
+    "builtFrom": {
+      "duration": 60,
+      "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "scenes": 9,
+      "signature": "973339489"
+    }
+  },
+  "seo": {
+    "titles": [
+      {
+        "text": "The Voynich Manuscript — the detail nobody mentions #shorts",
+        "length": 59,
+        "safe": true
+      },
+      {
+        "text": "The truth about the Voynich Manuscript #shorts",
+        "length": 46,
+        "safe": true
+      },
+      {
+        "text": "The Voynich Manuscript explained in 60 seconds",
+        "length": 46,
+        "safe": true
+      },
+      {
+        "text": "The strangest thing about the Voynich Manuscript",
+        "length": 48,
+        "safe": true
+      },
+      {
+        "text": "The Voynich Manuscript: what the textbook skips",
+        "length": 47,
+        "safe": true
+      },
+      {
+        "text": "You have been wrong about the Voynich Manuscript",
+        "length": 48,
+        "safe": true
+      },
+      {
+        "text": "The fact about the Voynich Manuscript that sounds fake",
+        "length": 54,
+        "safe": true
+      },
+      {
+        "text": "What textbooks get wrong about the Voynich Manuscript",
+        "length": 53,
+        "safe": true
+      },
+      {
+        "text": "The Voynich Manuscript in 60s",
+        "length": 29,
+        "safe": true
+      }
+    ],
+    "description": {
+      "short": "There is a detail inside the Voynich Manuscript that changes the whole picture.\n\nFull breakdown in the video. Follow for more like this.",
+      "standard": "There is a detail inside the Voynich Manuscript that changes the whole picture.\n\nIn this Short: Its pages include plants that do not match… · Professional codebreakers have failed to read… · Some researchers argue it is a hoax; others…\n\nSources and further reading go here — add them before you publish.\n\n#shorts #youtubeshorts #thevoynichmanuscript #mysteryshorts #facts",
+      "rich": "There is a detail inside the Voynich Manuscript that changes the whole picture.\n\nWhat is covered:\n• Hook: There is a detail inside the Voynich…\n• Context: The Voynich Manuscript is a 15th-century…\n• Payload: Its pages include plants that do not match…\n• Payload: Professional codebreakers have failed to read…\n• Payload: Some researchers argue it is a hoax; others…\n• Payload: A book that refuses to be read.\n• Twist: Plants that do not exist.\n\nChapters are not used on Shorts — keep this description short and useful.\nSources: add your primary sources here.\n\n#shorts #youtubeshorts #thevoynichmanuscript #mysteryshorts #facts"
+    },
+    "keywords": [
+      "The",
+      "Voynich",
+      "Manuscript",
+      "manuscript",
+      "voynich",
+      "beginning",
+      "picture",
+      "matters",
+      "plants",
+      "book",
+      "read",
+      "hoax"
+    ],
+    "tags": [
+      "the voynich manuscript",
+      "the voynich manuscript facts",
+      "mystery & storytelling",
+      "shorts",
+      "youtube shorts",
+      "did you know",
+      "beginning",
+      "picture",
+      "matters"
+    ],
+    "tagString": "the voynich manuscript, the voynich manuscript facts, mystery & storytelling, shorts, youtube shorts, did you know, beginning, picture, matters",
+    "tagCharCount": 143,
+    "hashtags": [
+      "#shorts",
+      "#youtubeshorts",
+      "#thevoynichmanuscript",
+      "#mysteryshorts",
+      "#facts"
+    ],
+    "hashtagString": "#shorts #youtubeshorts #thevoynichmanuscript #mysteryshorts #facts",
+    "pinned": [
+      "What did you already know? Be honest 👇",
+      "Want a part 2 on the voynich manuscript? Say the word.",
+      "Which part surprised you more: the context or the twist?"
+    ],
+    "searchPhrases": [
+      "the voynich manuscript explained",
+      "the voynich manuscript facts shorts",
+      "why is the voynich manuscript like that",
+      "the voynich manuscript explained in 60 seconds",
+      "interesting facts about the voynich manuscript",
+      "the voynich manuscript for beginners"
+    ],
+    "notes": [
+      "These are drafts. Rewrite titles in your own voice — duplicated metadata is a ranking risk.",
+      "YouTube shows about 60–70 characters of a Shorts title on mobile. Keep the important words first.",
+      "Tags have a 500-character total limit. This set uses 143 characters and avoids repeats.",
+      "Use 3–5 hashtags; #shorts is the only one you actually need.",
+      "Never promise something the video does not deliver — misleading metadata gets distribution limited."
+    ],
+    "topic": "The Voynich Manuscript",
+    "builtFrom": {
+      "duration": 60,
+      "hook": "There is a detail inside the Voynich Manuscript that changes the whole picture.",
+      "scenes": 9,
+      "signature": "973339489"
+    }
+  },
+  "qc": {
+    "checks": {
+      "ratio": true,
+      "resolution": true,
+      "framerate": true
+    },
+    "notes": "Example project — checklist left mostly unticked on purpose."
+  }
+}

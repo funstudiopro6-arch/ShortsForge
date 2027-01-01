@@ -4,12 +4,12 @@
 
 [![Tests](https://github.com/funstudiopro6-arch/ShortsForge/actions/workflows/test.yml/badge.svg)](https://github.com/funstudiopro6-arch/ShortsForge/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-7c5cff.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.3.0-ff4f78.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.0.0-ff4f78.svg)](CHANGELOG.md)
 [![Runtime dependencies](https://img.shields.io/badge/runtime%20dependencies-0-2fd4a7.svg)](#install-as-a-package)
 [![PWA](https://img.shields.io/badge/PWA-offline%20ready-9a4dff.svg)](sw.js)
 [![No API keys](https://img.shields.io/badge/API%20keys-not%20required-2fd4a7.svg)](#how-the-generation-works-and-what-it-cannot-do)
 
-**[▶ Open the studio](https://funstudiopro6-arch.github.io/ShortsForge/)** · **[Load the demo project](https://funstudiopro6-arch.github.io/ShortsForge/#idea)** (one click fills all ten stages)
+**[▶ Open the studio](https://funstudiopro6-arch.github.io/ShortsForge/)** · **[Load the demo project](https://funstudiopro6-arch.github.io/ShortsForge/#idea)** · **[Download v2.0.0](https://github.com/funstudiopro6-arch/ShortsForge/releases/latest)** (10 MB kit · 3 MB skill pack)
 
 **Forge Better Shorts.** A free, open-source YouTube Shorts creation studio that turns one idea into a complete, production-ready plan — idea, hook, script, storyboard, captions, editing plan, thumbnail prompt, SEO metadata, quality checklist and export.
 
@@ -33,6 +33,9 @@ No login. No subscription. No build step. No API keys. Everything runs in your b
 - [Build release packages](#build-release-packages)
 - [Documentation](#documentation)
 - [Prompt templates](#prompt-templates)
+- [What's in the download](#whats-in-the-download)
+- [Example projects](#example-projects)
+- [Media kit and handbook](#media-kit-and-handbook)
 - [Demo, install and deep links](#demo-install-and-deep-links)
 - [FAQ and roadmap](#faq-and-roadmap)
 - [Manual acceptance test](#manual-acceptance-test)
@@ -201,7 +204,8 @@ ShortsForge/
 │   ├── icon-192.png
 │   ├── icon-512.png      # maskable
 │   ├── icon-maskable.svg
-│   └── og-image.png      # 1200×630 social card
+│   ├── og-image.png      # 1200×630 social card
+│   └── kit/              # Media kit: covers, banner, square, logo, icon
 ├── docs/
 │   ├── USAGE.md          # Stage-by-stage walkthrough and troubleshooting
 │   ├── ARCHITECTURE.md   # Data flow, state model, staleness, rendering, tests
@@ -209,11 +213,14 @@ ShortsForge/
 │   ├── HONESTY.md        # What is template vs fact, verification checklist
 │   ├── FAQ.md            # Short answers for creators
 │   └── ROADMAP.md        # Shipped, next, later, not planned
+├── examples/              # Five complete projects (JSON) + import guide
 ├── prompts/
 │   ├── README.md         # How to pair reusable prompts with the workflow
 │   ├── script.md, storyboard.md, thumbnail.md, seo.md, qc.md, series.md
 ├── skills/
 │   ├── creator-suite.md  # 20 combined specialist skills (creative + production)
+│   ├── ShortsForge-Skill-Pack.pdf  # Printable skill pack
+│   ├── prompt-cards/     # Six 1350×1688 prompt cards
 │   └── README.md         # Skills index and install notes
 ├── .claude/skills/shortsforge/SKILL.md   # Claude Code skill entry point
 ├── .agents/skills/shortsforge/SKILL.md   # Codex / agent skill entry point
@@ -221,7 +228,9 @@ ShortsForge/
 ├── AGENTS.md             # Codex / agent repository instructions
 ├── tools/
 │   ├── serve.mjs         # Zero-dependency static server (`npx shortsforge`)
-│   └── package.mjs       # Builds dist/ app + skill zips (minimal ZIP writer)
+│   ├── package.mjs       # Builds dist/ app + skill zips (minimal ZIP writer)
+│   ├── build-assets.py   # Rebuilds the media kit, prompt cards and PDFs (dev-only)
+│   └── protect-main.sh   # Applies branch protection with an admin token
 ├── test/                 # Optional dev tests (static, sweep, DOM, persistence, packaging)
 ├── .github/
 │   ├── workflows/        # test.yml, deploy-pages.yml, release.yml
@@ -298,8 +307,8 @@ Run one at a time with `npm run test:static`, `test:sweep`, `test:dom`, `test:pe
 
 ```bash
 npm run package
-#   dist/shortsforge-1.0.0.zip         the full site (index.html … assets/, docs, license)
-#   dist/shortsforge-skill-1.0.0.zip   SKILL.md + LICENSE for AI agents
+#   dist/shortsforge-2.0.0.zip         full app + handbook + media kit + examples (~10 MB)
+#   dist/shortsforge-skill-2.0.0.zip   contract + 20-skill suite + PDF + prompt cards (~3 MB)
 ```
 
 Both archives extract into their own top-level folder. On a `v*` tag, `.github/workflows/release.yml` runs the tests, builds both zips and attaches them to a GitHub release with generated notes.
@@ -322,6 +331,41 @@ Both archives extract into their own top-level folder. On a `v*` tag, `.github/w
 ## Prompt templates
 
 [`prompts/`](prompts/README.md) holds six reusable, model-agnostic prompts matched to the workflow — script polish, storyboard and image prompts, thumbnail concept, honest metadata, pre-publish review and a five-Short series. Every template forbids invented facts and asks the model to flag what needs checking instead of pretending to verify it. They are optional enrichment; the app itself never calls a model.
+
+---
+
+## What's in the download
+
+Two archives ship with every [release](https://github.com/funstudiopro6-arch/ShortsForge/releases):
+
+**[`shortsforge-2.0.0.zip`](https://github.com/funstudiopro6-arch/ShortsForge/releases/latest) — ~10 MB**
+
+- the whole static app (still ~0.6 MB on the wire — the page loads nothing from this archive);
+- **The ShortsForge Handbook** — printable A5 PDF: usage, honesty rules, architecture, deployment, FAQ, roadmap;
+- **media kit** — three 2160×3840 9:16 cover masters, a 1920×1080 banner, a 1080×1080 social square, 2048 px logo and 1024 px icon;
+- **five example projects** — complete JSON plans across space, science, geography, gaming and mystery;
+- all docs, six prompt templates, the skill suite and an installable PWA.
+
+**[`shortsforge-skill-2.0.0.zip`](https://github.com/funstudiopro6-arch/ShortsForge/releases/latest) — ~3 MB**
+
+- `SKILL.md` engineering contract and `skills/creator-suite.md` (20 specialist workflows);
+- **The ShortsForge Skill Pack** PDF (printable A5);
+- six 1350×1688 **prompt cards** for script, storyboard, thumbnail, SEO, QC and series;
+- `.claude/skills/shortsforge/SKILL.md` and `.agents/skills/shortsforge/SKILL.md` entry points.
+
+Sizes are deliberate and reproducible: `python3 tools/build-assets.py` rebuilds every asset, and `npm run package` rebuilds the archives.
+
+---
+
+## Example projects
+
+[`examples/`](examples/README.md) contains five finished plans — 15 s punch, 30 s mythbust, 45 s list, 55 s cinematic and 60 s mystery. Import any of them through **Export → Import JSON** to study a complete project, or use them as starting points. They are template-generated exemplars, so facts and caption timings still need your check.
+
+---
+
+## Media kit and handbook
+
+[`docs/MEDIA-KIT.md`](docs/MEDIA-KIT.md) documents every asset and how to use the covers (safe zones, text size, export sizes). The printable [handbook PDF](docs/ShortsForge-Handbook.pdf) bundles the docs into one file for offline reading or a print-out; the [skill pack PDF](skills/ShortsForge-Skill-Pack.pdf) does the same for the 20-skill creator suite.
 
 ---
 

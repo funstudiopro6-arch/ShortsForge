@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.zip binary
+*.woff2 binary
+
+*.md text
+*.html text
+*.css text
+*.js text
+*.mjs text
+*.json text
+*.yml text
+
+# Keep generated packages and test output out of language statistics
+dist/** linguist-generated
+package-lock.json linguist-generated

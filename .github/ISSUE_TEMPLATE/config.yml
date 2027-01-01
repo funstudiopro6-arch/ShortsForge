@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to use ShortsForge
+    url: https://github.com/funstudiopro6-arch/ShortsForge#readme
+    about: Install steps, the ten-stage workflow, exports and honest limitations.
+  - name: Agent skill and extension guide
+    url: https://github.com/funstudiopro6-arch/ShortsForge/blob/main/SKILL.md
+    about: How agents should use and extend the app.
+  - name: Security policy
+    url: https://github.com/funstudiopro6-arch/ShortsForge/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, not as public issues.

@@ -1,0 +1,1241 @@
+{
+  "app": "ShortsForge",
+  "version": 2,
+  "id": "example-geography-45",
+  "name": "Strange borders · 45s",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "stage": "idea",
+  "meta": {
+    "niche": "geography",
+    "topic": "Strange borders",
+    "customTopic": "",
+    "audience": "enthusiasts",
+    "format": "listicle",
+    "tone": "documentary",
+    "style": "listicle",
+    "language": "hi",
+    "editingApp": "davinci",
+    "duration": 45,
+    "variant": 1
+  },
+  "idea": {
+    "options": [
+      {
+        "id": "idea-0",
+        "index": 0,
+        "topic": "Strange borders",
+        "topicFacts": [
+          "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+          "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+          "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+          "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+        ],
+        "topicAngles": [
+          "a house can have two front doors in two countries",
+          "the land nobody wants",
+          "two islands, one calendar day apart"
+        ],
+        "topicVisuals": [
+          "an aerial view of a town where painted border lines cross a street",
+          "a stone marker in empty desert sand",
+          "two rugged islands separated by icy water"
+        ],
+        "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+        "niche": "geography",
+        "nicheLabel": "Geography & Countries",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "enthusiasts",
+        "title": "Everyone gets strange borders wrong — here is why",
+        "angle": "a house can have two front doors in two countries",
+        "angleLine": "The claim worth repeating: a house can have two front doors in two countries.",
+        "fact": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "why": "The topic is searchable, but the framing is not the obvious one. They already know the basics — start at the surprising detail.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-1",
+        "index": 1,
+        "topic": "Strange borders",
+        "topicFacts": [
+          "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+          "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+          "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+          "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+        ],
+        "topicAngles": [
+          "a house can have two front doors in two countries",
+          "the land nobody wants",
+          "two islands, one calendar day apart"
+        ],
+        "topicVisuals": [
+          "an aerial view of a town where painted border lines cross a street",
+          "a stone marker in empty desert sand",
+          "two rugged islands separated by icy water"
+        ],
+        "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+        "niche": "geography",
+        "nicheLabel": "Geography & Countries",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "enthusiasts",
+        "title": "Strange borders, explained in 45 seconds",
+        "angle": "the land nobody wants",
+        "angleLine": "The claim worth repeating: the land nobody wants.",
+        "fact": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "why": "It has a clear promise and a payoff the viewer cannot guess from the thumbnail. They already know the basics — start at the surprising detail.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-2",
+        "index": 2,
+        "topic": "Strange borders",
+        "topicFacts": [
+          "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+          "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+          "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+          "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+        ],
+        "topicAngles": [
+          "a house can have two front doors in two countries",
+          "the land nobody wants",
+          "two islands, one calendar day apart"
+        ],
+        "topicVisuals": [
+          "an aerial view of a town where painted border lines cross a street",
+          "a stone marker in empty desert sand",
+          "two rugged islands separated by icy water"
+        ],
+        "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+        "niche": "geography",
+        "nicheLabel": "Geography & Countries",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "enthusiasts",
+        "title": "Strange borders, explained in 45 seconds",
+        "angle": "two islands, one calendar day apart",
+        "angleLine": "The turn in the middle: two islands, one calendar day apart.",
+        "fact": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "why": "It sets up a follow-up Shorts series without repeating this one. They already know the basics — start at the surprising detail.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-3",
+        "index": 3,
+        "topic": "Strange borders",
+        "topicFacts": [
+          "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+          "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+          "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+          "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+        ],
+        "topicAngles": [
+          "a house can have two front doors in two countries",
+          "the land nobody wants",
+          "two islands, one calendar day apart"
+        ],
+        "topicVisuals": [
+          "an aerial view of a town where painted border lines cross a street",
+          "a stone marker in empty desert sand",
+          "two rugged islands separated by icy water"
+        ],
+        "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+        "niche": "geography",
+        "nicheLabel": "Geography & Countries",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "enthusiasts",
+        "title": "What actually happens with strange borders",
+        "angle": "a house can have two front doors in two countries",
+        "angleLine": "The turn in the middle: a house can have two front doors in two countries.",
+        "fact": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "why": "The topic is searchable, but the framing is not the obvious one. They already know the basics — start at the surprising detail.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-4",
+        "index": 4,
+        "topic": "Strange borders",
+        "topicFacts": [
+          "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+          "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+          "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+          "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+        ],
+        "topicAngles": [
+          "a house can have two front doors in two countries",
+          "the land nobody wants",
+          "two islands, one calendar day apart"
+        ],
+        "topicVisuals": [
+          "an aerial view of a town where painted border lines cross a street",
+          "a stone marker in empty desert sand",
+          "two rugged islands separated by icy water"
+        ],
+        "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+        "niche": "geography",
+        "nicheLabel": "Geography & Countries",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "enthusiasts",
+        "title": "Strange borders, explained in 45 seconds",
+        "angle": "the land nobody wants",
+        "angleLine": "What the video is really about: the land nobody wants.",
+        "fact": "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+        "why": "It has a clear promise and a payoff the viewer cannot guess from the thumbnail. They already know the basics — start at the surprising detail.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-5",
+        "index": 5,
+        "topic": "Strange borders",
+        "topicFacts": [
+          "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+          "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+          "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+          "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+        ],
+        "topicAngles": [
+          "a house can have two front doors in two countries",
+          "the land nobody wants",
+          "two islands, one calendar day apart"
+        ],
+        "topicVisuals": [
+          "an aerial view of a town where painted border lines cross a street",
+          "a stone marker in empty desert sand",
+          "two rugged islands separated by icy water"
+        ],
+        "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+        "niche": "geography",
+        "nicheLabel": "Geography & Countries",
+        "format": "listicle",
+        "formatLabel": "Listicle",
+        "audience": "enthusiasts",
+        "title": "Everyone gets strange borders wrong — here is why",
+        "angle": "two islands, one calendar day apart",
+        "angleLine": "The idea the ending should land on: two islands, one calendar day apart.",
+        "fact": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. They already know the basics — start at the surprising detail.",
+        "scaffold": false
+      }
+    ],
+    "selected": {
+      "id": "idea-0",
+      "index": 0,
+      "topic": "Strange borders",
+      "topicFacts": [
+        "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+        "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+        "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+        "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian."
+      ],
+      "topicAngles": [
+        "a house can have two front doors in two countries",
+        "the land nobody wants",
+        "two islands, one calendar day apart"
+      ],
+      "topicVisuals": [
+        "an aerial view of a town where painted border lines cross a street",
+        "a stone marker in empty desert sand",
+        "two rugged islands separated by icy water"
+      ],
+      "keywords": "borders, enclave, Baarle, Bir Tawil, Diomede",
+      "niche": "geography",
+      "nicheLabel": "Geography & Countries",
+      "format": "listicle",
+      "formatLabel": "Listicle",
+      "audience": "enthusiasts",
+      "title": "Everyone gets strange borders wrong — here is why",
+      "angle": "a house can have two front doors in two countries",
+      "angleLine": "The claim worth repeating: a house can have two front doors in two countries.",
+      "fact": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+      "why": "The topic is searchable, but the framing is not the obvious one. They already know the basics — start at the surprising detail.",
+      "scaffold": false
+    }
+  },
+  "series": {
+    "topic": "Strange borders",
+    "niche": "geography",
+    "custom": false,
+    "entries": [
+      {
+        "n": 1,
+        "role": "Anchor",
+        "title": "Strange borders: one claim worth the watch",
+        "format": "Explainer",
+        "duration": 30,
+        "brief": "Frame the promise: what the viewer will be able to say after one watch.",
+        "hook": "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+        "why": "Establishes the claim the rest of the series pays off.",
+        "scaffold": false
+      },
+      {
+        "n": 2,
+        "role": "Mechanism",
+        "title": "The part of strange borders that actually explains it",
+        "format": "Explainer",
+        "duration": 45,
+        "brief": "Walk through the mechanism in three moves: setup, turn, result.",
+        "hook": "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+        "why": "Turns curiosity into understanding — the strongest save-and-share driver.",
+        "scaffold": false
+      },
+      {
+        "n": 3,
+        "role": "Myth",
+        "title": "The popular myth about strange borders",
+        "format": "Myth vs fact",
+        "duration": 30,
+        "brief": "State the popular belief, then the correction, then the proof.",
+        "hook": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "why": "Correcting a belief invites comments without baiting anyone.",
+        "scaffold": false
+      },
+      {
+        "n": 4,
+        "role": "Comparison",
+        "title": "Strange borders, compared honestly",
+        "format": "Comparison",
+        "duration": 45,
+        "brief": "Put two cases side by side and let the difference carry the story.",
+        "hook": "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+        "why": "A verdict held back until the end keeps viewers to the last second.",
+        "scaffold": false
+      },
+      {
+        "n": 5,
+        "role": "Payoff",
+        "title": "The takeaway from strange borders",
+        "format": "Mini-story",
+        "duration": 15,
+        "brief": "Give the viewer one action or one sentence they can repeat to a friend.",
+        "hook": "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+        "why": "Closes the loop and gives a reason to follow for the next Short.",
+        "scaffold": false
+      }
+    ],
+    "note": "Series lines reuse curated facts from the selected topic — verify numbers, dates and names yourself."
+  },
+  "hook": {
+    "type": "all",
+    "options": [
+      {
+        "id": "hook-curiosity-0",
+        "type": "curiosity",
+        "typeLabel": "Curiosity",
+        "typeDesc": "Opens a loop the viewer has to close.",
+        "text": "Everyone talks about strange borders. Almost nobody mentions this.",
+        "why": "Opens a loop. The viewer stays to close it.",
+        "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 3.3,
+        "words": 9,
+        "nicheLabel": "Geography & Countries",
+        "topic": "Strange borders"
+      },
+      {
+        "id": "hook-shock-1",
+        "type": "shock",
+        "typeLabel": "Shocking fact",
+        "typeDesc": "Lead with the single strangest true detail.",
+        "text": "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+        "why": "A concrete, checkable detail hits before scepticism loads.",
+        "delivery": "Start on a hard cut — no intro, no logo, no \"hey guys\".",
+        "firstFrame": "a tight close-up of the object with the caption over it",
+        "seconds": 4.8,
+        "words": 13,
+        "nicheLabel": "Geography & Countries",
+        "topic": "Strange borders"
+      },
+      {
+        "id": "hook-question-2",
+        "type": "question",
+        "typeLabel": "Question",
+        "typeDesc": "Ask something the viewer cannot answer instantly.",
+        "text": "Which detail about strange borders do experts still argue about?",
+        "why": "A question the viewer cannot answer instantly forces a pause.",
+        "delivery": "Keep the first frame visually different from the second; movement stops the scroll.",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Geography & Countries",
+        "topic": "Strange borders"
+      },
+      {
+        "id": "hook-story-3",
+        "type": "story",
+        "typeLabel": "Storytelling",
+        "typeDesc": "Drop the viewer into a moment.",
+        "text": "For years the standard answer on strange borders sounded fine. Then someone checked.",
+        "why": "Drops the viewer mid-scene, so they need the next line.",
+        "delivery": "Keep the first frame visually different from the second; movement stops the scroll.",
+        "firstFrame": "a tight close-up of the object with the caption over it",
+        "seconds": 4.8,
+        "words": 13,
+        "nicheLabel": "Geography & Countries",
+        "topic": "Strange borders"
+      },
+      {
+        "id": "hook-challenge-4",
+        "type": "challenge",
+        "typeLabel": "Challenge",
+        "typeDesc": "Dare the viewer to keep up.",
+        "text": "You have seen strange borders a hundred times. Bet you cannot answer this.",
+        "why": "A dare creates a tiny ego stake — they stay to prove you wrong.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 4.8,
+        "words": 13,
+        "nicheLabel": "Geography & Countries",
+        "topic": "Strange borders"
+      },
+      {
+        "id": "hook-reveal-5",
+        "type": "reveal",
+        "typeLabel": "Unexpected reveal",
+        "typeDesc": "Promise the thing they were never told.",
+        "text": "The real story of strange borders is not what the headline says. It is this.",
+        "why": "Promises information they were never given, without pure clickbait.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "a tight close-up of the object with the caption over it",
+        "seconds": 5.6,
+        "words": 15,
+        "nicheLabel": "Geography & Countries",
+        "topic": "Strange borders"
+      }
+    ],
+    "selected": {
+      "id": "hook-curiosity-0",
+      "type": "curiosity",
+      "typeLabel": "Curiosity",
+      "typeDesc": "Opens a loop the viewer has to close.",
+      "text": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "why": "Opens a loop. The viewer stays to close it.",
+      "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+      "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+      "seconds": 3.3,
+      "words": 9,
+      "nicheLabel": "Geography & Countries",
+      "topic": "Strange borders"
+    }
+  },
+  "script": {
+    "title": "Everyone gets strange borders wrong — here is why",
+    "topic": "Strange borders",
+    "niche": "geography",
+    "nicheLabel": "Geography & Countries",
+    "duration": 45,
+    "durationActual": 45,
+    "tone": "documentary",
+    "toneLabel": "Documentary",
+    "toneTip": "Name the source on screen for one beat — it buys trust in seconds.",
+    "style": "listicle",
+    "styleLabel": "Listicle",
+    "language": "hi",
+    "languageLabel": "Hindi (Hinglish)",
+    "dir": "ltr",
+    "audience": "enthusiasts",
+    "audienceNote": "They already know the basics — start at the surprising detail.",
+    "palette": "satellite teal, sand gold, sunset orange",
+    "lighting": "warm directional sunlight, long shadows",
+    "music": "low pulsing synth, no drums for the first 3s",
+    "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "note": "Land the promise before the first cut. No greeting, no logo.",
+        "start": 0,
+        "dur": 3,
+        "end": 3,
+        "timecode": "0:00–0:03",
+        "narration": "Everyone talks about strange borders. Almost nobody mentions this.",
+        "source": "Everyone talks about strange borders. Almost nobody mentions this.",
+        "caption": "Everyone talks about strange borders…",
+        "visual": "A stone marker in empty desert sand. Overhead view. Text on screen at frame one.",
+        "camera": "locked-off extreme close-up",
+        "sfx": "glitch hit + bass drop",
+        "music": "low pulsing synth, no drums for the first 3s — start awkwardly quiet, then hit on the first cut",
+        "transition": "speed ramp",
+        "words": 9,
+        "wordTarget": 8,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "note": "One sentence of setup, then move. Do not explain the whole topic.",
+        "start": 3,
+        "dur": 5,
+        "end": 8,
+        "timecode": "0:03–0:08",
+        "narration": "Yeh part log skip kar dete hain. The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+        "source": "The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+        "caption": "The town of Baarle is split into dozens of…",
+        "visual": "Two rugged islands separated by icy water. Backlit silhouette. Let the environment explain before the narration does.",
+        "camera": "slow push-in",
+        "sfx": "soft whoosh",
+        "music": "low pulsing synth, no drums for the first 3s — bring in the pulse, keep it under the voice",
+        "transition": "hard cut",
+        "words": 25,
+        "wordTarget": 13,
+        "wordStatus": "long"
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 8,
+        "dur": 7,
+        "end": 15,
+        "timecode": "0:08–0:15",
+        "narration": "Number 1. Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+        "source": "Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+        "caption": "Bir Tawil is a patch of desert that neither…",
+        "visual": "An aerial view of a town where painted border lines cross a street. Split-screen comparison. Cut on the keyword.",
+        "camera": "slow lateral slide",
+        "sfx": "notification tick",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "whip pan",
+        "words": 15,
+        "wordTarget": 18,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 15,
+        "dur": 7,
+        "end": 22,
+        "timecode": "0:15–0:22",
+        "narration": "Number 2. The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+        "source": "The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+        "caption": "The Diomede Islands sit about two miles apart…",
+        "visual": "Two rugged islands separated by icy water. Backlit silhouette. Add a graphic or arrow to point at the detail.",
+        "camera": "macro creep",
+        "sfx": "bass pluck",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "speed ramp",
+        "words": 26,
+        "wordTarget": 18,
+        "wordStatus": "long"
+      },
+      {
+        "n": 5,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 22,
+        "dur": 7,
+        "end": 29,
+        "timecode": "0:22–0:29",
+        "narration": "Number 3. Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "source": "Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "caption": "Alaska is both the westernmost and…",
+        "visual": "Two rugged islands separated by icy water. Backlit silhouette. Cut on the keyword.",
+        "camera": "slow lateral slide",
+        "sfx": "crisp whoosh",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "words": 19,
+        "wordTarget": 18,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 6,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "note": "Change the direction or raise the stakes. This is the re-hook.",
+        "start": 29,
+        "dur": 7,
+        "end": 36,
+        "timecode": "0:29–0:36",
+        "narration": "Ab asli baat. A house can have two front doors in two countries.",
+        "source": "A house can have two front doors in two countries.",
+        "caption": "A house can have two front doors in two…",
+        "visual": "Two rugged islands separated by icy water. Overhead view. Change the lighting or background here so the cut is felt.",
+        "camera": "low-angle tilt up",
+        "sfx": "record rewind",
+        "music": "low pulsing synth, no drums for the first 3s — drop drums out for one beat before the reveal",
+        "transition": "speed ramp",
+        "words": 13,
+        "wordTarget": 18,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 7,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 36,
+        "dur": 7,
+        "end": 43,
+        "timecode": "0:36–0:43",
+        "narration": "Yeh detail sabse zyada chalti hai. The part that matters: The land nobody wants.",
+        "source": "The land nobody wants.",
+        "caption": "The land nobody wants.",
+        "visual": "A stone marker in empty desert sand. Grainy archival still. Add a graphic or arrow to point at the detail.",
+        "camera": "top-down orbit",
+        "sfx": "bass pluck",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "words": 14,
+        "wordTarget": 18,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 8,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "note": "Single, specific, low-effort ask. Keep it under 3 seconds.",
+        "start": 43,
+        "dur": 2,
+        "end": 45,
+        "timecode": "0:43–0:45",
+        "narration": "Aisi videos ke liye follow karo.",
+        "source": "Aisi videos ke liye follow karo.",
+        "caption": "Save karo",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI.",
+        "camera": "static to-camera",
+        "sfx": "soft pop",
+        "music": "low pulsing synth, no drums for the first 3s — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "words": 6,
+        "wordTarget": 5,
+        "wordStatus": "ok"
+      }
+    ],
+    "totalWords": 127,
+    "wordBudget": 118,
+    "scaffold": false,
+    "custom": false,
+    "notes": [
+      "Template narration — rewrite the lines in your own voice before recording.",
+      "Narration frames and CTAs are localised; curated fact lines stay in English. Re-record or translate them before publishing.",
+      "Verify every fact against a primary source before publishing."
+    ],
+    "signature": "4121365476",
+    "builtFrom": {
+      "duration": 45,
+      "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "scenes": 8,
+      "signature": "4121365476"
+    }
+  },
+  "storyboard": {
+    "aspect": "9:16",
+    "resolution": "1080 × 1920",
+    "fps": "30 fps (60 fps if you have the light)",
+    "palette": "satellite teal, sand gold, sunset orange",
+    "lighting": "warm directional sunlight, long shadows",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "dur": 3,
+        "timecode": "0:00–0:03",
+        "prompt": "Vertical 9:16 cinematic still — A stone marker in empty desert sand. Overhead view. Text on screen at frame one. Camera: locked-off extreme close-up. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "locked-off extreme close-up",
+        "vo": "Everyone talks about strange borders. Almost nobody mentions this.",
+        "overlay": "Everyone talks about strange borders…",
+        "sfx": "glitch hit + bass drop",
+        "music": "low pulsing synth, no drums for the first 3s — start awkwardly quiet, then hit on the first cut",
+        "transition": "speed ramp",
+        "visual": "A stone marker in empty desert sand. Overhead view. Text on screen at frame one."
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "dur": 5,
+        "timecode": "0:03–0:08",
+        "prompt": "Vertical 9:16 cinematic still — Two rugged islands separated by icy water. Backlit silhouette. Let the environment explain before the narration does. Camera: slow push-in. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow push-in",
+        "vo": "Yeh part log skip kar dete hain. The town of Baarle is split into dozens of Belgian and Dutch enclaves, some nested inside each other.",
+        "overlay": "The town of Baarle is split into dozens of…",
+        "sfx": "soft whoosh",
+        "music": "low pulsing synth, no drums for the first 3s — bring in the pulse, keep it under the voice",
+        "transition": "hard cut",
+        "visual": "Two rugged islands separated by icy water. Backlit silhouette. Let the environment explain before the narration does."
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 7,
+        "timecode": "0:08–0:15",
+        "prompt": "Vertical 9:16 cinematic still — An aerial view of a town where painted border lines cross a street. Split-screen comparison. Cut on the keyword. Camera: slow lateral slide. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow lateral slide",
+        "vo": "Number 1. Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+        "overlay": "Bir Tawil is a patch of desert that neither…",
+        "sfx": "notification tick",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "whip pan",
+        "visual": "An aerial view of a town where painted border lines cross a street. Split-screen comparison. Cut on the keyword."
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 7,
+        "timecode": "0:15–0:22",
+        "prompt": "Vertical 9:16 cinematic still — Two rugged islands separated by icy water. Backlit silhouette. Add a graphic or arrow to point at the detail. Camera: macro creep. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "macro creep",
+        "vo": "Number 2. The Diomede Islands sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+        "overlay": "The Diomede Islands sit about two miles apart…",
+        "sfx": "bass pluck",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "speed ramp",
+        "visual": "Two rugged islands separated by icy water. Backlit silhouette. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 5,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 7,
+        "timecode": "0:22–0:29",
+        "prompt": "Vertical 9:16 cinematic still — Two rugged islands separated by icy water. Backlit silhouette. Cut on the keyword. Camera: slow lateral slide. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow lateral slide",
+        "vo": "Number 3. Alaska is both the westernmost and easternmost US state, because the Aleutian Islands cross the 180th meridian.",
+        "overlay": "Alaska is both the westernmost and…",
+        "sfx": "crisp whoosh",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "visual": "Two rugged islands separated by icy water. Backlit silhouette. Cut on the keyword."
+      },
+      {
+        "n": 6,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "dur": 7,
+        "timecode": "0:29–0:36",
+        "prompt": "Vertical 9:16 cinematic still — Two rugged islands separated by icy water. Overhead view. Change the lighting or background here so the cut is felt. Camera: low-angle tilt up. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "low-angle tilt up",
+        "vo": "Ab asli baat. A house can have two front doors in two countries.",
+        "overlay": "A house can have two front doors in two…",
+        "sfx": "record rewind",
+        "music": "low pulsing synth, no drums for the first 3s — drop drums out for one beat before the reveal",
+        "transition": "speed ramp",
+        "visual": "Two rugged islands separated by icy water. Overhead view. Change the lighting or background here so the cut is felt."
+      },
+      {
+        "n": 7,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 7,
+        "timecode": "0:36–0:43",
+        "prompt": "Vertical 9:16 cinematic still — A stone marker in empty desert sand. Grainy archival still. Add a graphic or arrow to point at the detail. Camera: top-down orbit. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "Yeh detail sabse zyada chalti hai. The part that matters: The land nobody wants.",
+        "overlay": "The land nobody wants.",
+        "sfx": "bass pluck",
+        "music": "low pulsing synth, no drums for the first 3s — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "visual": "A stone marker in empty desert sand. Grainy archival still. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 8,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "dur": 2,
+        "timecode": "0:43–0:45",
+        "prompt": "Vertical 9:16 cinematic still — Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI. Camera: static to-camera. Lighting: warm directional sunlight, long shadows. Colour: satellite teal, sand gold, sunset orange grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "static to-camera",
+        "vo": "Aisi videos ke liye follow karo.",
+        "overlay": "Save karo",
+        "sfx": "soft pop",
+        "music": "low pulsing synth, no drums for the first 3s — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI."
+      }
+    ],
+    "notes": [
+      "Image prompts are written for text-to-image tools (Midjourney, DALL·E, Stable Diffusion, Firefly, Ideogram).",
+      "Generate each scene separately in 9:16; do not ask one prompt for a whole video.",
+      "Generated images can contain artefacts — check hands, text and faces before using them.",
+      "If a tool refuses a prompt, remove brand names and celebrity likenesses."
+    ],
+    "topic": "Strange borders",
+    "builtFrom": {
+      "duration": 45,
+      "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "scenes": 8,
+      "signature": "4121365476"
+    }
+  },
+  "captions": {
+    "draft": [
+      "Everyone talks about strange borders.",
+      "Almost nobody mentions this.",
+      "Yeh part log skip kar dete hain. The town",
+      "of Baarle is split into dozens of Belgian",
+      "and Dutch enclaves, some nested inside",
+      "each other.",
+      "Number 1. Bir Tawil is a patch of desert",
+      "that neither Egypt nor Sudan claims.",
+      "Number 2. The Diomede Islands sit about",
+      "two miles apart but on opposite sides of",
+      "the date line — roughly 21 hours apart in",
+      "local time.",
+      "Number 3. Alaska is both the westernmost",
+      "and easternmost US state, because the",
+      "Aleutian Islands cross the 180th meridian.",
+      "Ab asli baat. A house can have two front",
+      "doors in two countries.",
+      "Yeh detail sabse zyada chalti hai. The",
+      "part that matters: The land nobody wants.",
+      "Aisi videos ke liye follow karo."
+    ],
+    "draftText": "Everyone talks about strange borders.\nAlmost nobody mentions this.\nYeh part log skip kar dete hain. The town\nof Baarle is split into dozens of Belgian\nand Dutch enclaves, some nested inside\neach other.\nNumber 1. Bir Tawil is a patch of desert\nthat neither Egypt nor Sudan claims.\nNumber 2. The Diomede Islands sit about\ntwo miles apart but on opposite sides of\nthe date line — roughly 21 hours apart in\nlocal time.\nNumber 3. Alaska is both the westernmost\nand easternmost US state, because the\nAleutian Islands cross the 180th meridian.\nAb asli baat. A house can have two front\ndoors in two countries.\nYeh detail sabse zyada chalti hai. The\npart that matters: The land nobody wants.\nAisi videos ke liye follow karo.",
+    "punchy": [
+      "STAY WITH ME",
+      "Some nested inside each other",
+      "Bir Tawil is a patch",
+      "The Diomede Islands sit",
+      "Alaska is both",
+      "A house can have two front",
+      "The land nobody wants",
+      "PART 2?"
+    ],
+    "punchyText": "STAY WITH ME\nSome nested inside each other\nBir Tawil is a patch\nThe Diomede Islands sit\nAlaska is both\nA house can have two front\nThe land nobody wants\nPART 2?",
+    "emoji": [
+      "📍 STAY WITH ME",
+      "👀 Some nested inside each other",
+      "🌍 Bir Tawil is a patch",
+      "🗺️ The Diomede Islands sit",
+      "🌍 Alaska is both",
+      "📍 A house can have two front",
+      "🌍 The land nobody wants",
+      "🌍 PART 2?"
+    ],
+    "emojiText": "📍 STAY WITH ME\n👀 Some nested inside each other\n🌍 Bir Tawil is a patch\n🗺️ The Diomede Islands sit\n🌍 Alaska is both\n📍 A house can have two front\n🌍 The land nobody wants\n🌍 PART 2?",
+    "keywords": [
+      "number",
+      "strange",
+      "borders",
+      "islands",
+      "nobody",
+      "apart",
+      "westernmost",
+      "easternmost"
+    ],
+    "highlighted": [
+      "**Number** 1. Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.",
+      "**Number** 2. The Diomede **Islands** sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.",
+      "**Number** 3. Alaska is both the westernmost and easternmost US state, because the Aleutian **Islands** cross the 180th meridian.",
+      "Ab asli baat. A house can have two front doors in two countries.",
+      "Yeh detail sabse zyada chalti hai. The part that matters: The land nobody wants."
+    ],
+    "highlightedText": "**Number** 1. Bir Tawil is a patch of desert that neither Egypt nor Sudan claims.\n\n**Number** 2. The Diomede **Islands** sit about two miles apart but on opposite sides of the date line — roughly 21 hours apart in local time.\n\n**Number** 3. Alaska is both the westernmost and easternmost US state, because the Aleutian **Islands** cross the 180th meridian.\n\nAb asli baat. A house can have two front doors in two countries.\n\nYeh detail sabse zyada chalti hai. The part that matters: The land nobody wants.",
+    "timing": [
+      {
+        "start": 0,
+        "end": 1.7,
+        "tc": "0:00–0:02",
+        "text": "Everyone talks about strange borders.",
+        "scene": 1
+      },
+      {
+        "start": 1.7,
+        "end": 3,
+        "tc": "0:02–0:03",
+        "text": "Almost nobody mentions this.",
+        "scene": 1
+      },
+      {
+        "start": 3,
+        "end": 4.8,
+        "tc": "0:03–0:05",
+        "text": "Yeh part log skip kar dete hain. The town",
+        "scene": 2
+      },
+      {
+        "start": 4.8,
+        "end": 6.4,
+        "tc": "0:05–0:06",
+        "text": "of Baarle is split into dozens of Belgian",
+        "scene": 2
+      },
+      {
+        "start": 6.4,
+        "end": 7.6,
+        "tc": "0:06–0:08",
+        "text": "and Dutch enclaves, some nested inside",
+        "scene": 2
+      },
+      {
+        "start": 7.6,
+        "end": 8,
+        "tc": "0:08–0:08",
+        "text": "each other.",
+        "scene": 2
+      },
+      {
+        "start": 8,
+        "end": 12.2,
+        "tc": "0:08–0:12",
+        "text": "Number 1. Bir Tawil is a patch of desert",
+        "scene": 3
+      },
+      {
+        "start": 12.2,
+        "end": 15,
+        "tc": "0:12–0:15",
+        "text": "that neither Egypt nor Sudan claims.",
+        "scene": 3
+      },
+      {
+        "start": 15,
+        "end": 16.9,
+        "tc": "0:15–0:17",
+        "text": "Number 2. The Diomede Islands sit about",
+        "scene": 4
+      },
+      {
+        "start": 16.9,
+        "end": 19.1,
+        "tc": "0:17–0:19",
+        "text": "two miles apart but on opposite sides of",
+        "scene": 4
+      },
+      {
+        "start": 19.1,
+        "end": 21.5,
+        "tc": "0:19–0:22",
+        "text": "the date line — roughly 21 hours apart in",
+        "scene": 4
+      },
+      {
+        "start": 21.5,
+        "end": 22,
+        "tc": "0:22–0:22",
+        "text": "local time.",
+        "scene": 4
+      },
+      {
+        "start": 22,
+        "end": 24.6,
+        "tc": "0:22–0:25",
+        "text": "Number 3. Alaska is both the westernmost",
+        "scene": 5
+      },
+      {
+        "start": 24.6,
+        "end": 26.8,
+        "tc": "0:25–0:27",
+        "text": "and easternmost US state, because the",
+        "scene": 5
+      },
+      {
+        "start": 26.8,
+        "end": 29,
+        "tc": "0:27–0:29",
+        "text": "Aleutian Islands cross the 180th meridian.",
+        "scene": 5
+      },
+      {
+        "start": 29,
+        "end": 33.8,
+        "tc": "0:29–0:34",
+        "text": "Ab asli baat. A house can have two front",
+        "scene": 6
+      },
+      {
+        "start": 33.8,
+        "end": 36,
+        "tc": "0:34–0:36",
+        "text": "doors in two countries.",
+        "scene": 6
+      },
+      {
+        "start": 36,
+        "end": 39.5,
+        "tc": "0:36–0:40",
+        "text": "Yeh detail sabse zyada chalti hai. The",
+        "scene": 7
+      },
+      {
+        "start": 39.5,
+        "end": 43,
+        "tc": "0:40–0:43",
+        "text": "part that matters: The land nobody wants.",
+        "scene": 7
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "tc": "0:43–0:45",
+        "text": "Aisi videos ke liye follow karo.",
+        "scene": 8
+      }
+    ],
+    "timingText": "0:00–0:02  Everyone talks about strange borders.\n0:02–0:03  Almost nobody mentions this.\n0:03–0:05  Yeh part log skip kar dete hain. The town\n0:05–0:06  of Baarle is split into dozens of Belgian\n0:06–0:08  and Dutch enclaves, some nested inside\n0:08–0:08  each other.\n0:08–0:12  Number 1. Bir Tawil is a patch of desert\n0:12–0:15  that neither Egypt nor Sudan claims.\n0:15–0:17  Number 2. The Diomede Islands sit about\n0:17–0:19  two miles apart but on opposite sides of\n0:19–0:22  the date line — roughly 21 hours apart in\n0:22–0:22  local time.\n0:22–0:25  Number 3. Alaska is both the westernmost\n0:25–0:27  and easternmost US state, because the\n0:27–0:29  Aleutian Islands cross the 180th meridian.\n0:29–0:34  Ab asli baat. A house can have two front\n0:34–0:36  doors in two countries.\n0:36–0:40  Yeh detail sabse zyada chalti hai. The\n0:40–0:43  part that matters: The land nobody wants.\n0:43–0:45  Aisi videos ke liye follow karo.",
+    "estimated": true,
+    "disclaimer": "Timing is estimated from scene durations and word counts — no audio was processed or analysed. Re-sync captions in your editor (CapCut auto-captions, Premiere Auto Transcribe, Resolve Subtitle track) before publishing.",
+    "styleNotes": [
+      "Keep caption lines under 42 characters so they read at a glance on a phone.",
+      "Highlight 1–2 keywords per line, never the whole sentence.",
+      "Place captions above the bottom 220 px — platform UI covers that area.",
+      "Use sentence case, not ALL CAPS, for long lines; ALL CAPS only for 2–3 word punches."
+    ],
+    "topic": "Strange borders",
+    "builtFrom": {
+      "duration": 45,
+      "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "scenes": 8,
+      "signature": "4121365476"
+    }
+  },
+  "editing": {
+    "app": "davinci",
+    "appLabel": "DaVinci Resolve",
+    "platform": "Desktop · iPad",
+    "difficulty": "Pro",
+    "sections": [
+      {
+        "title": "1 · Project setup",
+        "steps": [
+          "Project Settings → Custom: 1080 × 1920, 30 fps. Use the Cut page for speed and the Edit page for precision.",
+          "Lay the voiceover first on the audio track, then cut picture to it — never the other way round.",
+          "Drop your hook frame at 0:00. No intro card, no logo animation.",
+          "Total timeline length: 45s across 8 scenes."
+        ]
+      },
+      {
+        "title": "2 · Cuts & pacing",
+        "steps": [
+          "In the Cut page, use Blade (B) on beat markers and Delete to ripple out the gap.",
+          "Use the Speed Editor or JKL keys to scrub; set a cut every 2–3s.",
+          "Right-click clip → Change Clip Speed (or Retime Controls) for the ramp at 0:29–0:36."
+        ]
+      },
+      {
+        "title": "3 · Zooms, shakes & motion",
+        "steps": [
+          "Use the Inspector → Transform → Zoom keyframes 1.00 → 1.08 with Ease Out.",
+          "Add a Camera Shake effect (Fusion → Camera Shake) at low strength for the twist.",
+          "Enable Optical Flow in Retime Controls for smooth slow motion."
+        ]
+      },
+      {
+        "title": "4 · Transitions",
+        "steps": [
+          "Cuts → add a 4-frame Cross Dissolve only where the story jumps time.",
+          "Use Fusion for a whip pan with Directional Blur rather than a stock transition.",
+          "Keep the first and last frames of each clip clean — they are your cut points."
+        ]
+      },
+      {
+        "title": "5 · Colour grade",
+        "steps": [
+          "Target palette: satellite teal, sand gold, sunset orange. Keep skin tones neutral and let the background carry the colour.",
+          "Color page: primary balance to neutral, then push shadows toward the deep tone. Use a serial node for a soft vignette.",
+          "Grade one scene, copy the grade to the rest, then trim per scene. Consistency beats intensity."
+        ]
+      },
+      {
+        "title": "6 · Sound design & music",
+        "steps": [
+          "Music bed: low pulsing synth, no drums for the first 3s. Keep it at 15–22% under the voice.",
+          "SFX on every cut from scene 2 onward — notification tick, crisp whoosh.",
+          "Duck the music by 3–4 dB whenever the voice is speaking (auto-ducking in CapCut/Premiere; manual automation in Resolve).",
+          "Drop all music for 0.5s before the twist at 0:29–0:36 — silence is the cheapest attention spike.",
+          "Normalise the voice to about −14 LUFS integrated and check on phone speakers, not headphones."
+        ]
+      },
+      {
+        "title": "7 · Subtitles & text",
+        "steps": [
+          "Fairlight or Edit page → Subtitle track → Auto Transcribe. Style once in the Inspector, then apply to all.",
+          "Keep lines under 42 characters, two lines maximum, and highlight only 1–2 keywords.",
+          "Add a 2px shadow or a semi-opaque backdrop so captions survive a bright background.",
+          "Keep all text inside the middle 80% of the frame — the platform UI eats the edges."
+        ]
+      },
+      {
+        "title": "8 · Export settings",
+        "steps": [
+          "Deliver → MP4 (H.264), 1080 × 1920, 30 fps, quality \"Restrict to 16,000 kb/s\", audio AAC 320 kbps.",
+          "File name: everyone-gets-strange-borders-wrong-here-is-why-1080x1920.mp4",
+          "Play the exported file on your phone before uploading — not just in the editor preview."
+        ]
+      }
+    ],
+    "tips": [
+      "Cut the video to 45s exactly before adding captions.",
+      "Keep a copy of the clean voiceover — you will reuse it for the next Short.",
+      "Export once at 1080 × 1920. Do not upscale a 720p file to \"fix\" quality."
+    ],
+    "topic": "Strange borders",
+    "builtFrom": {
+      "duration": 45,
+      "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "scenes": 8,
+      "signature": "4121365476"
+    }
+  },
+  "thumbnail": {
+    "subject": "a person reacting to strange borders",
+    "background": "dark studio background with a subtle satellite teal glow",
+    "composition": "subject on the right third, headline space on the left, strong diagonal leading into the subject",
+    "lighting": "warm directional sunlight, long shadows, strong subject separation, one accent colour rim",
+    "palette": "satellite teal, sand gold, sunset orange",
+    "camera": "85mm portrait lens, shallow depth of field",
+    "expression": "calm confidence with a raised eyebrow",
+    "texts": [
+      "THIS CHANGES IT",
+      "WAIT FOR IT",
+      "99% MISS THIS"
+    ],
+    "prompt": "Vertical 9:16 YouTube Shorts thumbnail image: a person reacting to strange borders. Background: dark studio background with a subtle satellite teal glow. Composition: subject on the right third, headline space on the left, strong diagonal leading into the subject. Lighting: warm directional sunlight, long shadows, strong subject separation, one accent colour rim. Colour palette: satellite teal, sand gold, sunset orange. Camera: 85mm portrait lens, shallow depth of field. Expression: calm confidence with a raised eyebrow. Ultra-detailed, high contrast, punchy colour, crisp focus, no text, no watermark, no logos. Leave clear negative space at the top for a short headline.",
+    "negative": "Avoid: blurry faces, extra fingers, distorted hands, garbled text, watermarks, brand logos, celebrity likenesses, cluttered composition, low contrast.",
+    "headline": "THIS CHANGES IT",
+    "notes": [
+      "Shorts covers are small — one subject, one idea, three or four words maximum.",
+      "Do not put important details in the bottom 20% (platform UI) or the very top edge.",
+      "If you use a generated image, disclose synthetic media in the description where required.",
+      "Keep the thumbnail readable at 120 px wide — squint test before uploading."
+    ],
+    "title": "Everyone gets strange borders wrong — here is why",
+    "topic": "Strange borders",
+    "builtFrom": {
+      "duration": 45,
+      "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "scenes": 8,
+      "signature": "4121365476"
+    }
+  },
+  "seo": {
+    "titles": [
+      {
+        "text": "Strange borders — the detail nobody mentions #shorts",
+        "length": 52,
+        "safe": true
+      },
+      {
+        "text": "The truth about strange borders #shorts",
+        "length": 39,
+        "safe": true
+      },
+      {
+        "text": "Strange borders explained in 45 seconds",
+        "length": 39,
+        "safe": true
+      },
+      {
+        "text": "The strangest thing about strange borders",
+        "length": 41,
+        "safe": true
+      },
+      {
+        "text": "Strange borders: what the textbook skips",
+        "length": 40,
+        "safe": true
+      },
+      {
+        "text": "You have been wrong about strange borders",
+        "length": 41,
+        "safe": true
+      },
+      {
+        "text": "The fact about strange borders that sounds fake",
+        "length": 47,
+        "safe": true
+      },
+      {
+        "text": "What textbooks get wrong about strange borders",
+        "length": 46,
+        "safe": true
+      },
+      {
+        "text": "Strange borders in 45s",
+        "length": 22,
+        "safe": true
+      }
+    ],
+    "description": {
+      "short": "Everyone talks about strange borders. Almost nobody mentions this.\n\nFull breakdown in the video. Follow for more like this.",
+      "standard": "Everyone talks about strange borders. Almost nobody mentions this.\n\nIn this Short: Bir Tawil is a patch of desert that neither… · The Diomede Islands sit about two miles apart… · Alaska is both the westernmost and…\n\nSources and further reading go here — add them before you publish.\n\n#shorts #youtubeshorts #strangeborders #geographyshorts #facts",
+      "rich": "Everyone talks about strange borders. Almost nobody mentions this.\n\nWhat is covered:\n• Hook: Everyone talks about strange borders…\n• Context: The town of Baarle is split into dozens of…\n• Payload: Bir Tawil is a patch of desert that neither…\n• Payload: The Diomede Islands sit about two miles apart…\n• Payload: Alaska is both the westernmost and…\n• Twist: A house can have two front doors in two…\n• Payload: The land nobody wants.\n\nChapters are not used on Shorts — keep this description short and useful.\nSources: add your primary sources here.\n\n#shorts #youtubeshorts #strangeborders #geographyshorts #facts"
+    },
+    "keywords": [
+      "Strange",
+      "borders",
+      "strange",
+      "number",
+      "countries",
+      "islands",
+      "nobody",
+      "apart",
+      "westernmost",
+      "easternmost",
+      "geography",
+      "everyone"
+    ],
+    "tags": [
+      "strange borders",
+      "strange borders facts",
+      "strange borders explained",
+      "geography & countries",
+      "shorts",
+      "youtube shorts",
+      "did you know",
+      "number",
+      "islands",
+      "nobody",
+      "apart"
+    ],
+    "tagString": "strange borders, strange borders facts, strange borders explained, geography & countries, shorts, youtube shorts, did you know, number, islands, nobody, apart",
+    "tagCharCount": 158,
+    "hashtags": [
+      "#shorts",
+      "#youtubeshorts",
+      "#strangeborders",
+      "#geographyshorts",
+      "#facts"
+    ],
+    "hashtagString": "#shorts #youtubeshorts #strangeborders #geographyshorts #facts",
+    "pinned": [
+      "What did you already know? Be honest 👇",
+      "Want a part 2 on strange borders? Say the word.",
+      "Which part surprised you more: the context or the twist?"
+    ],
+    "searchPhrases": [
+      "strange borders explained",
+      "strange borders facts shorts",
+      "why is strange borders like that",
+      "strange borders explained in 60 seconds",
+      "interesting facts about strange borders",
+      "strange borders for beginners"
+    ],
+    "notes": [
+      "These are drafts. Rewrite titles in your own voice — duplicated metadata is a ranking risk.",
+      "YouTube shows about 60–70 characters of a Shorts title on mobile. Keep the important words first.",
+      "Tags have a 500-character total limit. This set uses 158 characters and avoids repeats.",
+      "Use 3–5 hashtags; #shorts is the only one you actually need.",
+      "Never promise something the video does not deliver — misleading metadata gets distribution limited."
+    ],
+    "topic": "Strange borders",
+    "builtFrom": {
+      "duration": 45,
+      "hook": "Everyone talks about strange borders. Almost nobody mentions this.",
+      "scenes": 8,
+      "signature": "4121365476"
+    }
+  },
+  "qc": {
+    "checks": {
+      "ratio": true,
+      "resolution": true,
+      "framerate": true
+    },
+    "notes": "Example project — checklist left mostly unticked on purpose."
+  }
+}

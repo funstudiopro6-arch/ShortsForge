@@ -1,0 +1,1210 @@
+{
+  "app": "ShortsForge",
+  "version": 2,
+  "id": "example-space-55",
+  "name": "The Moon · 55s cinematic",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "stage": "idea",
+  "meta": {
+    "niche": "space",
+    "topic": "The Moon",
+    "customTopic": "",
+    "audience": "beginners",
+    "format": "explainer",
+    "tone": "cinematic",
+    "style": "explainer",
+    "language": "en",
+    "editingApp": "capcut",
+    "duration": 55,
+    "variant": 1
+  },
+  "idea": {
+    "options": [
+      {
+        "id": "idea-0",
+        "index": 0,
+        "topic": "The Moon",
+        "topicFacts": [
+          "The Moon drifts about 3.8 cm farther from Earth every year.",
+          "Twelve people have walked on the lunar surface.",
+          "Apollo samples are still being studied decades after collection.",
+          "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+        ],
+        "topicAngles": [
+          "our nearest neighbour is leaving",
+          "the samples that keep giving",
+          "the smell of the Moon"
+        ],
+        "topicVisuals": [
+          "footprints in grey lunar dust",
+          "Earthrise over a cratered horizon",
+          "a sample box under lab lighting"
+        ],
+        "keywords": "Moon, Apollo, lunar samples, tides",
+        "niche": "space",
+        "nicheLabel": "Space & Astronomy",
+        "format": "explainer",
+        "formatLabel": "Explainer",
+        "audience": "beginners",
+        "title": "What nobody told you about the Moon",
+        "angle": "our nearest neighbour is leaving",
+        "angleLine": "What the video is really about: our nearest neighbour is leaving.",
+        "fact": "Apollo samples are still being studied decades after collection.",
+        "why": "The topic is searchable, but the framing is not the obvious one. Name the jargon, then never use it again without context.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-1",
+        "index": 1,
+        "topic": "The Moon",
+        "topicFacts": [
+          "The Moon drifts about 3.8 cm farther from Earth every year.",
+          "Twelve people have walked on the lunar surface.",
+          "Apollo samples are still being studied decades after collection.",
+          "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+        ],
+        "topicAngles": [
+          "our nearest neighbour is leaving",
+          "the samples that keep giving",
+          "the smell of the Moon"
+        ],
+        "topicVisuals": [
+          "footprints in grey lunar dust",
+          "Earthrise over a cratered horizon",
+          "a sample box under lab lighting"
+        ],
+        "keywords": "Moon, Apollo, lunar samples, tides",
+        "niche": "space",
+        "nicheLabel": "Space & Astronomy",
+        "format": "explainer",
+        "formatLabel": "Explainer",
+        "audience": "beginners",
+        "title": "What the textbooks skip about the Moon",
+        "angle": "the samples that keep giving",
+        "angleLine": "What the video is really about: the samples that keep giving.",
+        "fact": "The Moon drifts about 3.8 cm farther from Earth every year.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Name the jargon, then never use it again without context.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-2",
+        "index": 2,
+        "topic": "The Moon",
+        "topicFacts": [
+          "The Moon drifts about 3.8 cm farther from Earth every year.",
+          "Twelve people have walked on the lunar surface.",
+          "Apollo samples are still being studied decades after collection.",
+          "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+        ],
+        "topicAngles": [
+          "our nearest neighbour is leaving",
+          "the samples that keep giving",
+          "the smell of the Moon"
+        ],
+        "topicVisuals": [
+          "footprints in grey lunar dust",
+          "Earthrise over a cratered horizon",
+          "a sample box under lab lighting"
+        ],
+        "keywords": "Moon, Apollo, lunar samples, tides",
+        "niche": "space",
+        "nicheLabel": "Space & Astronomy",
+        "format": "explainer",
+        "formatLabel": "Explainer",
+        "audience": "beginners",
+        "title": "What the textbooks skip about the Moon",
+        "angle": "the smell of the Moon",
+        "angleLine": "The idea the ending should land on: the smell of the Moon.",
+        "fact": "Twelve people have walked on the lunar surface.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Name the jargon, then never use it again without context.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-3",
+        "index": 3,
+        "topic": "The Moon",
+        "topicFacts": [
+          "The Moon drifts about 3.8 cm farther from Earth every year.",
+          "Twelve people have walked on the lunar surface.",
+          "Apollo samples are still being studied decades after collection.",
+          "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+        ],
+        "topicAngles": [
+          "our nearest neighbour is leaving",
+          "the samples that keep giving",
+          "the smell of the Moon"
+        ],
+        "topicVisuals": [
+          "footprints in grey lunar dust",
+          "Earthrise over a cratered horizon",
+          "a sample box under lab lighting"
+        ],
+        "keywords": "Moon, Apollo, lunar samples, tides",
+        "niche": "space",
+        "nicheLabel": "Space & Astronomy",
+        "format": "explainer",
+        "formatLabel": "Explainer",
+        "audience": "beginners",
+        "title": "What nobody told you about the Moon",
+        "angle": "our nearest neighbour is leaving",
+        "angleLine": "What the video is really about: our nearest neighbour is leaving.",
+        "fact": "The Moon drifts about 3.8 cm farther from Earth every year.",
+        "why": "It fits the first three seconds: the claim lands before anyone can scroll. Name the jargon, then never use it again without context.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-4",
+        "index": 4,
+        "topic": "The Moon",
+        "topicFacts": [
+          "The Moon drifts about 3.8 cm farther from Earth every year.",
+          "Twelve people have walked on the lunar surface.",
+          "Apollo samples are still being studied decades after collection.",
+          "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+        ],
+        "topicAngles": [
+          "our nearest neighbour is leaving",
+          "the samples that keep giving",
+          "the smell of the Moon"
+        ],
+        "topicVisuals": [
+          "footprints in grey lunar dust",
+          "Earthrise over a cratered horizon",
+          "a sample box under lab lighting"
+        ],
+        "keywords": "Moon, Apollo, lunar samples, tides",
+        "niche": "space",
+        "nicheLabel": "Space & Astronomy",
+        "format": "explainer",
+        "formatLabel": "Explainer",
+        "audience": "beginners",
+        "title": "The strange truth about the Moon",
+        "angle": "the samples that keep giving",
+        "angleLine": "The claim worth repeating: the samples that keep giving.",
+        "fact": "Twelve people have walked on the lunar surface.",
+        "why": "It has a clear promise and a payoff the viewer cannot guess from the thumbnail. Name the jargon, then never use it again without context.",
+        "scaffold": false
+      },
+      {
+        "id": "idea-5",
+        "index": 5,
+        "topic": "The Moon",
+        "topicFacts": [
+          "The Moon drifts about 3.8 cm farther from Earth every year.",
+          "Twelve people have walked on the lunar surface.",
+          "Apollo samples are still being studied decades after collection.",
+          "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+        ],
+        "topicAngles": [
+          "our nearest neighbour is leaving",
+          "the samples that keep giving",
+          "the smell of the Moon"
+        ],
+        "topicVisuals": [
+          "footprints in grey lunar dust",
+          "Earthrise over a cratered horizon",
+          "a sample box under lab lighting"
+        ],
+        "keywords": "Moon, Apollo, lunar samples, tides",
+        "niche": "space",
+        "nicheLabel": "Space & Astronomy",
+        "format": "explainer",
+        "formatLabel": "Explainer",
+        "audience": "beginners",
+        "title": "The detail about the Moon almost nobody mentions",
+        "angle": "the smell of the Moon",
+        "angleLine": "What the video is really about: the smell of the Moon.",
+        "fact": "Moon dust smells like spent gunpowder to astronauts who tracked it inside.",
+        "why": "It gives you natural visual variety, so cuts come from the story instead of random zooms. Name the jargon, then never use it again without context.",
+        "scaffold": false
+      }
+    ],
+    "selected": {
+      "id": "idea-0",
+      "index": 0,
+      "topic": "The Moon",
+      "topicFacts": [
+        "The Moon drifts about 3.8 cm farther from Earth every year.",
+        "Twelve people have walked on the lunar surface.",
+        "Apollo samples are still being studied decades after collection.",
+        "Moon dust smells like spent gunpowder to astronauts who tracked it inside."
+      ],
+      "topicAngles": [
+        "our nearest neighbour is leaving",
+        "the samples that keep giving",
+        "the smell of the Moon"
+      ],
+      "topicVisuals": [
+        "footprints in grey lunar dust",
+        "Earthrise over a cratered horizon",
+        "a sample box under lab lighting"
+      ],
+      "keywords": "Moon, Apollo, lunar samples, tides",
+      "niche": "space",
+      "nicheLabel": "Space & Astronomy",
+      "format": "explainer",
+      "formatLabel": "Explainer",
+      "audience": "beginners",
+      "title": "What nobody told you about the Moon",
+      "angle": "our nearest neighbour is leaving",
+      "angleLine": "What the video is really about: our nearest neighbour is leaving.",
+      "fact": "Apollo samples are still being studied decades after collection.",
+      "why": "The topic is searchable, but the framing is not the obvious one. Name the jargon, then never use it again without context.",
+      "scaffold": false
+    }
+  },
+  "series": {
+    "topic": "The Moon",
+    "niche": "space",
+    "custom": false,
+    "entries": [
+      {
+        "n": 1,
+        "role": "Anchor",
+        "title": "The Moon: one claim worth the watch",
+        "format": "Explainer",
+        "duration": 30,
+        "brief": "Frame the promise: what the viewer will be able to say after one watch.",
+        "hook": "Twelve people have walked on the lunar surface.",
+        "why": "Establishes the claim the rest of the series pays off.",
+        "scaffold": false
+      },
+      {
+        "n": 2,
+        "role": "Mechanism",
+        "title": "The part of the Moon that actually explains it",
+        "format": "Explainer",
+        "duration": 45,
+        "brief": "Walk through the mechanism in three moves: setup, turn, result.",
+        "hook": "Apollo samples are still being studied decades after collection.",
+        "why": "Turns curiosity into understanding — the strongest save-and-share driver.",
+        "scaffold": false
+      },
+      {
+        "n": 3,
+        "role": "Myth",
+        "title": "The popular myth about the Moon",
+        "format": "Myth vs fact",
+        "duration": 30,
+        "brief": "State the popular belief, then the correction, then the proof.",
+        "hook": "Moon dust smells like spent gunpowder to astronauts who tracked it inside.",
+        "why": "Correcting a belief invites comments without baiting anyone.",
+        "scaffold": false
+      },
+      {
+        "n": 4,
+        "role": "Comparison",
+        "title": "The Moon, compared honestly",
+        "format": "Comparison",
+        "duration": 45,
+        "brief": "Put two cases side by side and let the difference carry the story.",
+        "hook": "The Moon drifts about 3.8 cm farther from Earth every year.",
+        "why": "A verdict held back until the end keeps viewers to the last second.",
+        "scaffold": false
+      },
+      {
+        "n": 5,
+        "role": "Payoff",
+        "title": "The takeaway from the Moon",
+        "format": "Mini-story",
+        "duration": 15,
+        "brief": "Give the viewer one action or one sentence they can repeat to a friend.",
+        "hook": "Twelve people have walked on the lunar surface.",
+        "why": "Closes the loop and gives a reason to follow for the next Short.",
+        "scaffold": false
+      }
+    ],
+    "note": "Series lines reuse curated facts from the selected topic — verify numbers, dates and names yourself."
+  },
+  "hook": {
+    "type": "all",
+    "options": [
+      {
+        "id": "hook-curiosity-0",
+        "type": "curiosity",
+        "typeLabel": "Curiosity",
+        "typeDesc": "Opens a loop the viewer has to close.",
+        "text": "There is more to the Moon than you were taught.",
+        "why": "Opens a loop. The viewer stays to close it.",
+        "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 3.7,
+        "words": 10,
+        "nicheLabel": "Space & Astronomy",
+        "topic": "The Moon"
+      },
+      {
+        "id": "hook-shock-1",
+        "type": "shock",
+        "typeLabel": "Shocking fact",
+        "typeDesc": "Lead with the single strangest true detail.",
+        "text": "The Moon drifts about 3.8 cm farther from Earth every year.",
+        "why": "A concrete, checkable detail hits before scepticism loads.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "a tight close-up of the object with the caption over it",
+        "seconds": 4.1,
+        "words": 11,
+        "nicheLabel": "Space & Astronomy",
+        "topic": "The Moon"
+      },
+      {
+        "id": "hook-question-2",
+        "type": "question",
+        "typeLabel": "Question",
+        "typeDesc": "Ask something the viewer cannot answer instantly.",
+        "text": "Can you explain the Moon in one sentence? Most people cannot.",
+        "why": "A question the viewer cannot answer instantly forces a pause.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "you mid-reaction, not mid-greeting",
+        "seconds": 4.1,
+        "words": 11,
+        "nicheLabel": "Space & Astronomy",
+        "topic": "The Moon"
+      },
+      {
+        "id": "hook-story-3",
+        "type": "story",
+        "typeLabel": "Storytelling",
+        "typeDesc": "Drop the viewer into a moment.",
+        "text": "This started as a routine detail. Then it stopped making sense.",
+        "why": "Drops the viewer mid-scene, so they need the next line.",
+        "delivery": "Put the key noun on screen as text before you say it.",
+        "firstFrame": "a before/after split already showing the change",
+        "seconds": 4.1,
+        "words": 11,
+        "nicheLabel": "Space & Astronomy",
+        "topic": "The Moon"
+      },
+      {
+        "id": "hook-challenge-4",
+        "type": "challenge",
+        "typeLabel": "Challenge",
+        "typeDesc": "Dare the viewer to keep up.",
+        "text": "You have seen the Moon a hundred times. Bet you cannot answer this.",
+        "why": "A dare creates a tiny ego stake — they stay to prove you wrong.",
+        "delivery": "Start on a hard cut — no intro, no logo, no \"hey guys\".",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 4.8,
+        "words": 13,
+        "nicheLabel": "Space & Astronomy",
+        "topic": "The Moon"
+      },
+      {
+        "id": "hook-reveal-5",
+        "type": "reveal",
+        "typeLabel": "Unexpected reveal",
+        "typeDesc": "Promise the thing they were never told.",
+        "text": "There is a version of the Moon that never makes the videos. This is it.",
+        "why": "Promises information they were never given, without pure clickbait.",
+        "delivery": "Look straight into the lens for the first line.",
+        "firstFrame": "the most absurd visual from the story, already on screen at frame one",
+        "seconds": 5.6,
+        "words": 15,
+        "nicheLabel": "Space & Astronomy",
+        "topic": "The Moon"
+      }
+    ],
+    "selected": {
+      "id": "hook-curiosity-0",
+      "type": "curiosity",
+      "typeLabel": "Curiosity",
+      "typeDesc": "Opens a loop the viewer has to close.",
+      "text": "There is more to the Moon than you were taught.",
+      "why": "Opens a loop. The viewer stays to close it.",
+      "delivery": "Speak 10% faster than feels natural, then slow down on the payoff.",
+      "firstFrame": "a before/after split already showing the change",
+      "seconds": 3.7,
+      "words": 10,
+      "nicheLabel": "Space & Astronomy",
+      "topic": "The Moon"
+    }
+  },
+  "script": {
+    "title": "What nobody told you about the Moon",
+    "topic": "The Moon",
+    "niche": "space",
+    "nicheLabel": "Space & Astronomy",
+    "duration": 55,
+    "durationActual": 55,
+    "tone": "cinematic",
+    "toneLabel": "Cinematic",
+    "toneTip": "Hold wide shots a beat longer, let the score carry the first second.",
+    "style": "explainer",
+    "styleLabel": "Explainer",
+    "language": "en",
+    "languageLabel": "English",
+    "dir": "ltr",
+    "audience": "beginners",
+    "audienceNote": "Name the jargon, then never use it again without context.",
+    "palette": "deep indigo, ion blue, gold dust",
+    "lighting": "single-source starlight with volumetric glow",
+    "music": "lo-fi keys with soft vinyl noise",
+    "hook": "There is more to the Moon than you were taught.",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "note": "Land the promise before the first cut. No greeting, no logo.",
+        "start": 0,
+        "dur": 3,
+        "end": 3,
+        "timecode": "0:00–0:03",
+        "narration": "There is more to the Moon than you were taught.",
+        "source": "There is more to the Moon than you were taught.",
+        "caption": "There is more to the Moon than you were…",
+        "visual": "Footprints in grey lunar dust. Grainy archival still. Text on screen at frame one.",
+        "camera": "locked-off extreme close-up",
+        "sfx": "camera shutter slam",
+        "music": "lo-fi keys with soft vinyl noise — start awkwardly quiet, then hit on the first cut",
+        "transition": "speed ramp",
+        "words": 10,
+        "wordTarget": 8,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "note": "One sentence of setup, then move. Do not explain the whole topic.",
+        "start": 3,
+        "dur": 6,
+        "end": 9,
+        "timecode": "0:03–0:09",
+        "narration": "Set the scene. The Moon drifts about 3.8 cm farther from Earth every year.",
+        "source": "The Moon drifts about 3.8 cm farther from Earth every year.",
+        "caption": "The Moon drifts about 3.8 cm farther from…",
+        "visual": "Footprints in grey lunar dust. Wide establishing shot. Let the environment explain before the narration does.",
+        "camera": "wide establishing tilt",
+        "sfx": "paper slide",
+        "music": "lo-fi keys with soft vinyl noise — bring in the pulse, keep it under the voice",
+        "transition": "flash frame",
+        "words": 14,
+        "wordTarget": 15,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 9,
+        "dur": 8,
+        "end": 17,
+        "timecode": "0:09–0:17",
+        "narration": "Look closer. Twelve people have walked on the lunar surface.",
+        "source": "Twelve people have walked on the lunar surface.",
+        "caption": "Twelve people have walked on the lunar…",
+        "visual": "Earthrise over a cratered horizon. Wide establishing shot. Cut on the keyword.",
+        "camera": "macro creep",
+        "sfx": "bass pluck",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "hard cut",
+        "words": 10,
+        "wordTarget": 20,
+        "wordStatus": "short"
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 17,
+        "dur": 8,
+        "end": 25,
+        "timecode": "0:17–0:25",
+        "narration": "And then this. Apollo samples are still being studied decades after collection.",
+        "source": "Apollo samples are still being studied decades after collection.",
+        "caption": "Apollo samples are still being studied…",
+        "visual": "A sample box under lab lighting. Slow-motion detail. Add a graphic or arrow to point at the detail.",
+        "camera": "top-down orbit",
+        "sfx": "notification tick",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "hard cut",
+        "words": 12,
+        "wordTarget": 20,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 5,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 25,
+        "dur": 8,
+        "end": 33,
+        "timecode": "0:25–0:33",
+        "narration": "Follow the light. Moon dust smells like spent gunpowder to astronauts who tracked it inside.",
+        "source": "Moon dust smells like spent gunpowder to astronauts who tracked it inside.",
+        "caption": "Moon dust smells like spent gunpowder to…",
+        "visual": "Footprints in grey lunar dust. Slow-motion detail. Cut on the keyword.",
+        "camera": "top-down orbit",
+        "sfx": "bass pluck",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "words": 15,
+        "wordTarget": 20,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 6,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "note": "Change the direction or raise the stakes. This is the re-hook.",
+        "start": 33,
+        "dur": 8,
+        "end": 41,
+        "timecode": "0:33–0:41",
+        "narration": "Then the frame shifts. Our nearest neighbour is leaving.",
+        "source": "Our nearest neighbour is leaving.",
+        "caption": "Our nearest neighbour is leaving.",
+        "visual": "A sample box under lab lighting. Texture macro. Change the lighting or background here so the cut is felt.",
+        "camera": "whip pan",
+        "sfx": "record rewind",
+        "music": "lo-fi keys with soft vinyl noise — drop drums out for one beat before the reveal",
+        "transition": "flash frame",
+        "words": 9,
+        "wordTarget": 20,
+        "wordStatus": "short"
+      },
+      {
+        "n": 7,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "note": "One idea per scene. If it needs two sentences, it is two scenes.",
+        "start": 41,
+        "dur": 8,
+        "end": 49,
+        "timecode": "0:41–0:49",
+        "narration": "Follow the light. The part that matters: The samples that keep giving.",
+        "source": "The samples that keep giving.",
+        "caption": "The samples that keep giving.",
+        "visual": "A sample box under lab lighting. Slow-motion detail. Add a graphic or arrow to point at the detail.",
+        "camera": "slow lateral slide",
+        "sfx": "crisp whoosh",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "words": 12,
+        "wordTarget": 20,
+        "wordStatus": "ok"
+      },
+      {
+        "n": 8,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "note": "Single, specific, low-effort ask. Keep it under 3 seconds.",
+        "start": 49,
+        "dur": 6,
+        "end": 55,
+        "timecode": "0:49–0:55",
+        "narration": "Save this for your next watch.",
+        "source": "Save this for your next watch.",
+        "caption": "Save this for later",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI.",
+        "camera": "locked-off medium shot",
+        "sfx": "tap click",
+        "music": "lo-fi keys with soft vinyl noise — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "words": 6,
+        "wordTarget": 15,
+        "wordStatus": "short"
+      }
+    ],
+    "totalWords": 88,
+    "wordBudget": 140,
+    "scaffold": false,
+    "custom": false,
+    "notes": [
+      "Template narration — rewrite the lines in your own voice before recording.",
+      "Pacing estimates assume ~2.7 words per second.",
+      "Verify every fact against a primary source before publishing."
+    ],
+    "signature": "1688155526",
+    "builtFrom": {
+      "duration": 55,
+      "hook": "There is more to the Moon than you were taught.",
+      "scenes": 8,
+      "signature": "1688155526"
+    }
+  },
+  "storyboard": {
+    "aspect": "9:16",
+    "resolution": "1080 × 1920",
+    "fps": "30 fps (60 fps if you have the light)",
+    "palette": "deep indigo, ion blue, gold dust",
+    "lighting": "single-source starlight with volumetric glow",
+    "scenes": [
+      {
+        "n": 1,
+        "beat": "hook",
+        "beatLabel": "Hook",
+        "dur": 3,
+        "timecode": "0:00–0:03",
+        "prompt": "Vertical 9:16 cinematic still — Footprints in grey lunar dust. Grainy archival still. Text on screen at frame one. Camera: locked-off extreme close-up. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "locked-off extreme close-up",
+        "vo": "There is more to the Moon than you were taught.",
+        "overlay": "There is more to the Moon than you were…",
+        "sfx": "camera shutter slam",
+        "music": "lo-fi keys with soft vinyl noise — start awkwardly quiet, then hit on the first cut",
+        "transition": "speed ramp",
+        "visual": "Footprints in grey lunar dust. Grainy archival still. Text on screen at frame one."
+      },
+      {
+        "n": 2,
+        "beat": "context",
+        "beatLabel": "Context",
+        "dur": 6,
+        "timecode": "0:03–0:09",
+        "prompt": "Vertical 9:16 cinematic still — Footprints in grey lunar dust. Wide establishing shot. Let the environment explain before the narration does. Camera: wide establishing tilt. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "wide establishing tilt",
+        "vo": "Set the scene. The Moon drifts about 3.8 cm farther from Earth every year.",
+        "overlay": "The Moon drifts about 3.8 cm farther from…",
+        "sfx": "paper slide",
+        "music": "lo-fi keys with soft vinyl noise — bring in the pulse, keep it under the voice",
+        "transition": "flash frame",
+        "visual": "Footprints in grey lunar dust. Wide establishing shot. Let the environment explain before the narration does."
+      },
+      {
+        "n": 3,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 8,
+        "timecode": "0:09–0:17",
+        "prompt": "Vertical 9:16 cinematic still — Earthrise over a cratered horizon. Wide establishing shot. Cut on the keyword. Camera: macro creep. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "macro creep",
+        "vo": "Look closer. Twelve people have walked on the lunar surface.",
+        "overlay": "Twelve people have walked on the lunar…",
+        "sfx": "bass pluck",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "hard cut",
+        "visual": "Earthrise over a cratered horizon. Wide establishing shot. Cut on the keyword."
+      },
+      {
+        "n": 4,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 8,
+        "timecode": "0:17–0:25",
+        "prompt": "Vertical 9:16 cinematic still — A sample box under lab lighting. Slow-motion detail. Add a graphic or arrow to point at the detail. Camera: top-down orbit. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "And then this. Apollo samples are still being studied decades after collection.",
+        "overlay": "Apollo samples are still being studied…",
+        "sfx": "notification tick",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "hard cut",
+        "visual": "A sample box under lab lighting. Slow-motion detail. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 5,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 8,
+        "timecode": "0:25–0:33",
+        "prompt": "Vertical 9:16 cinematic still — Footprints in grey lunar dust. Slow-motion detail. Cut on the keyword. Camera: top-down orbit. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "top-down orbit",
+        "vo": "Follow the light. Moon dust smells like spent gunpowder to astronauts who tracked it inside.",
+        "overlay": "Moon dust smells like spent gunpowder to…",
+        "sfx": "bass pluck",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "light leak",
+        "visual": "Footprints in grey lunar dust. Slow-motion detail. Cut on the keyword."
+      },
+      {
+        "n": 6,
+        "beat": "twist",
+        "beatLabel": "Twist",
+        "dur": 8,
+        "timecode": "0:33–0:41",
+        "prompt": "Vertical 9:16 cinematic still — A sample box under lab lighting. Texture macro. Change the lighting or background here so the cut is felt. Camera: whip pan. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "whip pan",
+        "vo": "Then the frame shifts. Our nearest neighbour is leaving.",
+        "overlay": "Our nearest neighbour is leaving.",
+        "sfx": "record rewind",
+        "music": "lo-fi keys with soft vinyl noise — drop drums out for one beat before the reveal",
+        "transition": "flash frame",
+        "visual": "A sample box under lab lighting. Texture macro. Change the lighting or background here so the cut is felt."
+      },
+      {
+        "n": 7,
+        "beat": "payload",
+        "beatLabel": "Payload",
+        "dur": 8,
+        "timecode": "0:41–0:49",
+        "prompt": "Vertical 9:16 cinematic still — A sample box under lab lighting. Slow-motion detail. Add a graphic or arrow to point at the detail. Camera: slow lateral slide. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "slow lateral slide",
+        "vo": "Follow the light. The part that matters: The samples that keep giving.",
+        "overlay": "The samples that keep giving.",
+        "sfx": "crisp whoosh",
+        "music": "lo-fi keys with soft vinyl noise — add percussion every 2 bars to keep momentum",
+        "transition": "flash frame",
+        "visual": "A sample box under lab lighting. Slow-motion detail. Add a graphic or arrow to point at the detail."
+      },
+      {
+        "n": 8,
+        "beat": "cta",
+        "beatLabel": "Call to action",
+        "dur": 6,
+        "timecode": "0:49–0:55",
+        "prompt": "Vertical 9:16 cinematic still — Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI. Camera: locked-off medium shot. Lighting: single-source starlight with volumetric glow. Colour: deep indigo, ion blue, gold dust grade. Ultra-detailed, sharp focus, high dynamic range, no text, no watermark. Keep the top third uncluttered for the caption overlay.",
+        "camera": "locked-off medium shot",
+        "vo": "Save this for your next watch.",
+        "overlay": "Save this for later",
+        "sfx": "tap click",
+        "music": "lo-fi keys with soft vinyl noise — let the last chord ring under the CTA",
+        "transition": "fade to end card",
+        "visual": "Creator to camera or clean end card with the title. Leave the bottom 20% clear for platform UI."
+      }
+    ],
+    "notes": [
+      "Image prompts are written for text-to-image tools (Midjourney, DALL·E, Stable Diffusion, Firefly, Ideogram).",
+      "Generate each scene separately in 9:16; do not ask one prompt for a whole video.",
+      "Generated images can contain artefacts — check hands, text and faces before using them.",
+      "If a tool refuses a prompt, remove brand names and celebrity likenesses."
+    ],
+    "topic": "The Moon",
+    "builtFrom": {
+      "duration": 55,
+      "hook": "There is more to the Moon than you were taught.",
+      "scenes": 8,
+      "signature": "1688155526"
+    }
+  },
+  "captions": {
+    "draft": [
+      "There is more to the Moon than you were",
+      "taught.",
+      "Set the scene. The Moon drifts about 3.8",
+      "cm farther from Earth every year.",
+      "Look closer. Twelve people have walked on",
+      "the lunar surface.",
+      "And then this. Apollo samples are still",
+      "being studied decades after collection.",
+      "Follow the light. Moon dust smells like",
+      "spent gunpowder to astronauts who tracked",
+      "it inside.",
+      "Then the frame shifts. Our nearest",
+      "neighbour is leaving.",
+      "Follow the light. The part that matters:",
+      "The samples that keep giving.",
+      "Save this for your next watch."
+    ],
+    "draftText": "There is more to the Moon than you were\ntaught.\nSet the scene. The Moon drifts about 3.8\ncm farther from Earth every year.\nLook closer. Twelve people have walked on\nthe lunar surface.\nAnd then this. Apollo samples are still\nbeing studied decades after collection.\nFollow the light. Moon dust smells like\nspent gunpowder to astronauts who tracked\nit inside.\nThen the frame shifts. Our nearest\nneighbour is leaving.\nFollow the light. The part that matters:\nThe samples that keep giving.\nSave this for your next watch.",
+    "punchy": [
+      "LOOK CLOSER",
+      "The Moon drifts about 3.8 cm",
+      "Twelve people have walked",
+      "Apollo samples are still",
+      "Moon dust smells like spent",
+      "Our nearest neighbour",
+      "The samples that keep giving",
+      "PART 2?"
+    ],
+    "punchyText": "LOOK CLOSER\nThe Moon drifts about 3.8 cm\nTwelve people have walked\nApollo samples are still\nMoon dust smells like spent\nOur nearest neighbour\nThe samples that keep giving\nPART 2?",
+    "emoji": [
+      "🚀 LOOK CLOSER",
+      "🤯 The Moon drifts about 3.8 cm",
+      "🪐 Twelve people have walked",
+      "🚀 Apollo samples are still",
+      "🤯 Moon dust smells like spent",
+      "🌌 Our nearest neighbour",
+      "🪐 The samples that keep giving",
+      "🌌 PART 2?"
+    ],
+    "emojiText": "🚀 LOOK CLOSER\n🤯 The Moon drifts about 3.8 cm\n🪐 Twelve people have walked\n🚀 Apollo samples are still\n🤯 Moon dust smells like spent\n🌌 Our nearest neighbour\n🪐 The samples that keep giving\n🌌 PART 2?",
+    "keywords": [
+      "moon",
+      "samples",
+      "follow",
+      "light",
+      "collection",
+      "astronauts",
+      "gunpowder",
+      "neighbour"
+    ],
+    "highlighted": [
+      "Look closer. Twelve people have walked on the lunar surface.",
+      "And then this. Apollo **samples** are still being studied decades after collection.",
+      "**Follow** the **light**. **Moon** dust smells like spent gunpowder to astronauts who tracked it inside.",
+      "Then the frame shifts. Our nearest neighbour is leaving.",
+      "**Follow** the **light**. The part that matters: The **samples** that keep giving."
+    ],
+    "highlightedText": "Look closer. Twelve people have walked on the lunar surface.\n\nAnd then this. Apollo **samples** are still being studied decades after collection.\n\n**Follow** the **light**. **Moon** dust smells like spent gunpowder to astronauts who tracked it inside.\n\nThen the frame shifts. Our nearest neighbour is leaving.\n\n**Follow** the **light**. The part that matters: The **samples** that keep giving.",
+    "timing": [
+      {
+        "start": 0,
+        "end": 2.7,
+        "tc": "0:00–0:03",
+        "text": "There is more to the Moon than you were",
+        "scene": 1
+      },
+      {
+        "start": 2.7,
+        "end": 3,
+        "tc": "0:03–0:03",
+        "text": "taught.",
+        "scene": 1
+      },
+      {
+        "start": 3,
+        "end": 6.4,
+        "tc": "0:03–0:06",
+        "text": "Set the scene. The Moon drifts about 3.8",
+        "scene": 2
+      },
+      {
+        "start": 6.4,
+        "end": 9,
+        "tc": "0:06–0:09",
+        "text": "cm farther from Earth every year.",
+        "scene": 2
+      },
+      {
+        "start": 9,
+        "end": 14.6,
+        "tc": "0:09–0:15",
+        "text": "Look closer. Twelve people have walked on",
+        "scene": 3
+      },
+      {
+        "start": 14.6,
+        "end": 17,
+        "tc": "0:15–0:17",
+        "text": "the lunar surface.",
+        "scene": 3
+      },
+      {
+        "start": 17,
+        "end": 21.7,
+        "tc": "0:17–0:22",
+        "text": "And then this. Apollo samples are still",
+        "scene": 4
+      },
+      {
+        "start": 21.7,
+        "end": 25,
+        "tc": "0:22–0:25",
+        "text": "being studied decades after collection.",
+        "scene": 4
+      },
+      {
+        "start": 25,
+        "end": 28.7,
+        "tc": "0:25–0:29",
+        "text": "Follow the light. Moon dust smells like",
+        "scene": 5
+      },
+      {
+        "start": 28.7,
+        "end": 31.9,
+        "tc": "0:29–0:32",
+        "text": "spent gunpowder to astronauts who tracked",
+        "scene": 5
+      },
+      {
+        "start": 31.9,
+        "end": 33,
+        "tc": "0:32–0:33",
+        "text": "it inside.",
+        "scene": 5
+      },
+      {
+        "start": 33,
+        "end": 38.3,
+        "tc": "0:33–0:38",
+        "text": "Then the frame shifts. Our nearest",
+        "scene": 6
+      },
+      {
+        "start": 38.3,
+        "end": 41,
+        "tc": "0:38–0:41",
+        "text": "neighbour is leaving.",
+        "scene": 6
+      },
+      {
+        "start": 41,
+        "end": 45.7,
+        "tc": "0:41–0:46",
+        "text": "Follow the light. The part that matters:",
+        "scene": 7
+      },
+      {
+        "start": 45.7,
+        "end": 49,
+        "tc": "0:46–0:49",
+        "text": "The samples that keep giving.",
+        "scene": 7
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "tc": "0:49–0:55",
+        "text": "Save this for your next watch.",
+        "scene": 8
+      }
+    ],
+    "timingText": "0:00–0:03  There is more to the Moon than you were\n0:03–0:03  taught.\n0:03–0:06  Set the scene. The Moon drifts about 3.8\n0:06–0:09  cm farther from Earth every year.\n0:09–0:15  Look closer. Twelve people have walked on\n0:15–0:17  the lunar surface.\n0:17–0:22  And then this. Apollo samples are still\n0:22–0:25  being studied decades after collection.\n0:25–0:29  Follow the light. Moon dust smells like\n0:29–0:32  spent gunpowder to astronauts who tracked\n0:32–0:33  it inside.\n0:33–0:38  Then the frame shifts. Our nearest\n0:38–0:41  neighbour is leaving.\n0:41–0:46  Follow the light. The part that matters:\n0:46–0:49  The samples that keep giving.\n0:49–0:55  Save this for your next watch.",
+    "estimated": true,
+    "disclaimer": "Timing is estimated from scene durations and word counts — no audio was processed or analysed. Re-sync captions in your editor (CapCut auto-captions, Premiere Auto Transcribe, Resolve Subtitle track) before publishing.",
+    "styleNotes": [
+      "Keep caption lines under 42 characters so they read at a glance on a phone.",
+      "Highlight 1–2 keywords per line, never the whole sentence.",
+      "Place captions above the bottom 220 px — platform UI covers that area.",
+      "Use sentence case, not ALL CAPS, for long lines; ALL CAPS only for 2–3 word punches."
+    ],
+    "topic": "The Moon",
+    "builtFrom": {
+      "duration": 55,
+      "hook": "There is more to the Moon than you were taught.",
+      "scenes": 8,
+      "signature": "1688155526"
+    }
+  },
+  "editing": {
+    "app": "capcut",
+    "appLabel": "CapCut",
+    "platform": "Android · iOS · Desktop",
+    "difficulty": "Easiest",
+    "sections": [
+      {
+        "title": "1 · Project setup",
+        "steps": [
+          "New project → import your clips → set the canvas to 9:16 (1080 × 1920) → 30 fps. Turn on \"Auto beat\" markers if you are cutting to music.",
+          "Lay the voiceover first on the audio track, then cut picture to it — never the other way round.",
+          "Drop your hook frame at 0:00. No intro card, no logo animation.",
+          "Total timeline length: 55s across 8 scenes."
+        ]
+      },
+      {
+        "title": "2 · Cuts & pacing",
+        "steps": [
+          "Split with the Split button (or B) on every beat change. Aim for a cut every 2–3s.",
+          "Delete silences: select the audio → \"Remove silence\" or trim manually at each pause.",
+          "Right-click a clip → Speed → Curves for speed ramps into the twist at 0:33–0:41."
+        ]
+      },
+      {
+        "title": "3 · Zooms, shakes & motion",
+        "steps": [
+          "Keyframe Scale 100 → 108 over 6–8 frames (\"punch-in\") on each payload scene.",
+          "Add \"Shake\" effect at low intensity on the twist, or keyframe rotation ±1.5° for 3 frames.",
+          "Set every keyframe curve to Ease Out so stops feel intentional, not robotic."
+        ]
+      },
+      {
+        "title": "4 · Transitions",
+        "steps": [
+          "Transitions → \"Flash White\" at 0.15s into the twist. Hard cuts everywhere else.",
+          "Never use a transition longer than 0.3s in a Short — it reads as dead air.",
+          "Add a light leak overlay at 30% opacity for the final scene change."
+        ]
+      },
+      {
+        "title": "5 · Colour grade",
+        "steps": [
+          "Target palette: deep indigo, ion blue, gold dust. Keep skin tones neutral and let the background carry the colour.",
+          "Adjust: Contrast +8, Saturation +6, Sharpen 10–15, Temperature −5. Then a \"Cinematic\" filter at 40%.",
+          "Grade one scene, copy the grade to the rest, then trim per scene. Consistency beats intensity."
+        ]
+      },
+      {
+        "title": "6 · Sound design & music",
+        "steps": [
+          "Music bed: lo-fi keys with soft vinyl noise. Keep it at 15–22% under the voice.",
+          "SFX on every cut from scene 2 onward — bass pluck, bass pluck.",
+          "Duck the music by 3–4 dB whenever the voice is speaking (auto-ducking in CapCut/Premiere; manual automation in Resolve).",
+          "Drop all music for 0.5s before the twist at 0:33–0:41 — silence is the cheapest attention spike.",
+          "Normalise the voice to about −14 LUFS integrated and check on phone speakers, not headphones."
+        ]
+      },
+      {
+        "title": "7 · Subtitles & text",
+        "steps": [
+          "Text → Auto captions → English (or your language) → check line breaks → apply a bold template. Size ~8–10, bottom offset above the UI.",
+          "Keep lines under 42 characters, two lines maximum, and highlight only 1–2 keywords.",
+          "Add a 2px shadow or a semi-opaque backdrop so captions survive a bright background.",
+          "Keep all text inside the middle 80% of the frame — the platform UI eats the edges."
+        ]
+      },
+      {
+        "title": "8 · Export settings",
+        "steps": [
+          "Export → 1080p, 30 fps, \"Recommended\" bitrate. Turn off any watermark option; keep HDR off unless you shot HDR.",
+          "File name: what-nobody-told-you-about-the-moon-1080x1920.mp4",
+          "Play the exported file on your phone before uploading — not just in the editor preview."
+        ]
+      }
+    ],
+    "tips": [
+      "Cut the video to 55s exactly before adding captions.",
+      "Keep a copy of the clean voiceover — you will reuse it for the next Short.",
+      "Export once at 1080 × 1920. Do not upscale a 720p file to \"fix\" quality."
+    ],
+    "topic": "The Moon",
+    "builtFrom": {
+      "duration": 55,
+      "hook": "There is more to the Moon than you were taught.",
+      "scenes": 8,
+      "signature": "1688155526"
+    }
+  },
+  "thumbnail": {
+    "subject": "The Moon rendered as a dramatic hero object",
+    "background": "dark studio background with a subtle deep indigo glow",
+    "composition": "extreme close-up centre frame, high-contrast bokeh background, negative space at the top for text",
+    "lighting": "single-source starlight with volumetric glow, strong subject separation, one accent colour rim",
+    "palette": "deep indigo, ion blue, gold dust",
+    "camera": "low-angle hero shot",
+    "expression": "focused curiosity, leaning toward the camera",
+    "texts": [
+      "NOBODY TOLD YOU",
+      "THIS CHANGES IT",
+      "NOT WHAT YOU THINK"
+    ],
+    "prompt": "Vertical 9:16 YouTube Shorts thumbnail image: The Moon rendered as a dramatic hero object. Background: dark studio background with a subtle deep indigo glow. Composition: extreme close-up centre frame, high-contrast bokeh background, negative space at the top for text. Lighting: single-source starlight with volumetric glow, strong subject separation, one accent colour rim. Colour palette: deep indigo, ion blue, gold dust. Camera: low-angle hero shot. Expression: focused curiosity, leaning toward the camera. Ultra-detailed, high contrast, punchy colour, crisp focus, no text, no watermark, no logos. Leave clear negative space at the top for a short headline.",
+    "negative": "Avoid: blurry faces, extra fingers, distorted hands, garbled text, watermarks, brand logos, celebrity likenesses, cluttered composition, low contrast.",
+    "headline": "NOBODY TOLD YOU",
+    "notes": [
+      "Shorts covers are small — one subject, one idea, three or four words maximum.",
+      "Do not put important details in the bottom 20% (platform UI) or the very top edge.",
+      "If you use a generated image, disclose synthetic media in the description where required.",
+      "Keep the thumbnail readable at 120 px wide — squint test before uploading."
+    ],
+    "title": "What nobody told you about the Moon",
+    "topic": "The Moon",
+    "builtFrom": {
+      "duration": 55,
+      "hook": "There is more to the Moon than you were taught.",
+      "scenes": 8,
+      "signature": "1688155526"
+    }
+  },
+  "seo": {
+    "titles": [
+      {
+        "text": "The Moon — the detail nobody mentions #shorts",
+        "length": 45,
+        "safe": true
+      },
+      {
+        "text": "The truth about the Moon #shorts",
+        "length": 32,
+        "safe": true
+      },
+      {
+        "text": "The Moon explained in 55 seconds",
+        "length": 32,
+        "safe": true
+      },
+      {
+        "text": "The strangest thing about the Moon",
+        "length": 34,
+        "safe": true
+      },
+      {
+        "text": "The Moon: what the textbook skips",
+        "length": 33,
+        "safe": true
+      },
+      {
+        "text": "You have been wrong about the Moon",
+        "length": 34,
+        "safe": true
+      },
+      {
+        "text": "The fact about the Moon that sounds fake",
+        "length": 40,
+        "safe": true
+      },
+      {
+        "text": "What textbooks get wrong about the Moon",
+        "length": 39,
+        "safe": true
+      },
+      {
+        "text": "The Moon in 55s",
+        "length": 15,
+        "safe": true
+      }
+    ],
+    "description": {
+      "short": "There is more to the Moon than you were taught.\n\nFull breakdown in the video. Follow for more like this.",
+      "standard": "There is more to the Moon than you were taught.\n\nIn this Short: Twelve people have walked on the lunar… · Apollo samples are still being studied… · Moon dust smells like spent gunpowder to…\n\nSources and further reading go here — add them before you publish.\n\n#shorts #youtubeshorts #themoon #spaceshorts #facts",
+      "rich": "There is more to the Moon than you were taught.\n\nWhat is covered:\n• Hook: There is more to the Moon than you were…\n• Context: The Moon drifts about 3.8 cm farther from…\n• Payload: Twelve people have walked on the lunar…\n• Payload: Apollo samples are still being studied…\n• Payload: Moon dust smells like spent gunpowder to…\n• Twist: Our nearest neighbour is leaving.\n• Payload: The samples that keep giving.\n\nChapters are not used on Shorts — keep this description short and useful.\nSources: add your primary sources here.\n\n#shorts #youtubeshorts #themoon #spaceshorts #facts"
+    },
+    "keywords": [
+      "The",
+      "Moon",
+      "moon",
+      "samples",
+      "follow",
+      "light",
+      "collection",
+      "astronauts",
+      "gunpowder",
+      "neighbour",
+      "astronomy",
+      "farther"
+    ],
+    "tags": [
+      "the moon",
+      "the moon facts",
+      "the moon explained",
+      "space & astronomy",
+      "shorts",
+      "youtube shorts",
+      "did you know",
+      "samples",
+      "follow",
+      "light",
+      "collection",
+      "astronauts"
+    ],
+    "tagString": "the moon, the moon facts, the moon explained, space & astronomy, shorts, youtube shorts, did you know, samples, follow, light, collection, astronauts",
+    "tagCharCount": 149,
+    "hashtags": [
+      "#shorts",
+      "#youtubeshorts",
+      "#themoon",
+      "#spaceshorts",
+      "#facts"
+    ],
+    "hashtagString": "#shorts #youtubeshorts #themoon #spaceshorts #facts",
+    "pinned": [
+      "What did you already know? Be honest 👇",
+      "Want a part 2 on the moon? Say the word.",
+      "Which part surprised you more: the context or the twist?"
+    ],
+    "searchPhrases": [
+      "the moon explained",
+      "the moon facts shorts",
+      "why is the moon like that",
+      "the moon explained in 60 seconds",
+      "interesting facts about the moon",
+      "the moon for beginners"
+    ],
+    "notes": [
+      "These are drafts. Rewrite titles in your own voice — duplicated metadata is a ranking risk.",
+      "YouTube shows about 60–70 characters of a Shorts title on mobile. Keep the important words first.",
+      "Tags have a 500-character total limit. This set uses 149 characters and avoids repeats.",
+      "Use 3–5 hashtags; #shorts is the only one you actually need.",
+      "Never promise something the video does not deliver — misleading metadata gets distribution limited."
+    ],
+    "topic": "The Moon",
+    "builtFrom": {
+      "duration": 55,
+      "hook": "There is more to the Moon than you were taught.",
+      "scenes": 8,
+      "signature": "1688155526"
+    }
+  },
+  "qc": {
+    "checks": {
+      "ratio": true,
+      "resolution": true,
+      "framerate": true
+    },
+    "notes": "Example project — checklist left mostly unticked on purpose."
+  }
+}

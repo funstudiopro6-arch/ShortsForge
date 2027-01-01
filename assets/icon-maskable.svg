@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ShortsForge">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171130"/>
+      <stop offset="0.55" stop-color="#0b0d16"/>
+      <stop offset="1" stop-color="#07141c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg2)"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="url(#g2)" stroke-width="6" opacity=".35"/>
+  <path d="M188 372 308 152l13 104h44L244 400l-14-110h-42Z" fill="url(#g2)"/>
+</svg>

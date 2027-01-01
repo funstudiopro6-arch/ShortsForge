@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ShortsForge — Forge Better Shorts</title>
+  <meta name="description" content="ShortsForge is a free, open-source YouTube Shorts studio: idea lab, hook studio, scripts, storyboards, captions, editing plans, thumbnail prompts, SEO and a quality checker. Runs entirely in your browser.">
+  <meta name="theme-color" content="#07080c">
+  <meta name="color-scheme" content="dark">
+  <meta name="keywords" content="youtube shorts, shorts planner, video script, storyboard, captions, srt, seo, thumbnail, offline app, pwa">
+  <link rel="canonical" href="https://funstudiopro6-arch.github.io/ShortsForge/">
+  <meta property="og:site_name" content="ShortsForge">
+  <meta property="og:title" content="ShortsForge — Forge Better Shorts">
+  <meta property="og:description" content="Plan a complete YouTube Short — idea, hook, timed script, storyboard, captions, editing plan, thumbnail, SEO and quality check — in one free offline studio.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://funstudiopro6-arch.github.io/ShortsForge/">
+  <meta property="og:image" content="https://funstudiopro6-arch.github.io/ShortsForge/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ShortsForge — Forge Better Shorts. Free, offline-first Shorts studio.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ShortsForge — Forge Better Shorts">
+  <meta name="twitter:description" content="A free, offline-first YouTube Shorts studio: ideas, hooks, timed scripts, storyboards, captions, editing plans, thumbnails, SEO and QC.">
+  <meta name="twitter:image" content="https://funstudiopro6-arch.github.io/ShortsForge/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="sitemap" href="sitemap.xml" type="application/xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ShortsForge",
+    "alternateName": "Forge Better Shorts",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any (web browser)",
+    "url": "https://funstudiopro6-arch.github.io/ShortsForge/",
+    "description": "A free, open-source, offline-first YouTube Shorts planning studio: ideas, hooks, timed scripts, storyboards, captions with SRT/VTT export, editing plans, thumbnail prompts, SEO and a quality checklist.",
+    "license": "https://github.com/funstudiopro6-arch/ShortsForge/blob/main/LICENSE",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "featureList": [
+      "Idea Lab with 48 curated topics",
+      "Hook Studio with six styles",
+      "Timed scripts from 15 to 60 seconds",
+      "Storyboard and image prompts",
+      "Captions with estimated SRT/VTT export",
+      "Editing plans for five editors",
+      "Thumbnail and SEO briefs",
+      "18-point upload checklist",
+      "Local project library with JSON backup"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to workflow</a>
+  <noscript>
+    <div class="noscript">
+      <strong>ShortsForge needs JavaScript.</strong>
+      Enable JavaScript in your browser, then reload this page. The app runs entirely on your device — nothing is sent anywhere.
+    </div>
+  </noscript>
+
+  <!-- SVG icon sprite: inline so the app works offline with zero requests -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3Z"/></symbol>
+    <symbol id="i-hook" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></symbol>
+    <symbol id="i-script" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-storyboard" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M3 15h18M9 4v16M15 4v16"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-series" viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="m3 12.5 9 4.5 9-4.5M3 17l9 4.5 9-4.5"/></symbol>
+    <symbol id="i-captions" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M7 11h4M7 15h6M14 11h3"/></symbol>
+    <symbol id="i-editing" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+    <symbol id="i-thumbnail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-seo" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/></symbol>
+    <symbol id="i-qc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v12H9z"/><path d="M5 15V4h11"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></symbol>
+    <symbol id="i-rename" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16Z"/><path d="m14 6 4 4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8Z"/><path d="m18 15 .9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9Z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7Z"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 17V5M7 9l5-5 5 5M4 21h16"/></symbol>
+  </svg>
+
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#workspace" data-act="stage" data-to="idea" aria-label="ShortsForge home">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34">
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#8b5cff"/>
+                <stop offset="1" stop-color="#22d3ee"/>
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#logoGrad)" opacity=".16"/>
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="url(#logoGrad)" stroke-width="1.6"/>
+            <path d="M13 26.5 22.5 11l1 8.5H27L17.5 30l-1-9H13Z" fill="url(#logoGrad)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Shorts<span>Forge</span></span>
+          <span class="brand-tag">Forge Better Shorts</span>
+        </span>
+      </a>
+
+      <div class="topbar-mid">
+        <label class="sr-only" for="projectName">Project name</label>
+        <input id="projectName" class="project-name" type="text" maxlength="70" value="Untitled Short" autocomplete="off" spellcheck="false" placeholder="Untitled Short">
+      </div>
+
+      <div class="topbar-actions">
+        <span class="status" id="saveStatus" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span><span class="status-text">Draft</span>
+        </span>
+        <button type="button" class="btn btn-ghost btn-sm" data-act="open-library" aria-label="Open project library">
+          <svg class="ico" aria-hidden="true"><use href="#i-library"/></svg>
+          <span class="btn-label">Library</span>
+          <span class="count-badge" id="libraryCount">0</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-act="save" aria-label="Save project to library">
+          <svg class="ico" aria-hidden="true"><use href="#i-save"/></svg>
+          <span class="btn-label">Save</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <nav class="stagenav" aria-label="Production workflow">
+        <div class="stagenav-head">
+          <span class="stagenav-label">Workflow</span>
+          <span class="stagenav-progress" id="stageProgress">0 / 9</span>
+        </div>
+        <ol class="stage-list" id="stageList"><!-- built by script.js --></ol>
+        <div class="stagenav-foot">
+          <button type="button" class="btn btn-ghost btn-sm" data-act="new-project">
+            <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg> New project
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" data-act="backup-all" title="Download every project as one JSON backup">
+            <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Backup all
+          </button>
+        </div>
+      </nav>
+
+      <main id="workspace" class="workspace" tabindex="-1">
+
+        <!-- ======================= 1. IDEA LAB ======================= -->
+        <section class="panel" id="panel-idea" data-stage="idea" aria-labelledby="h-idea">
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">01</span> Idea Lab</p>
+            <h2 class="panel-title" id="h-idea">Find the idea worth making</h2>
+            <p class="lede">Pick a niche, choose an audience, and get six angles built around one clear promise. Every idea carries a curated fact you can build a Short on.</p>
+          </header>
+
+          <div class="card demo-card" id="demoCard">
+            <div class="demo-copy">
+              <p class="eyebrow">First time here?</p>
+              <h3 class="card-title">Load a complete demo project</h3>
+              <p class="card-body">One click fills all ten stages with a finished 55-second plan for “The Moon”, plus a five-Short series. Poke at everything, then start your own — the demo is just another library project.</p>
+            </div>
+            <button type="button" class="btn btn-primary demo-btn" data-act="load-demo">
+              <svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Load demo
+            </button>
+          </div>
+
+          <div class="card tool-card">
+            <div class="field-grid">
+              <label class="field">
+                <span class="field-label">Niche</span>
+                <select id="ideaNiche"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Curated topic</span>
+                <select id="ideaTopic"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Audience</span>
+                <select id="ideaAudience"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Video format</span>
+                <select id="ideaFormat"></select>
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Or type your own topic <em class="muted">(scaffold mode)</em></span>
+                <input id="ideaCustom" type="text" maxlength="80" placeholder="e.g. The Fermi Paradox" autocomplete="off">
+              </label>
+            </div>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary" data-act="gen-ideas">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Generate ideas
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="surprise-ideas">
+                <svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg> Surprise me
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="gen-series">
+                <svg class="ico" aria-hidden="true"><use href="#i-series"/></svg> Build a 5-Short series
+              </button>
+              <p class="hint">Template-driven from a curated bank of 48 topics. No AI API, no keys, no uploads.</p>
+            </div>
+          </div>
+
+          <div class="results" id="ideaResults" aria-live="polite"></div>
+          <div class="results" id="seriesResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <p class="foot-note">Choose one idea — it follows you through every later step.</p>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="hook">
+                Next: Hook Studio <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 2. HOOK STUDIO ======================= -->
+        <section class="panel" id="panel-hook" data-stage="hook" aria-labelledby="h-hook" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">02</span> Hook Studio</p>
+            <h2 class="panel-title" id="h-hook">Win the first three seconds</h2>
+            <p class="lede">Six hook styles, written around your topic. Pick one and it becomes scene one of your script.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="field-grid">
+              <label class="field">
+                <span class="field-label">Hook style</span>
+                <select id="hookType"></select>
+              </label>
+              <div class="field field-wide field-static">
+                <span class="field-label">Current topic</span>
+                <p class="static-value" id="hookTopicLabel">No topic selected yet — visit Idea Lab first.</p>
+              </div>
+            </div>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary" data-act="gen-hooks">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Generate hooks
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="stage" data-to="idea">Change idea</button>
+            </div>
+          </div>
+
+          <div class="card info-card">
+            <h3 class="card-title"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> The 3-second contract</h3>
+            <ul class="info-list">
+              <li><strong>Show, don't greet.</strong> Frame one should already contain the most interesting visual of the video. No logo, no "hey guys".</li>
+              <li><strong>Make a promise you keep</strong> by second 20. A hook that oversells is a retention cliff.</li>
+              <li><strong>Say it in under ~8 words</strong> for a comfortable 3-second delivery, and put the key noun on screen as text.</li>
+            </ul>
+          </div>
+
+          <div class="results" id="hookResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="idea">← Idea Lab</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="script">
+                Next: ScriptForge <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 3. SCRIPTFORGE ======================= -->
+        <section class="panel" id="panel-script" data-stage="script" aria-labelledby="h-script" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">03</span> ScriptForge</p>
+            <h2 class="panel-title" id="h-script">A script that fits the clock</h2>
+            <p class="lede">Scene-by-scene narration with visuals, captions, sound effects, music and transitions — timed to hit your exact duration.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="field-grid">
+              <label class="field">
+                <span class="field-label">Duration</span>
+                <select id="scriptDuration"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Tone</span>
+                <select id="scriptTone"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Content style</span>
+                <select id="scriptStyle"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Language</span>
+                <select id="scriptLanguage"></select>
+              </label>
+            </div>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary" data-act="gen-script">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Write script
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="gen-script" data-variant="1">
+                <svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg> New variation
+              </button>
+              <p class="hint">Language localises narration frames, CTAs and captions. Curated fact lines stay in English — translate them before recording.</p>
+            </div>
+          </div>
+
+          <div class="results" id="scriptResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="hook">← Hook Studio</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="storyboard">
+                Next: Storyboard <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 4. STORYBOARD ======================= -->
+        <section class="panel" id="panel-storyboard" data-stage="storyboard" aria-labelledby="h-storyboard" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">04</span> Storyboard Studio</p>
+            <h2 class="panel-title" id="h-storyboard">Turn words into frames</h2>
+            <p class="lede">Every script scene becomes a card with an image-generation prompt, camera move, overlay, sound and transition.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="tool-actions tool-actions-top">
+              <button type="button" class="btn btn-primary" data-act="gen-storyboard">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Build storyboard
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="gen-storyboard" data-variant="1">Refresh from script</button>
+              <p class="hint">Prompts target 9:16 text-to-image tools. One prompt = one image; never ask for a whole sequence.</p>
+            </div>
+          </div>
+
+          <div class="results" id="storyboardResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="script">← ScriptForge</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="captions">
+                Next: Captions <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 5. CAPTIONS ======================= -->
+        <section class="panel" id="panel-captions" data-stage="captions" aria-labelledby="h-captions" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">05</span> Caption Studio</p>
+            <h2 class="panel-title" id="h-captions">Captions people actually read</h2>
+            <p class="lede">Subtitle drafts, punch captions, highlighted keywords and emoji variants — split at 42 characters so they stay readable on a phone.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="tool-actions tool-actions-top">
+              <button type="button" class="btn btn-primary" data-act="gen-captions">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Generate captions
+              </button>
+              <p class="hint">Timings are <strong>estimated</strong> from scene durations and word counts. No audio is processed.</p>
+            </div>
+          </div>
+
+          <div class="card warn-card">
+            <h3 class="card-title">About caption timing</h3>
+            <p>ShortsForge never analyses your audio. Every timestamp here is a word-count estimate from your script. Re-sync in your editor before publishing — CapCut auto-captions, Premiere <em>Auto Transcribe</em>, or the Resolve subtitle track.</p>
+          </div>
+
+          <div class="results" id="captionsResults" aria-live="polite"></div>
+
+          <div class="card">
+            <h3 class="card-title">Caption files</h3>
+            <p class="card-body">Download the estimated timings as a subtitle file and fix them on import. Both files carry a timing note, because no audio was analysed.</p>
+            <div class="export-grid">
+              <button type="button" class="btn btn-ghost" data-act="download-srt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .srt
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="download-vtt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .vtt
+              </button>
+            </div>
+            <p class="hint">Estimated, not synced: re-align in CapCut, Premiere or Resolve before publishing.</p>
+          </div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="storyboard">← Storyboard</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="editing">
+                Next: Editing plan <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 6. EDITING ======================= -->
+        <section class="panel" id="panel-editing" data-stage="editing" aria-labelledby="h-editing" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">06</span> Editing Studio</p>
+            <h2 class="panel-title" id="h-editing">An edit plan for your app</h2>
+            <p class="lede">Pick your editor and get cut points, zoom recipes, shake settings, transitions, colour grade, sound design, subtitle placement and export settings.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="field-grid">
+              <label class="field">
+                <span class="field-label">Editing app</span>
+                <select id="editingApp"></select>
+              </label>
+            </div>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary" data-act="gen-editing">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Build edit plan
+              </button>
+              <p class="hint">Built from your script's scene timings, tone and colour palette.</p>
+            </div>
+          </div>
+
+          <div class="results" id="editingResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="captions">← Captions</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="thumbnail">
+                Next: Thumbnail <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 7. THUMBNAIL ======================= -->
+        <section class="panel" id="panel-thumbnail" data-stage="thumbnail" aria-labelledby="h-thumbnail" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">07</span> Thumbnail Studio</p>
+            <h2 class="panel-title" id="h-thumbnail">A cover that survives 120 pixels</h2>
+            <p class="lede">A complete image-generation prompt — subject, background, composition, lighting, palette, camera and expression — plus short headline options.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="tool-actions tool-actions-top">
+              <button type="button" class="btn btn-primary" data-act="gen-thumbnail">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Build thumbnail prompt
+              </button>
+              <p class="hint">Paste the prompt into any image tool. Keep the headline to four words maximum.</p>
+            </div>
+          </div>
+
+          <div class="results" id="thumbnailResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="editing">← Editing plan</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="seo">
+                Next: SEOForge <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 8. SEO ======================= -->
+        <section class="panel" id="panel-seo" data-stage="seo" aria-labelledby="h-seo" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">08</span> SEOForge</p>
+            <h2 class="panel-title" id="h-seo">Metadata that tells the truth</h2>
+            <p class="lede">Titles with character counts, three description lengths, a 500-character-safe tag set, hashtags, pinned comments and search phrases.</p>
+          </header>
+
+          <div class="card tool-card">
+            <div class="tool-actions tool-actions-top">
+              <button type="button" class="btn btn-primary" data-act="gen-seo">
+                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Generate metadata
+              </button>
+              <p class="hint">Search-friendly, not stuffy: tags are de-duplicated and capped below YouTube's 500-character limit.</p>
+            </div>
+          </div>
+
+          <div class="results" id="seoResults" aria-live="polite"></div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="thumbnail">← Thumbnail</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="qc">
+                Next: Quality check <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 9. QUALITY CHECK ======================= -->
+        <section class="panel" id="panel-qc" data-stage="qc" aria-labelledby="h-qc" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">09</span> Upload Quality Checker</p>
+            <h2 class="panel-title" id="h-qc">Before you hit upload</h2>
+            <p class="lede">A complete checklist across format, retention, rights and final review. Your ticks are saved with the project.</p>
+          </header>
+
+          <div class="card qc-progress-card">
+            <div class="qc-progress-top">
+              <div>
+                <p class="field-label">Checklist progress</p>
+                <p class="qc-count" id="qcCount">0 checks passed</p>
+              </div>
+              <!-- [html-validate-disable-next prefer-native-element] -->
+            <div class="qc-bar" role="progressbar" aria-valuemin="0" aria-valuemax="18" aria-valuenow="0" aria-labelledby="qcCount" id="qcBar">
+                <span class="qc-bar-fill" id="qcBarFill"></span>
+              </div>
+            </div>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-ghost btn-sm" data-act="qc-all">Mark all passed</button>
+              <button type="button" class="btn btn-ghost btn-sm" data-act="qc-reset">Reset checklist</button>
+            </div>
+          </div>
+
+          <div class="results" id="qcResults"></div>
+
+          <div class="card">
+            <label class="field">
+              <span class="field-label">Review notes</span>
+              <textarea id="qcNotes" rows="4" maxlength="1200" placeholder="What still needs fixing? Facts to verify, music licence, thumbnail revision…"></textarea>
+            </label>
+          </div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="seo">← SEOForge</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="export">
+                Next: Export <svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================= 10. EXPORT ======================= -->
+        <section class="panel" id="panel-export" data-stage="export" aria-labelledby="h-export" hidden>
+          <header class="panel-head">
+            <p class="eyebrow"><span class="step-no">10</span> Export &amp; Library</p>
+            <h2 class="panel-title" id="h-export">Ship it, back it up</h2>
+            <p class="lede">Download the whole plan as plain text for your shoot, or JSON for a full backup. Everything stays on this device.</p>
+          </header>
+
+          <div id="exportSummary"></div>
+
+          <div class="card">
+            <h3 class="card-title">Export this plan</h3>
+            <div class="export-grid">
+              <button type="button" class="btn btn-primary" data-act="export-txt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download TXT
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="export-json">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download JSON
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="download-srt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .srt
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="download-vtt">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Download .vtt
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="copy-all">
+                <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg> Copy full plan
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="save">
+                <svg class="ico" aria-hidden="true"><use href="#i-save"/></svg> Save to library
+              </button>
+            </div>
+            <p class="hint">TXT is the shoot document. JSON restores the exact project, including checklist state. SRT/VTT export the estimated caption timings.</p>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">Library &amp; backups</h3>
+            <p class="card-body">Projects are stored in this browser (localStorage). Clearing site data erases them — export a backup before you switch devices or browsers.</p>
+            <div class="export-grid">
+              <button type="button" class="btn btn-ghost" data-act="open-library">
+                <svg class="ico" aria-hidden="true"><use href="#i-library"/></svg> Open library
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="backup-all">
+                <svg class="ico" aria-hidden="true"><use href="#i-export"/></svg> Backup all projects
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="import-json">
+                <svg class="ico" aria-hidden="true"><use href="#i-upload"/></svg> Import JSON
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="new-project">
+                <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg> New project
+              </button>
+              <button type="button" class="btn btn-ghost" data-act="install-app" id="installBtn" hidden>
+                <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg> Install app
+              </button>
+            </div>
+            <input type="file" id="importFile" accept="application/json,.json" hidden>
+            <p class="hint storage-meter" id="storageMeter" aria-live="polite">Storage: measuring…</p>
+          </div>
+
+          <div class="card info-card">
+            <h3 class="card-title">What is generated, honestly</h3>
+            <ul class="info-list">
+              <li>All output is <strong>template-driven</strong>, assembled from a curated topic bank and your settings. No AI model is called.</li>
+              <li>Facts are short, widely documented claims — but you must <strong>verify every number and date</strong> before publishing.</li>
+              <li>Custom topics run in <strong>scaffold mode</strong>: fact lines become research prompts, not claims.</li>
+              <li>There is no audio analysis, so caption timing is always an estimate.</li>
+            </ul>
+          </div>
+
+          <div class="panel-foot">
+            <button type="button" class="btn btn-ghost" data-act="stage" data-to="qc">← Quality check</button>
+            <div class="foot-actions">
+              <button type="button" class="btn btn-primary" data-act="stage" data-to="idea">Start another Short</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-foot">
+      <p><strong>ShortsForge</strong> — Forge Better Shorts. Free, open source, MIT licensed. Runs entirely in your browser.</p>
+      <p class="muted">Drafts only: verify facts, rights and metadata before publishing.</p>
+      <p class="foot-links"><a href="docs/USAGE.md">User guide</a><span aria-hidden="true">·</span><a href="skills/creator-suite.md">Creator skills</a><span aria-hidden="true">·</span><a href="https://github.com/funstudiopro6-arch/ShortsForge">Source</a></p>
+    </footer>
+  </div>
+
+  <!-- ========================= LIBRARY DIALOG ========================= -->
+  <dialog class="dialog" id="libraryDialog" aria-labelledby="libraryTitle">
+    <div class="dialog-head">
+      <h2 id="libraryTitle">Project library</h2>
+      <button type="button" class="icon-btn" data-act="close-dialog" aria-label="Close library">
+        <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <div class="library-toolbar">
+        <label class="sr-only" for="librarySearch">Search projects</label>
+        <input id="librarySearch" type="search" placeholder="Search by name, topic or niche…" autocomplete="off">
+      </div>
+      <ul class="library-list" id="libraryList"></ul>
+      <p class="empty-inline" id="libraryEmpty" hidden>No projects yet. Save a plan and it will appear here.</p>
+    </div>
+    <div class="dialog-foot">
+      <button type="button" class="btn btn-ghost btn-sm" data-act="backup-all">Backup all</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-act="import-json">Import JSON</button>
+      <button type="button" class="btn btn-primary btn-sm" data-act="new-project">New project</button>
+    </div>
+  </dialog>
+
+  <!-- ========================= CONFIRM DIALOG ========================= -->
+  <dialog class="dialog dialog-sm" id="confirmDialog" aria-labelledby="confirmTitle">
+    <div class="dialog-head">
+      <h2 id="confirmTitle">Are you sure?</h2>
+      <button type="button" class="icon-btn" data-act="close-confirm" aria-label="Cancel">
+        <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p id="confirmBody">This action cannot be undone.</p>
+    </div>
+    <div class="dialog-foot">
+      <button type="button" class="btn btn-ghost btn-sm" data-act="close-confirm">Cancel</button>
+      <button type="button" class="btn btn-danger btn-sm" id="confirmOk">Delete</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="generators.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

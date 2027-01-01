@@ -1,0 +1,81 @@
+{
+  "name": "shortsforge",
+  "version": "2.0.0",
+  "description": "Forge Better Shorts — a free, offline-first YouTube Shorts planning studio: ideas, hooks, timed scripts, storyboards, captions, editing plans, thumbnails, SEO and a quality checklist. Zero runtime dependencies.",
+  "keywords": [
+    "youtube-shorts",
+    "shorts",
+    "video-script",
+    "storyboard",
+    "captions",
+    "subtitles",
+    "seo",
+    "thumbnail",
+    "content-creation",
+    "static-site",
+    "pwa",
+    "offline",
+    "no-api",
+    "vanilla-js"
+  ],
+  "license": "MIT",
+  "author": "funstudiopro6-arch",
+  "homepage": "https://github.com/funstudiopro6-arch/ShortsForge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funstudiopro6-arch/ShortsForge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funstudiopro6-arch/ShortsForge/issues"
+  },
+  "bin": {
+    "shortsforge": "tools/serve.mjs"
+  },
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js",
+    "generators.js",
+    "sw.js",
+    "manifest.webmanifest",
+    "404.html",
+    "assets/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "tools/serve.mjs",
+    "tools/package.mjs",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "docs/",
+    "prompts/",
+    "sitemap.xml",
+    "robots.txt",
+    "skills/creator-suite.md",
+    "skills/README.md",
+    "examples/"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "serve": "node tools/serve.mjs",
+    "serve:lan": "node tools/serve.mjs --host 0.0.0.0",
+    "package": "node tools/package.mjs",
+    "test": "node test/static-check.js && node test/sweep.js && node test/dom-smoke.js && node test/persistence-test.js && node test/docs-check.js && node test/package-test.js",
+    "test:static": "node test/static-check.js",
+    "test:sweep": "node test/sweep.js",
+    "test:dom": "node test/dom-smoke.js",
+    "test:persist": "node test/persistence-test.js",
+    "test:package": "node test/package-test.js",
+    "check": "node test/static-check.js",
+    "test:docs": "node test/docs-check.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

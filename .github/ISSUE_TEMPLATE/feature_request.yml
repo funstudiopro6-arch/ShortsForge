@@ -1,0 +1,52 @@
+name: Feature request
+description: Suggest a new capability or an improvement for ShortsForge.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ShortsForge is free, offline and dependency-free by design. Ideas that need paid APIs,
+        accounts or a backend are unlikely to be accepted — but offline-friendly improvements are welcome.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Idea Lab
+        - Hook Studio
+        - ScriptForge
+        - Storyboard
+        - Caption Studio
+        - Editing Studio
+        - Thumbnail Studio
+        - SEOForge
+        - Quality Checker
+        - Project library / exports
+        - Accessibility / mobile layout
+        - Docs, skill file or packaging
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The creator problem
+      description: What is hard today, for whom, and on what device?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your idea
+      description: How would it work inside the existing ten stages?
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints
+      options:
+        - label: This works offline with no API keys and no paid services.
+          required: true
+        - label: I am happy to open a pull request for it.
